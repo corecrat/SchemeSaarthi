@@ -1,0 +1,82 @@
+{
+  "scheme_id": "ES-029",
+  "scheme_name": "Moovalur Ramamirtham Ammaiyar Higher Education Assurance Scheme",
+  "level": "State",
+  "state": "Tamil Nadu",
+  "category": "Education & Scholarships",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do you live in Tamil Nadu?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you a girl student?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you enrolled in a class from 6th to 12th in a Government school of Tamil Nadu?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you pursuing an undergraduate degree, diploma, ITI, or any other recognized course at a recognized institution/college/university?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Is this your first higher education course?"
+    }
+  ],
+  "eligibility_notes": "1. The applicant should be residing in the state of Tamil Nadu.\n   1. The applicant should be a student.\n   1. The applicant should be a female to avail of benefits from this scheme.\n   1. All girl students who studied from Classes 6th to 12th in Government schools of Tamil Nadu are eligible to apply under the scheme.\n   1. The assistance can be extended to any number of girl students in a family pursuing higher education at recognized Institutions/Colleges/Universities.\n   1. The girl students should pursue their education in recognized courses and colleges/universities.\n   1. Only the first course of higher education will be considered as an eligible factor.\n\nNote 01: The girl students availing of other scholarships are also eligible to enroll in this scheme.\nNote 02: The higher education department facilitates opening a \"zero balance\" bank account and certifying every six months in a year viz., 30th June and 31st December on the bonafide status of the girl students who had applied.\nNote 03: Four core banks viz., Indian Bank, Canara Bank, Indian Overseas Bank, and SBI have been identified to open bank accounts to the students wherever necessary to furnish the debit card.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Do you live in Tamil Nadu?\n- Are you a girl student?\n- Are you enrolled in a class from 6th to 12th in a Government school of Tamil Nadu?\n- Are you pursuing an undergraduate degree, diploma, ITI, or any other recognized course at a recognized institution/college/university?\n- Is this your first higher education course?",
+  "benefits": {
+    "type": "scholarship",
+    "amount": "₹1,000",
+    "disbursal": null,
+    "details": [
+      "1. All girl students who studied from Classes 6th to 12th in Government schools will be paid ₹1,000/- per month till the completion of their undergraduate degree, diploma, ITI, and any other recognized course.\n   1. The assistance amount under this scheme will be disbursed directly into the student’s Bank Account.\n   1. The students shall be eligible for this in addition to other scholarships."
+    ]
+  },
+  "documents_required": [
+    "1. Identity proof",
+    "1. Passport size photos",
+    "1. Residence Certificate",
+    "1. Educational Certificates",
+    "1. Family Income Certificate (If applicable)",
+    "1. Bank account details",
+    "2. Passport size photos",
+    "3. Residence Certificate",
+    "4. Educational Certificates",
+    "5. Family Income Certificate (If applicable)",
+    "6. Bank account details"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/pudhumai-penn-scheme",
+    "https://www.tnsocialwelfare.tn.gov.in/en/specilisationswomen-welfare/pudhumai-penn-scheme",
+    "https://penkalvi.tn.gov.in/index.php"
+  ],
+  "last_verified": "2026-10-12",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "pudhumai-penn-scheme",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

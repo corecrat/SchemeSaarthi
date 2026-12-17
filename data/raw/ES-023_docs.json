@@ -1,0 +1,131 @@
+{
+  "_id": "6479875e481f59106a66cc6d",
+  "en": {
+    "documents_required": [
+      {
+        "type": "align_justify",
+        "children": [
+          {
+            "type": "ol_list",
+            "children": [
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Filled common application form"
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Aadhar card "
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Pan card "
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Xth and XIIth mark sheet and certificate"
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Copies of the letter conferring scholarship (If available)"
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Approved course structure"
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Proof of admission"
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Fee schedule"
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Photographs "
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Previous year’s income certificate"
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Previous two year’s income tax return"
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Previous six months’ bank statement"
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Proof of residence (Passport, ID, driving license, Voter ID)"
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Tax receipt"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "\n   1. Filled common application form\n   1. Aadhar card \n   1. Pan card \n   1. Xth and XIIth mark sheet and certificate\n   1. Copies of the letter conferring scholarship (If available)\n   1. Approved course structure\n   1. Proof of admission\n   1. Fee schedule\n   1. Photographs \n   1. Previous year’s income certificate\n   1. Previous two year’s income tax return\n   1. Previous six months’ bank statement\n   1. Proof of residence (Passport, ID, driving license, Voter ID)\n   1. Tax receipt\n\n"
+  },
+  "schemeId": "64797a2b380f8e12353c40fc"
+}

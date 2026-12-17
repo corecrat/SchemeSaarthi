@@ -1,0 +1,70 @@
+{
+  "scheme_id": "SSP-004",
+  "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+  "level": "Central",
+  "state": null,
+  "category": "Social Security & Pension",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "gender",
+      "operator": "equals",
+      "value": "female"
+    },
+    {
+      "field": "marital_status",
+      "operator": "equals",
+      "value": "widowed"
+    },
+    {
+      "field": "age",
+      "operator": "between",
+      "value": [
+        40,
+        79
+      ]
+    },
+    {
+      "field": "poverty_line_status",
+      "operator": "equals",
+      "value": "BPL"
+    }
+  ],
+  "eligibility_notes": "The eligibility criteria under Indira Gandhi National Widow Pension Scheme (IGNWPS) is:\n\n- The applicant must be a widow in the age group of 40-79 years.\n- The applicant should belong to a household living below the poverty line according to the criteria prescribed by the Govt. of India\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Do you identify as female?\n- Are you a widow?\n- Is your age 40 or Above?\n- Do you belong to Below Poverty Line (BPL) category?",
+  "benefits": {
+    "type": "pension",
+    "amount": "₹ 300",
+    "disbursal": null,
+    "details": [
+      "A pension of ₹ 300/- per month is provided to Widows between 40 years and 79 years.  For persons who are 80 years and above, the pension is ₹ 500/- per month."
+    ]
+  },
+  "documents_required": [
+    "Death Certificate of husband – With the name of the surviving wife(widow).",
+    "BPL Card.",
+    "Age Proof - For age, the birth certificate or school certificate may be relied on. In their absence ration card and EPIC may be considered. If there is no valid document, any Medical Officer of any government hospital may be authorized to issue the age certificate."
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://web.umang.gov.in/web_new/department?url=dept%2F353&dept_id=353&dept_name=National%20Social%20Assistance%20Programme%20(NSAP)",
+    "steps": [
+      "UMANG: https://web.umang.gov.in/web_new/department?url=dept%2F353&dept_id=353&dept_name=National%20Social%20Assistance%20Programme%20(NSAP)"
+    ]
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/ignwps",
+    "https://nsap.dord.gov.in/Guidelines/wps.pdf",
+    "https://nsap.dord.gov.in/circular.do?method=faq",
+    "https://nsap.dord.gov.in/"
+  ],
+  "last_verified": "2026-09-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "ignwps",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

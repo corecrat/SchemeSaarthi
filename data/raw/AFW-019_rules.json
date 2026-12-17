@@ -1,0 +1,49 @@
+{
+  "slug": "pmmsy",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areYou"
+    ],
+    "properties": {
+      "areYou": {
+        "type": "string",
+        "title": "Are you one of the following?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": [
+          "Fishers",
+          "Fish Farmers",
+          "Fish Workers or Fish Vendors",
+          "Fisheries Development Corporations",
+          "Self-Help Groups/ Joint Liability Groups in the Fisheries Sector",
+          "Fisheries Cooperatives",
+          "Fisheries Federations",
+          "Entrepreneurs and Private Firms",
+          "Fish Farmers Producer Organizations/Companies",
+          "SCs/STs/Women/Differently Abled Persons",
+          "State Governments/UTs and Their Entities",
+          "State Fisheries Development Boards",
+          "Central Government and Its Entities"
+        ]
+      }
+    },
+    "dependencies": {
+      "areYou": {
+        "oneOf": []
+      }
+    }
+  },
+  "uiSchema": {
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

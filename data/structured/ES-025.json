@@ -1,0 +1,61 @@
+{
+  "scheme_id": "ES-025",
+  "scheme_name": "UP Free Laptop/Tablet Distribution Scheme",
+  "level": "State",
+  "state": "Uttar Pradesh",
+  "category": "Education & Scholarships",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Uttar Pradesh"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 17
+    },
+    {
+      "field": "annual_income",
+      "operator": "<=",
+      "value": 200000
+    }
+  ],
+  "eligibility_notes": "Distribution of free smartphones and tablets to youth enrolled in higher education in Uttar Pradesh (DigiShakti).\n\nEligibility Criteria:\n- state = Uttar Pradesh\n- age >= 17\n- annual_income <= 200000",
+  "benefits": {
+    "type": "in_kind",
+    "amount": null,
+    "details": [
+      "Free tablet or smartphone with digital learning content."
+    ]
+  },
+  "documents_required": [
+    "Aadhaar Card",
+    "College Enrollment Certificate",
+    "Income Certificate",
+    "Residence Certificate"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://digishakti.up.gov.in/",
+    "steps": [
+      "Apply via official portal: https://digishakti.up.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://digishakti.up.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://digishakti.up.gov.in/"
+    ]
+  }
+}

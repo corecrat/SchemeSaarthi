@@ -1,0 +1,53 @@
+{
+  "scheme_id": "FII-001",
+  "scheme_name": "Pradhan Mantri Jan Dhan Yojana",
+  "level": "Central",
+  "state": null,
+  "category": "Financial Inclusion & Insurance",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "citizenship",
+      "operator": "equals",
+      "value": true
+    }
+  ],
+  "eligibility_notes": "1. The applicant should be an Indian National.\n1. If minors above ten years apply, they will require support from their legal guardians for administering their PMJDY account.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you a citizen of India?",
+  "benefits": {
+    "type": "financial_access",
+    "amount": "Rs.2 lakh",
+    "disbursal": null,
+    "details": [
+      "Basic Savings Bank Deposit Account (BSBDA)\nAny Indian citizen eligible to open a regular bank account can open a BSBDA. Such an account does not require any minimum balance maintenance. The account holders can use both bank branches, ATMs and Banking Correspondents (BCs) for depositing and withdrawing cash. However, one cannot withdraw cash more than four times a month.\nSmall Account/Chota Khata\nUnder Jan Dhan Yojana, people can open small bank accounts without presenting legal documents. These "
+    ]
+  },
+  "documents_required": [
+    "1. AADHAAR",
+    "2. Government ID proofs (Voter Card/PAN Card/Ration card)",
+    "3. Permanent Address proof (Passport/Driving License/Electricity Bill/Telephone Bill/Water Bill)",
+    "4. Passport size photograph",
+    "5. Filled and Signed PMJDY Account opening form",
+    "6. Any other document as notified by the Central Government in consultation with the Regulator.",
+    "1. AADHAAR 2. Government ID proofs (Voter Card/PAN Card/Ration card) 3. Permanent Address proof (Passport/Driving License/Electricity Bill/Telephone Bill/Water Bill) 4. Passport size photograph 5. Filled and Signed PMJDY Account opening form 6. Any other document as notified by the Central Government in consultation with the Regulator."
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/pmjdy",
+    "https://pmjdy.gov.in/files/E-Documents/PMJDY_BROCHURE_ENG.pdf",
+    "https://www.pmjdy.gov.in/"
+  ],
+  "last_verified": "2026-09-30",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "pmjdy",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

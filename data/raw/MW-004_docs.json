@@ -1,0 +1,61 @@
+{
+  "_id": "63bdac490d2bd718ff71eee5",
+  "en": {
+    "documents_required": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "The awardee needs to submit the following documents to the designated branch of the UGC designated Bank at the stipulated period interval. The approved Agency may verify the genuineness of records before releasing funds. "
+          }
+        ]
+      },
+      {
+        "type": "ul_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "At the end of every three months, the fellow shall submit a 'Continuation Certificate' in the prescribed proforma. Annexure-II. This will make the awardee eligible to draw the fellowship for the next three months."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "After completion of one year of the award of fellowship, the concerned fellow/awardee shall submit and present its Progress Report in the proforma prescribed by the UGC as given in Annexure-III. "
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "The Fellow/awardee shall also submit and present accounts of contingency grants in the proforma prescribed by the UGC as given in Annexure-IV. "
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Fellow/awardee shall submit and present its HRA Certificate in the prescribed proforma Annexure-V."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": ""
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "schemeId": "63bdabd7536fd7f60d5067c6"
+}

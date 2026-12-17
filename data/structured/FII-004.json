@@ -1,0 +1,101 @@
+{
+  "scheme_id": "FII-004",
+  "scheme_name": "Aam Aadmi Bima Yojana",
+  "level": "Central",
+  "state": null,
+  "category": "Financial Inclusion & Insurance",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "age",
+      "operator": "between",
+      "value": [
+        18,
+        59
+      ]
+    },
+    {
+      "field": "annual_income",
+      "operator": "<=",
+      "value": 100000
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you employed in any of the following sectors"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you covered under any other social security scheme, such as the National Pension Scheme, Employees State Insurance Scheme, or any other government-run life insurance scheme?"
+    }
+  ],
+  "eligibility_notes": "- The applicant should be aged between 18 and 59 years.\n  - The applicant should normally be the head of the family or an earning member.\n  - The applicant’s family should be categorized as below the poverty line (BPL) or marginally above the poverty line.\n  - The applicant should belong to an identified occupational or vocational group.\n  - The applicant should be part of a rural landless household.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Is your age between 18 and 59 years?\n- Do you belong to a household below the poverty line, with an annual income not exceeding Rs. 1,00,000?\n- Are you employed in any of the following sectors\n- Are you covered under any other social security scheme, such as the National Pension Scheme, Employees State Insurance Scheme, or any other government-run life insurance scheme?",
+  "benefits": {
+    "type": "insurance_coverage",
+    "amount": "₹30,000",
+    "disbursal": null,
+    "details": [
+      "> Life Insurance Coverage:\n\n  - Natural death: ₹30,000/-\n  - Death due to accident: ₹75,000/-\n\n> Disability Benefits:\n\n  - Total permanent disability (loss of two eyes or two limbs) due to accident: ₹75,000/-\n  - Partial permanent disability (loss of one eye or one limb) due to accident: ₹37,500/-\n\nScholarship:\n\n  - Two children of the beneficiary studying between 9th to 12th Standard shall receive ₹100/- per month (for each child half yearly – on 1st July and on 1st January, each year).\n\n> Annu"
+    ],
+    "amount_tiers": [
+      {
+        "label": "Natural death",
+        "amount": "₹30,000/-",
+        "max": 30000
+      },
+      {
+        "label": "Death due to accident",
+        "amount": "₹75,000/-",
+        "max": 75000
+      }
+    ]
+  },
+  "documents_required": [
+    "> General Documents:",
+    "1. Ration Card",
+    "1. Extract from Birth Register.",
+    "1. Extract from School Certificate.",
+    "1. Voter’s List.",
+    "1. Identity card issued by reputed employer/Government Department.",
+    "1. Unique Identification Card( Aadhar Card).",
+    "> For Death Claim:",
+    "1. Original death certificate along with a copy duly attested.",
+    "> Fo Accident Claim:",
+    "1. Copy of FIR",
+    "1. Post Mortem Report",
+    "1. Police Inquest Report",
+    "1. Police Conclusion Report / Final Report of Police.",
+    "2. Extract from Birth Register.",
+    "3. Extract from School Certificate.",
+    "4. Voter’s List.",
+    "5. Identity card issued by reputed employer/Government Department.",
+    "6. Unique Identification Card( Aadhar Card).",
+    "2. Post Mortem Report",
+    "3. Police Inquest Report",
+    "4. Police Conclusion Report / Final Report of Police."
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/aaby",
+    "https://labour.gov.in/schemes/aam-admi-beema-yojana",
+    "https://labour.assam.gov.in/scheme-page/aam-aadmi-bima-yojana",
+    "https://pib.gov.in/newsite/printrelease.aspx?relid=124604"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "aaby",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

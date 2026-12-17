@@ -1,0 +1,62 @@
+{
+  "scheme_id": "SSP-007",
+  "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+  "level": "Central",
+  "state": null,
+  "category": "Social Security & Pension",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "citizenship",
+      "operator": "equals",
+      "value": true
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you in the age group of 18 years (completed) and 50 years (age nearer birthday)?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do you hold an individual account in a participating bank / post office?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Has Aadhaar based KYC been done for the concerned bank account / post office account?"
+    }
+  ],
+  "eligibility_notes": "1. The age of the applicant must be between 18 to 50 Years.\n1. The applicant must hold an individual bank / post office account.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you a citizen of India?\n- Are you in the age group of 18 years (completed) and 50 years (age nearer birthday)?\n- Do you hold an individual account in a participating bank / post office?\n- Has Aadhaar based KYC been done for the concerned bank account / post office account?",
+  "benefits": {
+    "type": "insurance_coverage",
+    "amount": "₹ 2.00 Lakh",
+    "disbursal": null,
+    "details": [
+      "1. PMJJBY offers one- year term life cover of ₹ 2.00 Lakh to all the subscribers in the age group of 18-50 years.1. It covers death due to any reason.\n1. Premium payable is ₹ 436/- per annum per subscriber, to be auto debited from the subscriber’s bank/post office account."
+    ]
+  },
+  "documents_required": [],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/pmjjby",
+    "https://jansuraksha.gov.in/Files/PMJJBY/English/Rules.pdf"
+  ],
+  "last_verified": "2026-10-03",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "pmjjby",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

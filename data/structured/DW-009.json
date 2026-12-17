@@ -1,0 +1,61 @@
+{
+  "scheme_id": "DW-009",
+  "scheme_name": "Mukhyamantri Nishakt Chatra Protsahan Yojana",
+  "level": "State",
+  "state": "Bihar",
+  "category": "Disability Welfare",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Bihar"
+    },
+    {
+      "field": "disability_status",
+      "operator": "equals",
+      "value": true
+    },
+    {
+      "field": "disability_percentage",
+      "operator": ">=",
+      "value": 40
+    }
+  ],
+  "eligibility_notes": "Financial incentive for disabled students pursuing school and higher education in Bihar.\n\nEligibility Criteria:\n- state = Bihar\n- disability_status = True\n- disability_percentage >= 40",
+  "benefits": {
+    "type": "scholarship",
+    "amount": null,
+    "details": [
+      "Monthly stipend and annual educational assistance."
+    ]
+  },
+  "documents_required": [
+    "Disability Certificate (40%+)",
+    "Aadhaar Card",
+    "Enrollment Proof",
+    "Bank Details"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": [
+      "Apply through designated local department office / counter."
+    ]
+  },
+  "source_urls": [
+    "https://state.bihar.gov.in/socialwelfare/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://state.bihar.gov.in/socialwelfare/"
+    ]
+  }
+}

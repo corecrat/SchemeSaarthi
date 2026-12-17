@@ -1,0 +1,29 @@
+{
+  "_id": "629f24eec6fb7a5b6cd18642",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Aadhaar Card"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Documents required as per selected Trade"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "schemeId": "629f1b99c6fb7a5b6cd181de"
+}

@@ -1,0 +1,114 @@
+{
+  "_id": "63d374a738b91b48f700a98c",
+  "en": {
+    "documents_required": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "For farmers",
+            "bold": true
+          }
+        ],
+        "align": "justify"
+      },
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Aadhar card - To identify the beneficiary."
+              }
+            ],
+            "align": "justify"
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Passport size photo of Farmer."
+              }
+            ],
+            "align": "justify"
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Record of Right(RoR) of land to upload while adding land details."
+              }
+            ],
+            "align": "justify"
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Copy of first page of the bank pass book on which the details of the beneficiary are given."
+              }
+            ],
+            "align": "justify"
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Copy of any ID Proof(Aadhar Card / Driving Lisence / VoterID Card / PAN Card / Passport)."
+              }
+            ],
+            "align": "justify"
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Copy of Caste Category Certificate in case of SC / ST / OBC."
+              }
+            ],
+            "align": "justify"
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Do not fill the wrong information. On filing false information the benefits may be denied."
+              }
+            ],
+            "align": "justify"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": ""
+          }
+        ],
+        "align": "justify"
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Note",
+            "bold": true
+          }
+        ],
+        "align": "justify"
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Farmer while registering in DBT portal has to select correct District, Sub-District, Block, and Village from the drop down list. The name of farmer should be as per Aadhaar card. The farmer category (SC/ST/General), farmer type (Small/Marginal/Large) and Gender (Male/Female) should be correctly furnished otherwise the application will be debarred at the time of physical verification. This is the responsibility of farmer to furnish the correct details for availing subsidy. "
+          }
+        ],
+        "align": "justify"
+      }
+    ]
+  },
+  "schemeId": "63d373ebfa205bbbf4d8970a"
+}

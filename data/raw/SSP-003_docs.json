@@ -1,0 +1,132 @@
+{
+  "_id": "629f0f85c6fb7a5b6cd17a0c",
+  "en": {
+    "documents_required": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Documents related to the Deceased Breadwinner - ",
+            "bold": true
+          }
+        ]
+      },
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Death Certificate."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Proof of Identity."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Proof of Address."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "BPL Card / Ration Card of the Family."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Family ID / Member ID."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": ""
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Documents related to the Family Member to be provided Assistance - ",
+            "bold": true
+          }
+        ]
+      },
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Proof of Identity."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Proof of Address."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Proof of Age."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Family ID / Member ID."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Details of the AADHAAR Seeded Bank Account / Post Office Account."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Passport Size Photo"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "schemeId": "629f0e28c6fb7a5b6cd17927"
+}

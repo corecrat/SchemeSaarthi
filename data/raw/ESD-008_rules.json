@@ -1,0 +1,390 @@
+{
+  "slug": "pmegp",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "pleaseSelect"
+    ],
+    "properties": {
+      "pleaseSelect": {
+        "type": "string",
+        "title": "Please Select Any One Option to Continue",
+        "enum": [
+          "Check Eligibility for New Enterprises (Units)",
+          "Check Eligibility for Upgradation of Existing PMEGP/REGP/MUDRA Units"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "isThe": {
+        "oneOf": []
+      },
+      "hasAny": {
+        "oneOf": [
+          {
+            "properties": {
+              "hasAny": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isThe": {
+                "type": "string",
+                "title": "Is the unit engaged in any of the following activities?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": [
+                  "Any industry/business connected with meat (slaughtered), i.e., processing, canning, and/or serving items made of it as food, production/manufacturing or sale of intoxicant items like beedi/pan/cigar/cigarette, any hotel or dhaba or sales outlet serving liquor, preparation/producing tobacco as raw materials, tapping of toddy for sale.",
+                  "Any industry/business connected with the cultivation of crops/plantation like tea, coffee, rubber, etc. Sericulture (cocoon rearing), horticulture, floriculture, animal husbandry.",
+                  "Activities prohibited by local government/authorities keeping in view environmental or socio-economic factors."
+                ]
+              }
+            },
+            "required": [
+              "isThe"
+            ]
+          }
+        ]
+      },
+      "haveYouAlready": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYouAlready": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "hasAny": {
+                "type": "string",
+                "title": "Has any member of your family received financial assistance through this scheme?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "hasAny"
+            ]
+          }
+        ]
+      },
+      "doYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "doYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "haveYouAlready": {
+                "type": "string",
+                "title": "Have you already received Government Subsidy under one of the following schemes?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": [
+                  "Any scheme of the Government of India",
+                  "Any scheme of the State Government"
+                ]
+              }
+            },
+            "required": [
+              "haveYouAlready"
+            ]
+          }
+        ]
+      },
+      "haveYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "doYou": {
+                "type": "string",
+                "title": "Do you seek this financial assistance for an existing unit under one of the following schemes?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": [
+                  "Prime Minister's Rozgar Yojana (PMRY)",
+                  "Rural Employment Generation Programme (REGP)",
+                  "A scheme of the Government of India",
+                  "A scheme of the State Government"
+                ]
+              }
+            },
+            "required": [
+              "doYou"
+            ]
+          }
+        ]
+      },
+      "areYouSetting": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouSetting": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "haveYou": {
+                "type": "string",
+                "title": "Have you passed 8th Standard?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYou"
+            ]
+          }
+        ]
+      },
+      "areYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYouSetting": {
+                "type": "string",
+                "title": "Are you setting one of the following type of project?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": [
+                  "A Manufacturing Sector Project Costing Above ₹10,00,000",
+                  "A Business/Service Sector Project Costing Above ₹5,00,000"
+                ]
+              }
+            },
+            "required": [
+              "areYouSetting"
+            ]
+          }
+        ]
+      },
+      "doesThe": {
+        "oneOf": []
+      },
+      "isTheUnit": {
+        "oneOf": [
+          {
+            "properties": {
+              "isTheUnit": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "doesThe": {
+                "type": "string",
+                "title": "Does the unit have potential for growth in turnover and profit with modernisation/upgrading of technology?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "doesThe"
+            ]
+          }
+        ]
+      },
+      "hasTheFirst": {
+        "oneOf": [
+          {
+            "properties": {
+              "hasTheFirst": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isTheUnit": {
+                "type": "string",
+                "title": "Is the unit profit-making with good turnover?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isTheUnit"
+            ]
+          }
+        ]
+      },
+      "hasThe": {
+        "oneOf": [
+          {
+            "properties": {
+              "hasThe": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "hasTheFirst": {
+                "type": "string",
+                "title": "Has the first loan been successfully repaid in the stipulated time?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "hasTheFirst"
+            ]
+          }
+        ]
+      },
+      "pleaseSelect": {
+        "oneOf": [
+          {
+            "properties": {
+              "pleaseSelect": {
+                "enum": [
+                  "Check Eligibility for New Enterprises (Units)"
+                ]
+              },
+              "areYou": {
+                "type": "string",
+                "title": "Are you 18 years or above in age?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYou"
+            ]
+          },
+          {
+            "properties": {
+              "pleaseSelect": {
+                "enum": [
+                  "Check Eligibility for Upgradation of Existing PMEGP/REGP/MUDRA Units"
+                ]
+              },
+              "hasThe": {
+                "type": "string",
+                "title": "Has the claimed margin money (the subsidy) been successfully adjusted on the completion of the lock-in period of 3 years?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "hasThe"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "pleaseSelect": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouSetting": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "doYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYouAlready": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "hasAny": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "hasThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "hasTheFirst": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isTheUnit": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "doesThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

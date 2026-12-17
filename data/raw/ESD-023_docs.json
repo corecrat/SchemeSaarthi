@@ -1,0 +1,78 @@
+{
+  "_id": "6776423a09be7bb7df9f13af",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Passport-size Photograph"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Aadhaar card"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Domicile certificate of Madhya Pradesh"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Caste certificate "
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Previous class passing certificate/marksheet"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Samagra ID"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Bank account details/Bank Passbook"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Other necessary documents if required "
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "\n1. Passport-size Photograph\n1. Aadhaar card\n1. Domicile certificate of Madhya Pradesh\n1. Caste certificate \n1. Previous class passing certificate/marksheet\n1. Samagra ID\n1. Bank account details/Bank Passbook\n1. Other necessary documents if required \n\n"
+  },
+  "schemeId": "6776422709be7bb7df9f1385"
+}

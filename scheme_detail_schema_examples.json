@@ -1,0 +1,82 @@
+{
+  "_schema_note": "This is the structure every scheme record needs (M1.5 metadata + M2 DB tables). Two entries below are fully populated from verified official/aggregator sources as a template. The remaining 201 schemes get this same shape filled in by the M1.2 scraper — NOT hand-typed, since eligibility numbers (income caps, age limits) change and must trace to a real source.",
+
+  "schemes": [
+    {
+      "scheme_id": "AFW-001",
+      "scheme_name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "level": "Central",
+      "state": null,
+      "category": "Agriculture & Farmer Welfare",
+      "tier": "priority",
+      "status": "verified",
+
+      "eligibility_rules": [
+        {"field": "occupation", "operator": "equals", "value": "landholding_farmer_family"},
+        {"field": "land_ownership", "operator": "equals", "value": true},
+        {"field": "is_income_tax_payer", "operator": "equals", "value": false},
+        {"field": "is_institutional_landholder", "operator": "equals", "value": false},
+        {"field": "holds_constitutional_or_elected_post", "operator": "equals", "value": false},
+        {"field": "is_serving_or_retired_govt_employee_above_grade", "operator": "equals", "value": false}
+      ],
+      "eligibility_notes": "Family = husband, wife, minor children. Verified against state land records. Jharkhand/NE states use alternative verification. Exclusions cover high-income/professional categories (doctors, engineers, lawyers), not just income tax payers.",
+
+      "benefits": {
+        "type": "cash_transfer",
+        "amount": "INR 6,000 per year",
+        "disbursal": "3 installments of INR 2,000 every 4 months, via DBT to bank account"
+      },
+
+      "documents_required": ["Aadhaar Card", "Land ownership records", "Bank account (Aadhaar-seeded)"],
+
+      "application": {
+        "mode": "online",
+        "portal": "https://pmkisan.gov.in",
+        "steps": ["Register on pmkisan.gov.in or via CSC", "Complete mandatory e-KYC (Aadhaar OTP or biometric)", "Track status via 'Know Your Status'"]
+      },
+
+      "source_urls": [
+        "https://www.myscheme.gov.in/schemes/pm-kisan",
+        "https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines(English).pdf"
+      ],
+      "last_verified": "2026-09-10"
+    },
+
+    {
+      "scheme_id": "FIN-001",
+      "scheme_name": "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+      "level": "Central",
+      "state": null,
+      "category": "Financial Inclusion & Insurance",
+      "tier": "priority",
+      "status": "verified",
+
+      "eligibility_rules": [
+        {"field": "citizenship", "operator": "equals", "value": "Indian"},
+        {"field": "age", "operator": ">=", "value": 10},
+        {"field": "existing_basic_bank_account", "operator": "equals", "value": false, "note": "existing account holders may still convert/open one; not a hard block"}
+      ],
+      "eligibility_notes": "No income criteria. Minors above a bank-defined threshold can open accounts with a guardian. Simplified 'Small Account' route exists if no Officially Valid Document is available.",
+
+      "benefits": {
+        "type": "financial_access_bundle",
+        "amount": null,
+        "details": ["Zero-balance savings account", "RuPay debit card with accidental insurance cover of INR 1,00,000", "Life cover of INR 30,000 (accounts opened 15 Aug 2014 - 31 Jan 2015 only)", "Overdraft facility after 6 months of satisfactory operation", "Access to pension and insurance products"]
+      },
+
+      "documents_required": ["Aadhaar Card (preferred, sufficient alone)", "OR one of: Voter ID / Driving Licence / PAN / Passport / NREGA Job Card", "Passport-size photograph if not Aadhaar-linked"],
+
+      "application": {
+        "mode": "offline",
+        "portal": "Nearest bank branch or Business Correspondent (Bank Mitra) outlet",
+        "steps": ["Visit bank branch or BC outlet", "Fill PMJDY account opening form", "Submit KYC document (Aadhaar or listed alternative)", "Account opened with zero balance"]
+      },
+
+      "source_urls": [
+        "https://www.pmjdy.gov.in",
+        "https://www.myscheme.gov.in/schemes/pmjdy"
+      ],
+      "last_verified": "2026-09-10"
+    }
+  ]
+}

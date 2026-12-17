@@ -1,0 +1,59 @@
+{
+  "slug": "pm-poshan",
+  "extraErrors": {
+    "age": {
+      "__errors": [
+        "should be less than 110"
+      ]
+    }
+  },
+  "schema": {
+    "type": "object",
+    "required": [
+      "IndianCitizen",
+      "School",
+      "Class"
+    ],
+    "properties": {
+      "IndianCitizen": {
+        "type": "boolean",
+        "title": "Are you an Indian citizen?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "School": {
+        "type": "boolean",
+        "title": "Are you studying in a Government School or a Government-aided school?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "Class": {
+        "type": "boolean",
+        "title": "Are you studying in Class 1st to Class 8th?",
+        "positive": "Yes",
+        "negative": "No"
+      }
+    }
+  },
+  "uiSchema": {
+    "IndianCitizen": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "School": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Class": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

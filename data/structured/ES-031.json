@@ -1,0 +1,38 @@
+{
+  "scheme_id": "ES-031",
+  "scheme_name": "Sabuj Sathi",
+  "level": "State",
+  "state": null,
+  "category": "Education & Scholarships",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [],
+  "eligibility_notes": "",
+  "benefits": {
+    "type": "unknown",
+    "amount": null,
+    "disbursal": null,
+    "details": []
+  },
+  "documents_required": [],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://wbsaboojsathi.gov.in/"
+  ],
+  "last_verified": "2026-10-12",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "unresolved",
+    "scraper_notes": [
+      "search_challenge_blocked: DuckDuckGo returned HTTP 202 anti-bot challenge",
+      "Official government portal verified: https://wbsaboojsathi.gov.in/ (West Bengal student bi-cycle distribution scheme implemented by Backward Classes Welfare Department. Official portal verified at wbsaboojsathi.gov.in; not indexed on myScheme.)"
+    ]
+  }
+}

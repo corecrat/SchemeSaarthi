@@ -1,0 +1,83 @@
+{
+  "_id": "64bfb6c9481f59106a7843c9",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Girl Child's Samagra ID."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "The family ID of the girl child."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Photo of the girl child with mother/father."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Family planning certificate (in case of second girl child)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": ""
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Note: "
+          }
+        ]
+      },
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "All the required documents can be in jpg, jpeg, png, gif, JPG, JPEG, PNG, GIF etc. formats, other than these no other format is valid."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "The size of all documents can be between 40 KB to 200 KB, less or more size is not acceptable."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "\n1. Girl Child&#39;s Samagra ID.\n1. The family ID of the girl child.\n1. Photo of the girl child with mother/father.\n1. Family planning certificate (in case of second girl child).\n\n<br>\n\nNote: \n\n1. All the required documents can be in jpg, jpeg, png, gif, JPG, JPEG, PNG, GIF etc. formats, other than these no other format is valid.\n1. The size of all documents can be between 40 KB to 200 KB, less or more size is not acceptable.\n\n"
+  },
+  "schemeId": "64bfa2e5481f59106a783b0c"
+}

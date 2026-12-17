@@ -1,0 +1,87 @@
+{
+  "scheme_id": "WCD-018",
+  "scheme_name": "Mukhyamantri - Majhi Ladki Bahin Yojana",
+  "level": "State/ UT",
+  "state": "Maharashtra",
+  "category": "Women & Child Development",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "gender",
+      "operator": "equals",
+      "value": "female"
+    },
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Maharashtra"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you between 21 and 65 years of age?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do you have a bank account linked to Aadhaar?"
+    },
+    {
+      "field": "household_annual_income",
+      "operator": "<=",
+      "value": 250000
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you an outsourced employee, voluntary worker, or contract worker with income up to ₹2,50,000/-?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do you belong to the following category"
+    }
+  ],
+  "eligibility_notes": "1. The applicant should be a female.\n1. The applicant should be a resident of Maharashtra state.\n1. The applicant's age should be between 21-65 years.\n1. The applicant should have their bank account with an Aadhaar link.\n1. The annual income of the applicant's family should not exceed ₹2,50,000/-. \n1. Outsourced employees, voluntary workers, and contract workers with income up to ₹2,50,000/- are eligible.\n1. The applicant should be any one of the following:\n\n  - Married Woman \n  - Widowed \n  - Divorced Woman\n  - Abandoned and Destitute Women \n  - One Unmarried Woman in the family\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you a female?\n- Are you a resident of Maharashtra state?\n- Are you between 21 and 65 years of age?\n- Do you have a bank account linked to Aadhaar?\n- Is your family's annual income more than ₹2,50,000/-?\n- Are you an outsourced employee, voluntary worker, or contract worker with income up to ₹2,50,000/-?\n- Do you belong to the following category",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹1,500",
+    "disbursal": null,
+    "details": [
+      "- Financial Assistance of ₹1,500/- per month."
+    ]
+  },
+  "documents_required": [
+    "Photograph of the Beneficiary Woman",
+    "Aadhaar Card",
+    "Domicile Certificate (If the Domicile Certificate is not available, any one of the following can be submitted: Ration Card issued before 15 years, Voter ID card issued before 15 years, Birth Certificate, or School Leaving Certificate).",
+    "For Women Born Abroad (Submit the Husband's Ration Card issued before 15 years, Voter ID card issued before 15 years, Birth Certificate, School Leaving Certificate, or Domicile Certificate).",
+    "Income Certificate (Not required if the woman has a Yellow or Orange Ration Card. Required if the woman has a White Ration Card or no Ration Card).",
+    "Marriage Certificate (If your name is not listed on the Ration Card and you are newly married, your husband’s Ration Card can be used as proof of income)",
+    "Bank Account Details (account should be Aadhaar-linked)",
+    "Affirmation Letter"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/mmlby",
+    "https://ladlibahinstorage.s3.ap-south-1.amazonaws.com/site-pdf/%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%95+%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%E0%A4%A6%E0%A4%BF.%E0%A5%A8%E0%A5%AD.%E0%A5%A6%E0%A5%AD.%E0%A5%A8%E0%A5%AA.pdf#toolbar=0"
+  ],
+  "last_verified": "2026-10-03",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "mmlby",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "scheme_id": "ES-005",
+  "scheme_name": "National Fellowship For OBC Students",
+  "level": "Central",
+  "state": null,
+  "category": "Education & Scholarships",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you an “Other Backward Class (OBC)” Community?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you obtained placement in a University/IIT/Institution?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you pursuing a regular and full-time M.Phil./PhD course at a University/Research Institution?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you an employee of any University/College/Educational institution/Central/State/UT Government?"
+    }
+  ],
+  "eligibility_notes": "The eligibility conditions are as per notification for UGC-NET and CSIR-UGC-NET examinations. \n\n1. The other Backward Class (OBC) candidates qualifying for the award of NFOBC will be eligible to receive a fellowship subject to finding placement in the University/IITs/Institutions. \n1. The validity period of the offer is 3 years with effect from the date of issue of the JRF Award letter. However, in the case of candidates who have already joined M/Phil. /Ph.D. the date of commencement of fellowship shall be from the date of declaration of result of NFOBC or date of their joining, whichever is later.\n1. Students belonging to the Other Backward Class (OBC) category once considered eligible for the fellowship shall not be entitled to any other benefits from the Central or State Government or any other body like UGC offering similar benefits to avoid duplication and increase coverage. Only those, doing regular and full-time M./Phil. /Ph.D. course of a University/Research Institution shall be eligible for the fellowship. \n1. After two years, if the progress in the research work of the awardee is found satisfactory, his/her tenure will be extended for a further period of three years as Senior Research Fellow (SRF). The research work will be assessed as per the UGC norms. The total period of award of JRF and SRF shall not exceed a period of 5 years.\n1. At least 4% of the total seats should be reserved for students with disabilities while making a selection of candidates for the award of fellowships by the UGC.\n1. Employees of any University/College/Educational institution/Central/State/UT Government shall be excluded from availing the fellowship, even if they are on study leave or Extra Ordinary Leave (EOL) to pursue M.Phil./Ph.D.\n\nSelection Procedure\n\n1. The selection of students will be made on the basis of merit in each UGC-NET-JRF and CSIR-NET-JRF examination and will be made twice a year. \n1. However, preference will be given to such students who have secured admission. In case sufficient such candidates are not available, candidates who have not secured admission will also be selected in the order of merit in the NET examination. A separate merit list would be drawn up for such candidates if required.\n1. The qualified candidates have to enroll in universities/institutions/colleges recognized under: \n\n- Under Sections 2 (f) of the UGC Act, 1956, i.e., Universities established under Central, Provincial, or State Acts or any other institution recognized by UGC.\n- Grant-in-Aid Deemed Universities under Section 3 of the UGC Act, i.e., institutions for higher education notified by the Central Government to be deemed Universities, in consultation with UGC.\n- Universities/Institutions funded by State/ Central Government.\n- Institutions of National Important as notified by the Ministry of Human Resource Development. (mhrd.gov.in/institutions-national-importance)\n- The decision of the UGC regarding to awarding the fellowship shall be final and no appeal could be filed against it.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you an “Other Backward Class (OBC)” Community?\n- Have you obtained placement in a University/IIT/Institution?\n- Are you pursuing a regular and full-time M.Phil./PhD course at a University/Research Institution?\n- Are you an employee of any University/College/Educational institution/Central/State/UT Government?",
+  "benefits": {
+    "type": "ration",
+    "amount": "₹ 31,000",
+    "disbursal": null,
+    "details": [
+      "Number of Slots for Fellowship - \n\n1. The total number of slots for NFOBC under the scheme is 1000 per year. Out of 1000 slots available under this scheme, 750 will be allocated for the subjects under National Eligibility Test – Junior Research Fellowship (NET-JRF) of UGC and the remaining 250 UGC-Council of Scientific and Industrial Research (UGC-CSIR) NET-JRF joint test (for Science streams).\n1. These 1000 slots will be over and above the OBC Students selected under the normal reservation poli"
+    ]
+  },
+  "documents_required": [
+    "1. Aadhaar Number",
+    "2. Caste Certificate",
+    "3. Parent’s Annual Income Certificate (issued by the competent authority)",
+    "4. Passport-size Photograph and Signature",
+    "5. Mark-sheet of Masters Degree",
+    "6. Declaration/Certificate from Head of Department/Institution or University/College",
+    "7. Proof of Physical Disability (if required)",
+    "8. Bank Details"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/nfos",
+    "https://www.ugc.ac.in/pdfnews/8896061_Guideines---National-Fellowship-for-OBC-students-(NFOBC)-(w.e.f.-April-2019).pdf"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "nfos",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

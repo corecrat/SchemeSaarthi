@@ -1,0 +1,37 @@
+{
+  "_id": "628c87d51695b5b8b714220c",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ul_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Death Certificate of husband – With the name of the surviving wife(widow)."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "BPL Card."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Age Proof - For age, the birth certificate or school certificate may be relied on. In their absence ration card and EPIC may be considered. If there is no valid document, any Medical Officer of any government hospital may be authorized to issue the age certificate."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "schemeId": "628c79f250b52bb011ccb5ee"
+}

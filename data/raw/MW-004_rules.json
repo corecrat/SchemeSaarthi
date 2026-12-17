@@ -1,0 +1,166 @@
+{
+  "slug": "manf",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "doYou"
+    ],
+    "properties": {
+      "doYou": {
+        "type": "string",
+        "title": "Do you belong to one of the following minority communities?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": [
+          "Buddhist ",
+          " Christian ",
+          "Jain ",
+          "Muslim ",
+          " Sikh ",
+          "Zoroastrian (Parsi) "
+        ]
+      }
+    },
+    "dependencies": {
+      "areYou": {
+        "oneOf": []
+      },
+      "haveYouEver": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYouEver": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "areYou": {
+                "type": "string",
+                "title": "Are you currently employed at any university, college, educational institution, or central, state, or union territory government?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYou"
+            ]
+          }
+        ]
+      },
+      "haveYouCompleted": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYouCompleted": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "haveYouEver": {
+                "type": "string",
+                "title": "Have you ever completely or partially availed any fellowship earlier? ",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYouEver"
+            ]
+          }
+        ]
+      },
+      "haveYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "haveYouCompleted": {
+                "type": "string",
+                "title": "Have you completed your research work within the period of fellowship?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYouCompleted"
+            ]
+          }
+        ]
+      },
+      "doYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "doYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "haveYou": {
+                "type": "string",
+                "title": "Have you qualified for the UGC-NET or Joint CSIR-UGC NET examination?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYou"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "doYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYouCompleted": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYouEver": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

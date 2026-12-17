@@ -1,0 +1,89 @@
+{
+  "scheme_id": "ESD-023",
+  "scheme_name": "Mukhya Mantri Seekho Kamao Yojana",
+  "level": "State/ UT",
+  "state": "Madhya Pradesh",
+  "category": "Employment & Skill Development",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [],
+  "eligibility_notes": "1. The applicant should be between 18 to 29 years of age.\n1. The applicant should be a resident of Madhya Pradesh.\n1. The applicant should be educated with a minimum qualification of 12th pass, ITI, or higher.\n1. The applicant should be designated as a “Student-Trainee” upon selection.",
+  "benefits": {
+    "type": "skill_training",
+    "amount": "₹1 lakh",
+    "disbursal": null,
+    "details": [
+      "- Skill Enhancement: Offers practical training to improve job readiness.\n- Stipend Support: Provides up to ₹1 lakh as financial aid during training.\n- 12th Pass: ₹8,000 per month.\n- ITI Pass: ₹8,500 per month.\n- Diploma Pass: ₹9,000 per month.\n- Graduate or Higher Qualification: ₹10,000 per month."
+    ],
+    "amount_tiers": [
+      {
+        "label": "Skill Enhancement",
+        "amount": "Offers practical training to improve job readiness."
+      },
+      {
+        "label": "Stipend Support",
+        "amount": "Provides up to ₹1 lakh as financial aid during training.",
+        "max": 100000
+      },
+      {
+        "label": "12th Pass",
+        "amount": "₹8,000 per month.",
+        "max": 8000
+      },
+      {
+        "label": "ITI Pass",
+        "amount": "₹8,500 per month.",
+        "max": 8500
+      },
+      {
+        "label": "Diploma Pass",
+        "amount": "₹9,000 per month.",
+        "max": 9000
+      },
+      {
+        "label": "Graduate or Higher Qualification",
+        "amount": "₹10,000 per month.",
+        "max": 10000
+      }
+    ]
+  },
+  "documents_required": [
+    "1. Passport-size Photograph",
+    "1. Aadhaar card",
+    "1. Domicile certificate of Madhya Pradesh",
+    "1. Caste certificate",
+    "1. Previous class passing certificate/marksheet",
+    "1. Samagra ID",
+    "1. Bank account details/Bank Passbook",
+    "1. Other necessary documents if required",
+    "2. Aadhaar card",
+    "3. Domicile certificate of Madhya Pradesh",
+    "4. Caste certificate",
+    "5. Previous class passing certificate/marksheet",
+    "6. Samagra ID",
+    "7. Bank account details/Bank Passbook",
+    "8. Other necessary documents if required"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/mmsky",
+    "https://mmsky.mp.gov.in/?page=lgdprhvrT0r2JtVen1lRzQ%3D%3D",
+    "https://mmsky.mp.gov.in/Web/Candidate/Registration",
+    "https://mmsky.mp.gov.in/WEB/assets/Docs/Mukhya%20Mantri%20Seekho%20Kamao%20Yojana%20Govt%20Order_19.05.2023.pdf"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "mmsky",
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "No structured eligibility schema from rules.myscheme.gov.in"
+    ]
+  }
+}

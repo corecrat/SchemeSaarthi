@@ -1,0 +1,55 @@
+{
+  "scheme_id": "AFW-021",
+  "scheme_name": "Mukhyamantri Saur Krishi Vahini Yojana",
+  "level": "State",
+  "state": "Maharashtra",
+  "category": "Agriculture & Farmer Welfare",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Maharashtra"
+    },
+    {
+      "field": "occupation",
+      "operator": "equals",
+      "value": "farmer"
+    }
+  ],
+  "eligibility_notes": "Solar feeder scheme providing reliable, daytime power supply to agricultural pumps for farmers across Maharashtra.\n\nEligibility Criteria:\n- state = Maharashtra\n- occupation = farmer",
+  "benefits": {
+    "type": "subsidy",
+    "amount": null,
+    "details": [
+      "Subsidized daytime solar electricity for agricultural pump sets."
+    ]
+  },
+  "documents_required": [
+    "Land 7/12 Extract",
+    "Electricity Connection Number",
+    "Aadhaar Card"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://www.mahadiscom.in/",
+    "steps": [
+      "Apply via official portal: https://www.mahadiscom.in/"
+    ]
+  },
+  "source_urls": [
+    "https://www.mahadiscom.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://www.mahadiscom.in/"
+    ]
+  }
+}

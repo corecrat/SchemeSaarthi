@@ -1,0 +1,69 @@
+{
+  "slug": "aaby",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "Age",
+      "BPL",
+      "Employed",
+      "Covered"
+    ],
+    "properties": {
+      "Age": {
+        "type": "boolean",
+        "title": "Is your age between 18 and 59 years?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "BPL": {
+        "type": "boolean",
+        "title": "Do you belong to a household below the poverty line, with an annual income not exceeding Rs. 1,00,000?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "Employed": {
+        "type": "boolean",
+        "title": "Are you employed in any of the following sectors",
+        "points": [
+          "landless agricultural labourers, rural artisans, fishermen, weavers, handicraft artisans, and people engaged in similar activities in rural areas. Additionally, the scheme also extends coverage to persons involved in the following activities in urban areas - street vendors, ragpickers, and sanitation workers"
+        ],
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "Covered": {
+        "type": "boolean",
+        "title": "Are you covered under any other social security scheme, such as the National Pension Scheme, Employees State Insurance Scheme, or any other government-run life insurance scheme?",
+        "positive": "Yes",
+        "negative": "No"
+      }
+    }
+  },
+  "uiSchema": {
+    "Age": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "BPL": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Employed": {
+      "ui:widget": "infoButton",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Covered": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

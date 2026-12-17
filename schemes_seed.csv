@@ -1,0 +1,204 @@
+scheme_id,scheme_name,level,state,category,tier,source_url
+AFW-001,PM-KISAN (Pradhan Mantri Kisan Samman Nidhi),Central,,Agriculture & Farmer Welfare,priority,https://www.myscheme.gov.in/schemes/pm-kisan
+AFW-002,Pradhan Mantri Fasal Bima Yojana (PMFBY),Central,,Agriculture & Farmer Welfare,priority,https://www.myscheme.gov.in/schemes/pmfby
+AFW-003,Pradhan Mantri Krishi Sinchayee Yojana (PMKSY),Central,,Agriculture & Farmer Welfare,extended,
+AFW-004,Kisan Credit Card (KCC) Scheme,Central,,Agriculture & Farmer Welfare,extended,https://www.myscheme.gov.in/schemes/kcc
+AFW-005,Soil Health Card Scheme,Central,,Agriculture & Farmer Welfare,extended,
+AFW-006,National Food Security Mission (NFSM),Central,,Agriculture & Farmer Welfare,extended,
+AFW-007,Rashtriya Krishi Vikas Yojana (RKVY),Central,,Agriculture & Farmer Welfare,extended,
+AFW-008,PM-AASHA,Central,,Agriculture & Farmer Welfare,extended,
+AFW-009,e-NAM (National Agriculture Market),Central,,Agriculture & Farmer Welfare,extended,
+AFW-010,Paramparagat Krishi Vikas Yojana (PKVY),Central,,Agriculture & Farmer Welfare,extended,https://www.myscheme.gov.in/schemes/pkvy
+AFW-011,Sub-Mission on Agricultural Mechanization (SMAM),Central,,Agriculture & Farmer Welfare,extended,https://www.myscheme.gov.in/schemes/smam
+AFW-012,National Mission on Sustainable Agriculture (NMSA),Central,,Agriculture & Farmer Welfare,extended,
+AFW-013,"Formation & Promotion of 10,000 FPOs",Central,,Agriculture & Farmer Welfare,extended,
+AFW-014,Agriculture Infrastructure Fund (AIF),Central,,Agriculture & Farmer Welfare,extended,
+AFW-015,National Beekeeping and Honey Mission (NBHM),Central,,Agriculture & Farmer Welfare,extended,
+AFW-016,Interest Subvention Scheme for Farmers,Central,,Agriculture & Farmer Welfare,extended,
+AFW-017,Pradhan Mantri Kisan Maandhan Yojana (PM-KMY),Central,,Agriculture & Farmer Welfare,extended,
+AFW-018,National Livestock Mission,Central,,Agriculture & Farmer Welfare,extended,
+AFW-019,Pradhan Mantri Matsya Sampada Yojana (PMMSY),Central,,Agriculture & Farmer Welfare,extended,https://www.myscheme.gov.in/schemes/pmmsy
+AFW-020,Dairy Entrepreneurship Development Scheme (DEDS),Central,,Agriculture & Farmer Welfare,extended,
+ES-001,National Means-cum-Merit Scholarship Scheme (NMMSS),Central,,Education & Scholarships,extended,https://www.myscheme.gov.in/schemes/nmmss
+ES-002,Post-Matric Scholarship for SC Students,Central,,Education & Scholarships,priority,
+ES-003,Post-Matric Scholarship for ST Students,Central,,Education & Scholarships,priority,
+ES-004,Post-Matric Scholarship for OBC Students,Central,,Education & Scholarships,priority,
+ES-005,National Fellowship for OBC Students,Central,,Education & Scholarships,extended,https://www.myscheme.gov.in/schemes/nfos
+ES-006,National Scheme of Incentive to Girls for Secondary Education (NSIGSE),Central,,Education & Scholarships,extended,https://www.myscheme.gov.in/schemes/nsigse
+ES-007,Central Sector Scheme of Scholarship for College/University Students,Central,,Education & Scholarships,extended,
+ES-008,AICTE Pragati Scholarship for Girls,Central,,Education & Scholarships,extended,
+ES-009,PM YASASVI Scholarship Scheme,Central,,Education & Scholarships,extended,
+ES-010,Samagra Shiksha Abhiyan,Central,,Education & Scholarships,extended,
+ES-011,PM POSHAN (Mid-Day Meal Scheme),Central,,Education & Scholarships,extended,
+ES-012,Ishan Uday Scholarship Scheme (NE Region),Central,,Education & Scholarships,extended,
+ES-013,Top Class Education Scheme for SC Students,Central,,Education & Scholarships,extended,
+ES-014,National Overseas Scholarship Scheme,Central,,Education & Scholarships,extended,https://www.myscheme.gov.in/schemes/nos-sc
+ES-015,INSPIRE Scholarship,Central,,Education & Scholarships,extended,
+ES-016,Central Sector Interest Subsidy Scheme (Education Loans),Central,,Education & Scholarships,extended,
+ES-017,National Talent Search Examination (NTSE) Scholarship,Central,,Education & Scholarships,extended,
+ES-018,PM eVIDYA,Central,,Education & Scholarships,extended,
+ES-020,Vidyanjali Scheme,Central,,Education & Scholarships,extended,
+ES-021,Kasturba Gandhi Balika Vidyalaya Scheme,Central,,Education & Scholarships,extended,
+ES-022,Rashtriya Uchchatar Shiksha Abhiyan (RUSA),Central,,Education & Scholarships,extended,
+HW-001,Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (PM-JAY),Central,,Health & Wellness,priority,https://www.myscheme.gov.in/schemes/ab-pmjay
+HW-002,Ayushman Bharat Digital Mission,Central,,Health & Wellness,extended,
+HW-003,Janani Suraksha Yojana (JSY),Central,,Health & Wellness,extended,
+HW-004,Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA),Central,,Health & Wellness,extended,https://www.myscheme.gov.in/schemes/pmsma
+HW-005,Rashtriya Bal Swasthya Karyakram (RBSK),Central,,Health & Wellness,extended,
+HW-006,National Health Mission (NHM),Central,,Health & Wellness,extended,
+HW-007,Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP),Central,,Health & Wellness,extended,https://www.myscheme.gov.in/schemes/pmbjp
+HW-008,Mission Indradhanush,Central,,Health & Wellness,extended,
+HW-009,ASHA Scheme,Central,,Health & Wellness,extended,
+HW-010,National TB Elimination Programme (Ni-kshay),Central,,Health & Wellness,extended,
+HW-011,Rashtriya Arogya Nidhi,Central,,Health & Wellness,extended,
+HW-012,Pradhan Mantri National Dialysis Programme,Central,,Health & Wellness,extended,
+HW-013,National Programme for Health Care of the Elderly (NPHCE),Central,,Health & Wellness,extended,
+HW-014,Universal Immunization Programme,Central,,Health & Wellness,extended,
+ESD-001,Pradhan Mantri Kaushal Vikas Yojana (PMKVY),Central,,Employment & Skill Development,priority,
+ESD-002,Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY),Central,,Employment & Skill Development,extended,
+ESD-003,National Career Service (NCS),Central,,Employment & Skill Development,extended,
+ESD-004,Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA),Central,,Employment & Skill Development,extended,https://www.myscheme.gov.in/schemes/mgnrega
+ESD-005,Skill India Mission,Central,,Employment & Skill Development,extended,
+ESD-006,Jan Shikshan Sansthan Scheme,Central,,Employment & Skill Development,extended,
+ESD-007,National Apprenticeship Promotion Scheme (NAPS),Central,,Employment & Skill Development,extended,https://www.myscheme.gov.in/schemes/naps
+ESD-008,Prime Minister's Employment Generation Programme (PMEGP),Central,,Employment & Skill Development,priority,https://www.myscheme.gov.in/schemes/pmegp
+ESD-009,e-Shram Portal Registration,Central,,Employment & Skill Development,extended,
+ESD-010,Deendayal Antyodaya Yojana - NULM (Urban),Central,,Employment & Skill Development,extended,
+ESD-011,Deendayal Antyodaya Yojana - NRLM (Rural),Central,,Employment & Skill Development,extended,https://www.myscheme.gov.in/schemes/day-nrlm
+ESD-012,Startup India Seed Fund Scheme,Central,,Employment & Skill Development,extended,
+ESD-013,PM Vishwakarma Yojana,Central,,Employment & Skill Development,extended,
+ESD-014,Rozgar Mela Initiative,Central,,Employment & Skill Development,extended,
+BE-001,Pradhan Mantri MUDRA Yojana (PMMY),Central,,Business & Entrepreneurship,priority,https://www.myscheme.gov.in/schemes/pmmy
+BE-002,Credit Guarantee Fund Scheme for Micro & Small Enterprises (CGTMSE),Central,,Business & Entrepreneurship,extended,
+BE-003,Startup India,Central,,Business & Entrepreneurship,extended,
+BE-004,Emergency Credit Line Guarantee Scheme (ECLGS),Central,,Business & Entrepreneurship,extended,
+BE-005,Interest Subvention Scheme for MSMEs,Central,,Business & Entrepreneurship,extended,
+BE-006,Public Procurement Policy for MSEs,Central,,Business & Entrepreneurship,extended,
+BE-007,Credit Linked Capital Subsidy Scheme (CLCSS),Central,,Business & Entrepreneurship,extended,
+BE-008,Zero Defect Zero Effect (ZED) Certification Scheme,Central,,Business & Entrepreneurship,extended,
+BE-009,Udyam Registration,Central,,Business & Entrepreneurship,extended,
+BE-010,Raising and Accelerating MSME Performance (RAMP),Central,,Business & Entrepreneurship,extended,
+BE-011,National SC-ST Hub,Central,,Business & Entrepreneurship,extended,
+BE-012,Trade Related Entrepreneurship Assistance & Development (TREAD) for Women,Central,,Business & Entrepreneurship,extended,
+BE-013,Coir Vikas Yojana,Central,,Business & Entrepreneurship,extended,
+BE-014,SFURTI Scheme,Central,,Business & Entrepreneurship,extended,
+BE-015,Stand-Up India Scheme,Central,,Business & Entrepreneurship,priority,https://www.myscheme.gov.in/schemes/sui
+HS-001,Pradhan Mantri Awas Yojana - Gramin (PMAY-G),Central,,Housing & Shelter,priority,https://www.myscheme.gov.in/schemes/pmay-g
+HS-002,Pradhan Mantri Awas Yojana - Urban 2.0 (PMAY-U),Central,,Housing & Shelter,priority,https://www.myscheme.gov.in/schemes/pmay-u
+HS-003,Credit Linked Subsidy Scheme (CLSS),Central,,Housing & Shelter,extended,
+HS-004,Affordable Rental Housing Complexes (ARHC),Central,,Housing & Shelter,extended,
+HS-005,Rajiv Rinn Yojana,Central,,Housing & Shelter,extended,
+HS-006,National Urban Housing Fund,Central,,Housing & Shelter,extended,
+HS-007,Indira Awas Yojana (Legacy - folded into PMAY-G),Central,,Housing & Shelter,extended,
+HS-008,Deen Dayal Antyodaya Yojana - Housing Component,Central,,Housing & Shelter,extended,
+WCD-001,Pradhan Mantri Matru Vandana Yojana (PMMVY),Central,,Women & Child Development,extended,https://www.myscheme.gov.in/schemes/pmmvy
+WCD-002,Mission Shakti,Central,,Women & Child Development,extended,
+WCD-003,One Stop Centre Scheme (Sakhi),Central,,Women & Child Development,extended,
+WCD-004,Working Women Hostel Scheme,Central,,Women & Child Development,extended,
+WCD-005,Mahila Shakti Kendra,Central,,Women & Child Development,extended,
+WCD-006,National Creche Scheme,Central,,Women & Child Development,extended,
+WCD-007,Swadhar Greh Scheme,Central,,Women & Child Development,extended,
+WCD-008,Support to Training & Employment Programme for Women (STEP),Central,,Women & Child Development,extended,
+WCD-009,Rashtriya Mahila Kosh,Central,,Women & Child Development,extended,
+WCD-010,PM POSHAN (Pradhan Mantri Poshan Shakti Nirman),Central,,Women & Child Development,priority,https://www.myscheme.gov.in/schemes/pm-poshan
+WCD-011,Beti Bachao Beti Padhao,Central,,Women & Child Development,priority,https://www.myscheme.gov.in/schemes/bbbp
+WCD-012,Sukanya Samriddhi Yojana,Central,,Women & Child Development,priority,https://www.myscheme.gov.in/schemes/ssy
+WCD-013,Pradhan Mantri Ujjwala Yojana,Central,,Women & Child Development,extended,https://www.myscheme.gov.in/schemes/pmuy
+SSP-001,Atal Pension Yojana (APY),Central,,Social Security & Pension,priority,https://www.myscheme.gov.in/schemes/apy
+SSP-002,Pradhan Mantri Shram Yogi Maandhan (PM-SYM),Central,,Social Security & Pension,extended,https://www.myscheme.gov.in/schemes/pm-sym
+SSP-003,National Family Benefit Scheme (NFBS),Central,,Social Security & Pension,priority,https://www.myscheme.gov.in/schemes/nfbs
+SSP-003-ANNAPURNA,Annapurna Scheme,Central,,Social Security & Pension,extended,
+SSP-004,Indira Gandhi National Widow Pension Scheme,Central,,Social Security & Pension,priority,https://www.myscheme.gov.in/schemes/ignwps
+SSP-005,Indira Gandhi National Disability Pension Scheme,Central,,Social Security & Pension,priority,https://www.myscheme.gov.in/schemes/igndps
+SSP-006,Employees' Pension Scheme (EPS-95),Central,,Social Security & Pension,extended,
+SSP-007,Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY),Central,,Social Security & Pension,priority,https://www.myscheme.gov.in/schemes/pmjjby
+SSP-008,Pradhan Mantri Suraksha Bima Yojana (PMSBY),Central,,Social Security & Pension,extended,https://www.myscheme.gov.in/schemes/pmsby
+SSP-009,National Pension System (NPS),Central,,Social Security & Pension,extended,
+SSP-010,Employees' State Insurance Scheme (ESIC),Central,,Social Security & Pension,extended,
+SSP-011,Universal Social Security Scheme for Unorganised Workers,Central,,Social Security & Pension,extended,
+MW-001,Pre-Matric Scholarship for Minorities,Central,,Minority Welfare,extended,
+MW-002,Post-Matric Scholarship for Minorities,Central,,Minority Welfare,priority,
+MW-003,Merit-cum-Means Scholarship for Minorities,Central,,Minority Welfare,extended,
+MW-004,Maulana Azad National Fellowship,Central,,Minority Welfare,extended,https://www.myscheme.gov.in/schemes/manf
+MW-005,Nai Udaan Scheme,Central,,Minority Welfare,extended,
+MW-006,Seekho Aur Kamao Scheme,Central,,Minority Welfare,extended,
+MW-007,Nai Manzil Scheme,Central,,Minority Welfare,extended,
+MW-008,Padho Pardesh Scheme,Central,,Minority Welfare,extended,
+DW-001,Assistance to Disabled Persons Scheme (ADIP),Central,,Disability Welfare,extended,
+DW-002,Deendayal Disabled Rehabilitation Scheme (DDRS),Central,,Disability Welfare,extended,
+DW-003,Accessible India Campaign (Sugamya Bharat Abhiyan),Central,,Disability Welfare,extended,
+DW-004,National Fellowship for Students with Disabilities,Central,,Disability Welfare,extended,
+DW-005,Scheme for Implementation of Persons with Disabilities Act (SIPDA),Central,,Disability Welfare,extended,
+DW-006,Unique Disability ID (UDID) Scheme,Central,,Disability Welfare,priority,https://www.myscheme.gov.in/schemes/udid
+DW-007,NHFDC Loan Schemes for Persons with Disabilities,Central,,Disability Welfare,extended,
+DW-008,AICTE Saksham Scholarship for Specially Abled Students,Central,,Disability Welfare,extended,
+FII-001,Pradhan Mantri Jan Dhan Yojana (PMJDY),Central,,Financial Inclusion & Insurance,priority,https://www.myscheme.gov.in/schemes/pmjdy
+FII-002,Direct Benefit Transfer (DBT) Mission,Central,,Financial Inclusion & Insurance,extended,
+FII-003,Atal Bimit Vyakti Kalyan Yojana (ABVKY),Central,,Financial Inclusion & Insurance,extended,https://www.myscheme.gov.in/schemes/abvky
+FII-004,Aam Aadmi Bima Yojana (Legacy),Central,,Financial Inclusion & Insurance,extended,https://www.myscheme.gov.in/schemes/aaby
+FII-005,Kisan Vikas Patra (KVP),Central,,Financial Inclusion & Insurance,extended,
+FII-006,Public Provident Fund (PPF),Central,,Financial Inclusion & Insurance,extended,
+FII-007,National Savings Certificate (NSC),Central,,Financial Inclusion & Insurance,extended,
+FII-008,Senior Citizens Savings Scheme (SCSS),Central,,Financial Inclusion & Insurance,extended,https://www.myscheme.gov.in/schemes/scss
+FII-009,Mahila Samman Savings Certificate,Central,,Financial Inclusion & Insurance,extended,https://www.myscheme.gov.in/schemes/mssc
+FII-010,Jan Suraksha Schemes (Umbrella),Central,,Financial Inclusion & Insurance,extended,
+SCW-001,Rashtriya Vayoshri Yojana,Central,,Senior Citizen Welfare,extended,
+SCW-002,Atal Vayo Abhyuday Yojana (AVYAY),Central,,Senior Citizen Welfare,extended,
+SCW-003,Pradhan Mantri Vaya Vandana Yojana (PMVVY),Central,,Senior Citizen Welfare,extended,
+SCW-004,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),Central,,Senior Citizen Welfare,priority,https://www.myscheme.gov.in/schemes/ignoaps
+WCD-014,Mukhyamantri Kanya Utthan Yojana,State,Bihar,Women & Child Development,priority,
+ES-023,Bihar Student Credit Card Scheme,State,Bihar,Education & Scholarships,extended,https://www.myscheme.gov.in/schemes/bsccs
+ES-024,Mukhyamantri Kalyan Chatravritti Yojana,State,Bihar,Education & Scholarships,extended,
+SSP-012,Saat Nischay Yojana (Umbrella),State,Bihar,Social Security & Pension,extended,
+SCW-005,Mukhyamantri Vridhajan Pension Yojana,State,Bihar,Senior Citizen Welfare,extended,
+BE-016,Bihar Laghu Udyami Yojana,State,Bihar,Business & Entrepreneurship,extended,
+ESD-015,Kushal Yuva Program,State,Bihar,Employment & Skill Development,extended,
+DW-009,Mukhyamantri Nishakt Chatra Protsahan Yojana,State,Bihar,Disability Welfare,extended,
+WCD-015,UP Kanya Sumangala Yojana,State,Uttar Pradesh,Women & Child Development,priority,
+ES-025,UP Free Laptop/Tablet Distribution Scheme,State,Uttar Pradesh,Education & Scholarships,extended,
+ESD-016,Mukhyamantri Yuva Swarozgar Yojana,State,Uttar Pradesh,Employment & Skill Development,extended,https://www.myscheme.gov.in/schemes/mysy
+SCW-006,UP Vridha Pension Yojana,State,Uttar Pradesh,Senior Citizen Welfare,extended,
+WCD-016,Mukhyamantri Kanya Vivah Yojana (UP),State,Uttar Pradesh,Women & Child Development,extended,https://www.myscheme.gov.in/schemes/mkvy
+SSP-013,UP Family ID Scheme,State,Uttar Pradesh,Social Security & Pension,extended,
+BE-017,One District One Product (ODOP) UP,State,Uttar Pradesh,Business & Entrepreneurship,extended,
+DW-010,UP Divyang Pension Yojana,State,Uttar Pradesh,Disability Welfare,extended,
+HW-015,Mahatma Jyotirao Phule Jan Arogya Yojana,State,Maharashtra,Health & Wellness,priority,https://www.myscheme.gov.in/schemes/mjpjay
+WCD-017,Majhi Kanya Bhagyashree Yojana,State,Maharashtra,Women & Child Development,extended,
+ES-026,Rajarshi Chhatrapati Shahu Maharaj Scholarship,State,Maharashtra,Education & Scholarships,extended,
+ESD-017,Mukhyamantri Rojgar Nirmiti Karyakram,State,Maharashtra,Employment & Skill Development,extended,
+WCD-018,Mukhyamantri Majhi Ladki Bahin Yojana,State,Maharashtra,Women & Child Development,priority,https://www.myscheme.gov.in/schemes/mmlby
+SCW-007,Shravan Bal Seva Rajya Nivrutti Vetan Yojana,State,Maharashtra,Senior Citizen Welfare,extended,
+ESD-018,Maharashtra Berojgari Bhatta Scheme,State,Maharashtra,Employment & Skill Development,extended,
+AFW-021,Mukhyamantri Saur Krishi Vahini Yojana,State,Maharashtra,Agriculture & Farmer Welfare,extended,
+HW-016,Mukhyamantri Chiranjeevi Swasthya Bima Yojana,State,Rajasthan,Health & Wellness,priority,https://www.myscheme.gov.in/schemes/mcsby
+WCD-019,Rajasthan Kanyadan Yojana,State,Rajasthan,Women & Child Development,extended,
+ESD-019,Mukhyamantri Yuva Sambal Yojana,State,Rajasthan,Employment & Skill Development,extended,
+WCD-020,Rajshree Yojana,State,Rajasthan,Women & Child Development,extended,
+ESD-020,Indira Gandhi Shehri/Grameen Rojgar Guarantee Yojana,State,Rajasthan,Employment & Skill Development,extended,
+DW-011,Mukhyamantri Vishesh Yogyajan Swavalamban Yojana,State,Rajasthan,Disability Welfare,extended,
+ES-027,Devnarayan Scholarship Scheme,State,Rajasthan,Education & Scholarships,extended,
+ES-028,Anuprati Yojana,State,Rajasthan,Education & Scholarships,extended,
+ES-029,Pudhumai Penn Scheme,State,Tamil Nadu,Education & Scholarships,extended,https://www.myscheme.gov.in/schemes/pudhumai-penn-scheme
+ES-030,Moovalur Ramamirtham Ammaiyar Higher Education Assurance Scheme,State,Tamil Nadu,Education & Scholarships,extended,
+HW-017,Tamil Nadu Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS),State,Tamil Nadu,Health & Wellness,priority,https://www.myscheme.gov.in/schemes/cmchis
+ESD-021,Naan Mudhalvan Scheme,State,Tamil Nadu,Employment & Skill Development,extended,
+WCD-021,Kalaignar Magalir Urimai Thogai Thittam,State,Tamil Nadu,Women & Child Development,extended,
+WCD-022,Free Bus Travel Scheme for Women (TN),State,Tamil Nadu,Women & Child Development,extended,
+SCW-008,Tamil Nadu Old Age Pension Scheme,State,Tamil Nadu,Senior Citizen Welfare,extended,
+WCD-023,Marriage Assistance Scheme for Poor Women,State,Tamil Nadu,Women & Child Development,extended,
+WCD-024,Kanyashree Prakalpa,State,West Bengal,Women & Child Development,extended,
+HW-018,Swasthya Sathi,State,West Bengal,Health & Wellness,extended,
+ESD-022,Yuvashree Prakalpa,State,West Bengal,Employment & Skill Development,extended,
+ES-031,Sabuj Sathi,State,West Bengal,Education & Scholarships,extended,
+WCD-025,Rupashree Prakalpa,State,West Bengal,Women & Child Development,extended,
+WCD-026,Lakshmir Bhandar,State,West Bengal,Women & Child Development,priority,https://www.myscheme.gov.in/schemes/lbs-wb
+AFW-022,Krishak Bandhu,State,West Bengal,Agriculture & Farmer Welfare,extended,
+DW-012,Manabik Pension Scheme,State,West Bengal,Disability Welfare,extended,
+WCD-027,Ladli Laxmi Yojana,State,Madhya Pradesh,Women & Child Development,priority,https://www.myscheme.gov.in/schemes/lly
+WCD-028,Mukhyamantri Kanya Vivah Yojana (MP),State,Madhya Pradesh,Women & Child Development,extended,
+ESD-023,Mukhyamantri Seekho Kamao Yojana,State,Madhya Pradesh,Employment & Skill Development,extended,https://www.myscheme.gov.in/schemes/mmsky
+SSP-014,Sambal Yojana,State,Madhya Pradesh,Social Security & Pension,extended,
+SCW-009,Mukhyamantri Tirth Darshan Yojana,State,Madhya Pradesh,Senior Citizen Welfare,extended,https://www.myscheme.gov.in/schemes/mtdy
+ES-032,Mukhyamantri Medhavi Vidyarthi Yojana,State,Madhya Pradesh,Education & Scholarships,extended,https://www.myscheme.gov.in/schemes/mmvy
+WCD-029,Ladli Bahna Yojana,State,Madhya Pradesh,Women & Child Development,extended,
+HW-019,Deendayal Antyodaya Upchar Yojana,State,Madhya Pradesh,Health & Wellness,extended,

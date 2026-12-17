@@ -1,0 +1,33 @@
+{
+  "_id": "69df2adac9e1e72295d72656",
+  "schemeId": "69df2a95f5f31bfc894c1588",
+  "en": {
+    "documents_required": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "1. Aadhaar Card"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "2. Passport Size photo"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": ""
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "1. Aadhaar Card\n2. Passport Size photo\n<br>\n\n"
+  }
+}

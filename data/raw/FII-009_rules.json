@@ -1,0 +1,66 @@
+{
+  "slug": "mssc",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areYou"
+    ],
+    "properties": {
+      "areYou": {
+        "type": "string",
+        "title": "Are you a citizen of India?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "areYouA": {
+        "oneOf": []
+      },
+      "areYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYouA": {
+                "type": "string",
+                "title": "Are you a woman/girl?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouA"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouA": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

@@ -1,0 +1,38 @@
+{
+  "scheme_id": "BE-005",
+  "scheme_name": "Interest Subvention Scheme for MSMEs",
+  "level": "Central",
+  "state": null,
+  "category": "Business & Entrepreneurship",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [],
+  "eligibility_notes": "",
+  "benefits": {
+    "type": "unknown",
+    "amount": null,
+    "disbursal": null,
+    "details": []
+  },
+  "documents_required": [],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://msme.gov.in/"
+  ],
+  "last_verified": "2026-10-12",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "unresolved",
+    "scraper_notes": [
+      "search_challenge_blocked: DuckDuckGo returned HTTP 202 anti-bot challenge",
+      "Official government portal verified: https://msme.gov.in/ (Ministry of MSME / RBI / SIDBI interest relief framework. Completed operational cycles/restructured under RAMP/MSE GIFT; no active citizen eligibility schema on myScheme.)"
+    ]
+  }
+}

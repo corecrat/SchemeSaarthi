@@ -1,0 +1,54 @@
+{
+  "scheme_id": "AFW-019",
+  "scheme_name": "Pradhan Mantri Matsya Sampada Yojana",
+  "level": "Central",
+  "state": null,
+  "category": "Agriculture & Farmer Welfare",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you one of the following?"
+    }
+  ],
+  "eligibility_notes": "1.\tFishers.\n2.\tFish Farmers.\n3.\tFish Workers and Fish Vendors.\n4.\tFisheries Development Corporations.\n5.\tSelf Help Groups (SHGs)/joint Liability Groups (JLGs) in the Fisheries Sector.\n6.\tFisheries Cooperatives.\n7.\tFisheries Federations.\n8.\tEntrepreneurs and Private Firms.\n9.\tFish Farmers Producer Organizations/companies (FFPOs/Cs).\n10.\tSCs/STs/Women/Differently Abled Persons.\n11.\tState Governments/UTs and Their Entities.\n12.\tState Fisheries Development Boards (SFDB).\n13.\tCentral Government and Its Entities.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you one of the following?",
+  "benefits": {
+    "type": "subsidy",
+    "amount": "rs,",
+    "disbursal": null,
+    "details": [
+      "1. Financial assistance for fishing infrastructure: The scheme provides financial assistance to develop fishing infrastructure like fishing harbors, fish landing centers, fish markets, fish feed plants, fish seed farms, and fish processing units.1. Financial assistance for fish farmers: The scheme provides financial assistance to fish farmers for various activities like the construction of ponds, cages, hatcheries, and nurseries, and for the installation of aeration systems and other equipment.1"
+    ]
+  },
+  "documents_required": [
+    "1. Aadhaar Card",
+    "2. PAN Card",
+    "3. Bank Account Details:",
+    "4. Business Registration Certificate",
+    "5. Project Report",
+    "6. Land Documents: Documents such as land lease agreements, land ownership documents, or NOC from the landowner are required if the project requires land.",
+    "7. Partnership Deed or Memorandum of Association (MOA)",
+    "Note:  The exact list of documents required may vary based on the nature and type of the project. It is advisable to check with the concerned authorities or the official PMMSY website for the complete list of documents required for the specific type of project and application process."
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/pmmsy",
+    "https://pmmsy.dof.gov.in/new-download"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "pmmsy",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

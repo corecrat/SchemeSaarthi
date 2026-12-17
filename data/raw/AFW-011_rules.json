@@ -1,0 +1,97 @@
+{
+  "slug": "smam",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areYou"
+    ],
+    "properties": {
+      "areYou": {
+        "type": "string",
+        "title": "Are you a native of India?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "haveYou": {
+        "oneOf": []
+      },
+      "areYouConsidered": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouConsidered": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "haveYou": {
+                "type": "string",
+                "title": "Have you received any subsidy benefits from other central schemes earlier?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYou"
+            ]
+          }
+        ]
+      },
+      "areYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYouConsidered": {
+                "type": "string",
+                "title": "Are you considered financially weak? ",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouConsidered"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouConsidered": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

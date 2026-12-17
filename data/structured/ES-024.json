@@ -1,0 +1,71 @@
+{
+  "scheme_id": "ES-024",
+  "scheme_name": "Mukhyamantri Kalyan Chatravritti Yojana",
+  "level": "State",
+  "state": "Bihar",
+  "category": "Education & Scholarships",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Bihar"
+    },
+    {
+      "field": "education_level",
+      "operator": "in_any",
+      "value": [
+        "matric",
+        "intermediate",
+        "10th",
+        "12th"
+      ]
+    },
+    {
+      "field": "social_category",
+      "operator": "in_any",
+      "value": [
+        "SC",
+        "ST",
+        "EBC",
+        "BC"
+      ]
+    }
+  ],
+  "eligibility_notes": "Scholarship awarded to 10th and 12th pass first-division students from SC/ST and backward classes in Bihar.\n\nEligibility Criteria:\n- state = Bihar\n- education_level in ['matric', 'intermediate', '10th', '12th']\n- social_category in ['SC', 'ST', 'EBC', 'BC']",
+  "benefits": {
+    "type": "scholarship",
+    "amount": "₹10,000 - ₹25,000",
+    "details": [
+      "Direct benefit transfer incentive for meritorious students in Bihar."
+    ]
+  },
+  "documents_required": [
+    "Aadhaar Card",
+    "10th/12th Marksheet",
+    "Caste Certificate",
+    "Bank Passbook"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://medhasoft.bih.nic.in/",
+    "steps": [
+      "Apply via official portal: https://medhasoft.bih.nic.in/"
+    ]
+  },
+  "source_urls": [
+    "https://medhasoft.bih.nic.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://medhasoft.bih.nic.in/"
+    ]
+  }
+}

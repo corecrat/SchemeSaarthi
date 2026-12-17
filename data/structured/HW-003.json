@@ -1,0 +1,55 @@
+{
+  "scheme_id": "HW-003",
+  "scheme_name": "Janani Suraksha Yojana (JSY)",
+  "level": "Central",
+  "state": null,
+  "category": "Health & Wellness",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "gender",
+      "operator": "equals",
+      "value": "female"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 19
+    }
+  ],
+  "eligibility_notes": "Safe motherhood intervention under NHM promoting institutional delivery among poor pregnant women through direct cash assistance.\n\nEligibility Criteria:\n- gender = female\n- age >= 19",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹1,400",
+    "details": [
+      "₹1,400 financial assistance for rural institutional delivery, ₹1,000 for urban delivery."
+    ]
+  },
+  "documents_required": [
+    "MCH Card / Mother & Child Protection Card",
+    "Aadhaar Card",
+    "Bank Account Details"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": "https://nhm.gov.in/",
+    "steps": [
+      "Apply via official portal: https://nhm.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://nhm.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://nhm.gov.in/"
+    ]
+  }
+}

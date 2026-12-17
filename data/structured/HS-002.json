@@ -1,0 +1,105 @@
+{
+  "scheme_id": "HS-002",
+  "scheme_name": "Pradhan Mantri Awas Yojana - Urban",
+  "level": "Central",
+  "state": null,
+  "category": "Housing & Shelter",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "annual_income",
+      "operator": "<=",
+      "value": 1800000
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do you or your family member own a pucca-house in any part of the country?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Is {your town/city} covered under this scheme?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Has your family received the benefit(s) of any housing-related scheme(s) set up by the Government of India?"
+    }
+  ],
+  "eligibility_notes": "1. The family identifies as one of the following -\na)    Economically Weaker Section (EWS): households with annual income up to ₹3,00,000.\nb)    Low Income Group (LIG): households with annual income between ₹3,00,001 and ₹6,00,000.\nc)    Middle Income Group-1 (MIG-1): households with annual income between ₹6,00,001 and ₹12,00,000.\nd)    Middle Income Group-2 (MIG-2): households with annual income between ₹12,00,001 and ₹18,00,000.\n2. The applicant or his/her family members must not own a pucca house in any part of the country.\n3. The family must comprise of husband/wife and unmarried children.\n4. The town/city in which the family resides must be covered under the scheme.\n5. The family MUST NOT have previously availed the benefits of any housing-related schemes set up by the Government of India.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Is the annual income of your household less than or equal to ₹18,00,000?\n- Do you or your family member own a pucca-house in any part of the country?\n- Is {your town/city} covered under this scheme?\n- Has your family received the benefit(s) of any housing-related scheme(s) set up by the Government of India?",
+  "benefits": {
+    "type": "loan",
+    "amount": "₹2.25 lakh",
+    "disbursal": null,
+    "details": [
+      "States/UTs | BLC & AHP | ARH | ISS\nAssam, Arunachal Pradesh, Meghalaya, Manipur, Mizoram, Nagaland, Tripura, Sikkim, Himachal Pradesh, Uttarakhand, UTs of Jammu and Kashmir, Puducherry, and Delhi | Central Govt. - ₹2.25 lakh/Unit;   State Govt. - Min. ₹0.25 lakh/Unit | Technology Innovation Grant Central Govt. - ₹3,000/sqm per unit State Govt.- ₹2,000/sqm per unit | Home Loan Subsidy – up to ₹1.80 lakh (Actual Release) per unit by the Government of India as a Central Sector Scheme\nAll other UTs "
+    ],
+    "amount_tiers": [
+      {
+        "label": "Assam, Arunachal Pradesh, Meghalaya, Manipur, Mizoram, Nagaland, Tripura, Sikkim, Himachal Pradesh, Uttarakhand, UTs of Jammu and Kashmir, Puducherry, and Delhi",
+        "amount": "BLC & AHP: Central Govt. - ₹2.25 lakh/Unit;   State Govt. - Min. ₹0.25 lakh/Unit; ARH: Technology Innovation Grant Central Govt. - ₹3,000/sqm per unit State Govt.- ₹2,000/sqm per unit; ISS: Home Loan Subsidy – up to ₹1.80 lakh (Actual Release) per unit by the Government of India as a Central Sector Scheme",
+        "max": 225000
+      },
+      {
+        "label": "All other UTs",
+        "amount": "BLC & AHP: Central Govt. - ₹2.50 lakh/Unit; ARH: As above; ISS: As above",
+        "max": 250000
+      },
+      {
+        "label": "All other States",
+        "amount": "BLC & AHP: Central Govt. - ₹1.5 lakh/Unit;    State Govt. - Min. ₹1.00 lakh/Unit; ARH: As above; ISS: As above",
+        "max": 150000
+      }
+    ]
+  },
+  "documents_required": [
+    "1. Aadhaar Number (or Aadhaar/ Aadhaar Enrolment ID)",
+    "1. Self-Certificate / Affidavit as Proof of Income.",
+    "1. Identity and Residential Proof (PAN card, Voter ID, Driving License)",
+    "1. Proof of Minority Community (if the applicant belongs to a Minority Community)",
+    "1. Proof of Nationality",
+    "1. EWS Certificate / LIG Certificate / MIG Certificate (as applicable)",
+    "1. Salary Slips",
+    "1. IT Return Statements",
+    "1. Property Valuation Certificate",
+    "1. Bank Details and Account Statement",
+    "1. Affidavit / Proof that the applicant does not own a ‘pucca’ house",
+    "1. Affidavit / Proof that the applicant is constructing a home under the scheme",
+    "2. Self-Certificate / Affidavit as Proof of Income.",
+    "3. Identity and Residential Proof (PAN card, Voter ID, Driving License)",
+    "4. Proof of Minority Community (if the applicant belongs to a Minority Community)",
+    "5. Proof of Nationality",
+    "6. EWS Certificate / LIG Certificate / MIG Certificate (as applicable)",
+    "7. Salary Slips",
+    "8. IT Return Statements",
+    "9. Property Valuation Certificate",
+    "10. Bank Details and Account Statement",
+    "11. Affidavit / Proof that the applicant does not own a ‘pucca’ house",
+    "12. Affidavit / Proof that the applicant is constructing a home under the scheme"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/pmay-u",
+    "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+    "https://pmay-urban.gov.in/",
+    "https://pmaymis.gov.in/"
+  ],
+  "last_verified": "2026-10-03",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "pmay-u",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

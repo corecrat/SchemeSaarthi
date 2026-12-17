@@ -1,0 +1,61 @@
+{
+  "scheme_id": "SCW-008",
+  "scheme_name": "Tamil Nadu Old Age Pension Scheme",
+  "level": "State",
+  "state": "Tamil Nadu",
+  "category": "Senior Citizen Welfare",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Tamil Nadu"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 60
+    },
+    {
+      "field": "poverty_line_status",
+      "operator": "equals",
+      "value": "BPL"
+    }
+  ],
+  "eligibility_notes": "State monthly maintenance pension for destitute elderly citizens in Tamil Nadu.\n\nEligibility Criteria:\n- state = Tamil Nadu\n- age >= 60\n- poverty_line_status = BPL",
+  "benefits": {
+    "type": "pension",
+    "amount": "₹1,200",
+    "details": [
+      "₹1,200 per month deposited into beneficiary bank account."
+    ]
+  },
+  "documents_required": [
+    "Smart Ration Card",
+    "Aadhaar Card",
+    "Age Certificate",
+    "Bank Details"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": [
+      "Apply through designated local department office / counter."
+    ]
+  },
+  "source_urls": [
+    "https://www.tnsocialwelfare.tn.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://www.tnsocialwelfare.tn.gov.in/"
+    ]
+  }
+}

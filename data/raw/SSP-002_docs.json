@@ -1,0 +1,62 @@
+{
+  "_id": "6989c6be75dad3f48e6dacf3",
+  "schemeId": "6989c67975dad3f48e6dab1c",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ul_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Aadhaar Card"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Savings Bank Account Passbook / Jan-Dhan Account Passbook"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Mobile Number"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Self-Certification (At the time of enrollment)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Any other documents as required"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": ""
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "\n- Aadhaar Card\n- Savings Bank Account Passbook / Jan-Dhan Account Passbook\n- Mobile Number\n- Self-Certification (At the time of enrollment)\n- Any other documents as required\n\n<br>\n\n"
+  }
+}

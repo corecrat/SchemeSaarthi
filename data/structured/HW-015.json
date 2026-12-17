@@ -1,0 +1,62 @@
+{
+  "scheme_id": "HW-015",
+  "scheme_name": "Mahatma Jyotirao Phule Jan Arogya Yojana",
+  "level": "State/ UT",
+  "state": "Maharashtra",
+  "category": "Health & Wellness",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you any of the following?"
+    }
+  ],
+  "eligibility_notes": "Category A: Families holding Yellow, Antyodaya Anna Yojana (AAY), Annapurna Yojna and Orange Ration Card.\nCategory B\t\n• White ration card holder families (including Govt./Semi Gov employees).\n• A family without having any kind of ration card but having domicile certificate of Maharashtra\nCategory C\t\n• Students in Govt. and Govt. recognized Ashram School\n• Children in Govt. and Govt. recognized Orphanages\n• Women in Govt. and Govt. recognized Women's Ashram\n• Sr. citizens in Govt. and Govt. recognized old age homes\n• Journalists and their dependent family members as per criteria of Directorate General of Information and Public Relations Office.\n• Construction workers and their families (who are resident of outside of Maharashtra) registered with Maharashtra Building and Other Construction Workers Board.\nCategory D\t\n\n- Road traffic accident victims from outside Maharashtra and outside India who met with an accident on roads in Maharashtra\n\nCategory E\nFamilies holding below mentioned ration cards from 865 villages of Belgaon, Karwar, Kalburgi and Bidar Districts of Maharashtra- Karnataka border\n1) Antyodaya Anna Yojana (AAY)\n2) Priority House Holder (PHH)\n3) Annapurna Yojna\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you any of the following?",
+  "benefits": {
+    "type": "insurance_coverage",
+    "amount": "₹5 lakh",
+    "disbursal": null,
+    "details": [
+      "- Health Coverage for Categories A to E (Excluding D): ₹5 lakhs per family per year on a floater basis under both schemes.- Health Coverage for Category D: ₹1 lakh per person per year.\n\nMedical Benefits\n• For categories A to E (Excluding D) - 1356 Health Benefits Packages under 34 specialities.\n• For category D – 184 Health Benefits Packages for Road accident patients.\nFollow-up treatment\n\n- 262 Health Benefits Packages for both schemes (for categories A to E)\n\nTreatment Reserved for Govt. Hospi"
+    ]
+  },
+  "documents_required": [
+    "List of valid photo ID proofs to be accepted along with document of eligible criteria:",
+    "1. Aadhaar Card or Aadhaar Registration Slip with a photo of the beneficiary. An Aadhaar Card would be insisted upon as an identification document and in the absence of an Aadhaar card/number; any document that is accepted for issuance of an Aadhaar card will also be accepted.",
+    "2. Pan Card",
+    "3. Voter ID",
+    "4. Driving License",
+    "5. School/College Id",
+    "6. Passport",
+    "7. Freedom Fighter ID card",
+    "8. Health Card of RGJAY / MJPJAY",
+    "9. Handicap Certificate",
+    "10. Nationalized Bank Passbook with Photo",
+    "11. Senior citizen card issued by the Central Government or State Government",
+    "12. Defense ex-servicemen card issued by Sainik Board",
+    "13. Marine Fishery Identity card (Issued by Ministry of Agriculture / Fisheries Department Government of Maharashtra).",
+    "14. Any photo ID proof issued by the Government of Maharashtra/ Government of India"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/mjpjay",
+    "https://www.jeevandayee.gov.in/MJPJAY/FrontServlet?requestType=CommonRH&actionVal=RightFrame&page=undefined%3E%3E%3Cb%3EMJPJAY%3C/b%3E&pageName=MJPJAY&mainMenu=About&subMenu=MJPJAY",
+    "https://www.jeevandayee.gov.in/MJPJAY/FrontServlet?requestType=CommonRH&actionVal=RightFrame&page=undefined%3E%3E%3Cb%3EMJPJAY%20FAQs%3C/b%3E&pageName=MJPJAY_FAQs&mainMenu=MJPJAY_FAQs&subMenu=MJPJAY_FAQs#"
+  ],
+  "last_verified": "2026-10-03",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "mjpjay",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

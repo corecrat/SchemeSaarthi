@@ -1,0 +1,38 @@
+{
+  "scheme_id": "HW-013",
+  "scheme_name": "National Programme for Health Care of the Elderly (NPHCE)",
+  "level": "Central",
+  "state": null,
+  "category": "Health & Wellness",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [],
+  "eligibility_notes": "",
+  "benefits": {
+    "type": "unknown",
+    "amount": null,
+    "disbursal": null,
+    "details": []
+  },
+  "documents_required": [],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://main.mohfw.gov.in/"
+  ],
+  "last_verified": "2026-10-12",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "unresolved",
+    "scraper_notes": [
+      "search_challenge_blocked: DuckDuckGo returned HTTP 202 anti-bot challenge",
+      "Official government portal verified: https://main.mohfw.gov.in/ (Centrally administered under National Health Mission by Ministry of Health and Family Welfare (MoHFW). Operational guidelines published by MoHFW; no standalone interactive citizen schema on myScheme.)"
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "scheme_id": "HW-016",
+  "scheme_name": "Mukhyamantri Chiranjeevi Swasthya Beema Yojana",
+  "level": "State",
+  "state": "Rajasthan",
+  "category": "Health & Wellness",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Rajasthan"
+    },
+    {
+      "field": "income_category",
+      "operator": "in_any",
+      "value": [
+        "NFSA_eligible",
+        "SECC_2011_eligible",
+        "govt_contract_worker",
+        "small_marginal_farmer",
+        "covid_exgratia_recipient_2021",
+        "EWS"
+      ]
+    },
+    {
+      "field": "premium_tier",
+      "operator": "in",
+      "value": [
+        "free",
+        "subsidized_850_per_year"
+      ]
+    },
+    {
+      "field": "is_govt_employee_or_pensioner",
+      "operator": "equals",
+      "value": false
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Is your family receiving benefits under the Medical Attendance Rules?"
+    }
+  ],
+  "eligibility_notes": "Under the scheme, eligible families have been divided into two categories-\n\n   1. Category receiving free benefits:- 100 percent of the premium of the eligible families of such category determined by the state government is paid by the government. Presently eligible families under Food Security Act, eligible families of Socio-Economic Census (SECC) 2011, contract workers working in state government departments/boards/corporations/government companies, small marginal farmers and those who received Covid-19 ex-gratia last year destitute and helpless families are included in the free category.   1. Category receiving benefits by paying Rs.850/- per family per year:- The families of the state who do not come under the category of free eligible families and are not government employees/pensioners and are not taking benefits under the Medical Attendance Rules They can avail the benefits of the scheme by paying 50% of the fixed premium Rs. 850/- per family per year. The remaining 50 percent of the premium will be borne by the government.   1. All EWS families are also proposed to be given the benefit of Chiranjeevi Yojana free of cost.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Does your family fall under any of the following categories of free benefits?\n- Is anyone in your family a government employee or pensioner?\n- Is your family receiving benefits under the Medical Attendance Rules?",
+  "benefits": {
+    "type": "insurance_coverage",
+    "amount": "Rs. 25,00,000",
+    "disbursal": null,
+    "details": [
+      "1. Cashless treatment facility up to Rs. 25,00,000/- will be provided to each family of Rajasthan.\n1. National Food Security Act, the insurance premium of families eligible for Socio-Economic Census, small and marginal farmers and contract workers will be borne by the state government.\n1. Other families will have to pay a premium of Rs. 850/- per year."
+    ]
+  },
+  "documents_required": [
+    "1. Jan Aadhar Card / Jan Aadhar Card Number / Jan Aadhar Card Registration Receipt Number",
+    "1.  It is necessary to have Aadhaar card number.",
+    "2. It is necessary to have Aadhaar card number."
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/mcsby",
+    "https://schemes.rajasthan.gov.in/scheme/detail/775",
+    "https://chiranjeevi.rajasthan.gov.in/#/home",
+    "https://chiranjeevi.rajasthan.gov.in/#/chiranjeevi/scheme-registration-process"
+  ],
+  "last_verified": "2026-09-30",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "mcsby",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

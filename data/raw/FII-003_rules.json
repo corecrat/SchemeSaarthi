@@ -1,0 +1,159 @@
+{
+  "slug": "abvky",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areYou"
+    ],
+    "properties": {
+      "areYou": {
+        "type": "string",
+        "title": "Are you an Insured Person and have been rendered unemployed?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "hasTheUnemployment": {
+        "oneOf": []
+      },
+      "hasThe": {
+        "oneOf": [
+          {
+            "properties": {
+              "hasThe": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "hasTheUnemployment": {
+                "type": "string",
+                "title": "Has the unemployment contingency resulted from any punishment for misconduct, superannuation, or voluntary retirement?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "hasTheUnemployment"
+            ]
+          }
+        ]
+      },
+      "haveYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "hasThe": {
+                "type": "string",
+                "title": "Has the contribution been paid or payable by the employer?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "hasThe"
+            ]
+          }
+        ]
+      },
+      "doYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "doYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "haveYou": {
+                "type": "string",
+                "title": "Have you contributed not less than 78 days during each of the preceding three contribution periods?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYou"
+            ]
+          }
+        ]
+      },
+      "areYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "doYou": {
+                "type": "string",
+                "title": "Do you have been in insurable employment for a minimum period of two years?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "doYou"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "doYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "hasThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "hasTheUnemployment": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

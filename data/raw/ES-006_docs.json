@@ -1,0 +1,72 @@
+{
+  "_id": "631b0a7e13f01d90c601944f",
+  "en": {
+    "documents_required": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "1. Scanned copy of the applicant’s Aadhaar card"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "2. Domicile Certificate"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "3. Income certificate of the parents or the legal guardian (issued by the respective state government or UT administration authorities)"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "4. Class 10th scorecard of the applicant"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "5. Certificate from the school head or the principal mentioning two-year continuation after her enrolment to Class 9th"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "6. Fees receipts of the current class"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "7. Bank account proof of the applicant’s existing account or joint account with any one of her parents"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "8. Disability certificate (if applicable)"
+          }
+        ]
+      }
+    ]
+  },
+  "schemeId": "631aff8b243f2f4f0fa77620"
+}

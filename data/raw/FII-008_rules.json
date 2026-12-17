@@ -1,0 +1,281 @@
+{
+  "slug": "scss",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areYou"
+    ],
+    "properties": {
+      "areYou": {
+        "type": "string",
+        "title": "Are you a citizen of India?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "haveYou": {
+        "oneOf": []
+      },
+      "isYour": {
+        "oneOf": [
+          {
+            "properties": {
+              "isYour": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "haveYou": {
+                "type": "string",
+                "title": "Have you opted for Voluntary Retirement Scheme or Superannuation?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYou"
+            ]
+          }
+        ]
+      },
+      "isYourAge": {
+        "oneOf": []
+      },
+      "areYouFrom": {
+        "oneOf": []
+      },
+      "areYouAbove": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouAbove": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYouFrom": {
+                "type": "string",
+                "title": "Are you from a Hindu Undivided Family?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouFrom"
+            ]
+          }
+        ]
+      },
+      "areYouARetired": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouARetired": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isYourAge": {
+                "type": "string",
+                "title": "Is your age between 50 and 60 years?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isYourAge"
+            ]
+          },
+          {
+            "properties": {
+              "areYouARetired": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "areYouAbove": {
+                "type": "string",
+                "title": "Are you above the age of 60 years?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouAbove"
+            ]
+          }
+        ]
+      },
+      "areYouARetiree": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouARetiree": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isYour": {
+                "type": "string",
+                "title": "Is your age between 55 and 60 years?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isYour"
+            ]
+          },
+          {
+            "properties": {
+              "areYouARetiree": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "areYouARetired": {
+                "type": "string",
+                "title": "Are you a retired defence personnel?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouARetired"
+            ]
+          }
+        ]
+      },
+      "areYouA": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouA": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "areYouARetiree": {
+                "type": "string",
+                "title": "Are you a retiree?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouARetiree"
+            ]
+          }
+        ]
+      },
+      "areYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYouA": {
+                "type": "string",
+                "title": "Are you a Non-resident Indian?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouA"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouA": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouARetiree": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isYour": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouARetired": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isYourAge": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouAbove": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouFrom": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

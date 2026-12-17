@@ -1,0 +1,115 @@
+{
+  "scheme_id": "ES-032",
+  "scheme_name": "Mukhyamantri Medhavi Vidhyarti Yojana",
+  "level": "State",
+  "state": "Madhya Pradesh",
+  "category": "Education & Scholarships",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Is the annual income of  your family/guardian ₹ 6,00,000/- or less?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "From which board you have passed the 12th class examination ?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you secured the minimum 70% of marks in your 12th examination?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you secured the minimum 85% of marks in your 12th examination?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "For which level of education are you seeking financial assistance?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you passed the National Eligibility and Entrance Test (NEET) ?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you secured your rank under 1 lakh 50 thousand in the entrance exam ?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you passed the Common Law Admission Test (CLAT)?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you taken admission in the medical institutions conducting MBBS/BDS courses of the Central Government on the basis of other entrance examinations?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you taken admission to a law course at the National Law Institute, New Delhi, or the University of Delhi on the basis of their own entrance examination?"
+    }
+  ],
+  "eligibility_notes": "1. The applicant must be a resident of Madhya Pradesh.\n2. The annual income of the applicant's father/guardian must be less than ₹8,00,000/-.\n3. The applicant must have secured 70% or more marks in the 12th examination conducted by the Board of Secondary Education from the academic session 2018-19 onwards.\n4. The applicant must have secured 85% or more marks in the 12th examination conducted by the Central Board of Secondary Education (CBSE) or the Indian Certificate of Secondary Education (ICSE).\n5. The applicant who obtained the specified marks in the 12th examinations prior to 2016 will also be eligible.\n6. For Engineering Studies: [Course List](https://medhavikalyan.mp.gov.in/MedhaviChhatra/Public/CoursesAndInstitutes.aspx)\n\n    - The applicant should have obtained a rank within 1,50,000/- in the Joint Entrance Examination (JEE) Mains exam. \n    - The applicant should have gained admission to any government or private engineering college on this basis. If an engineering college provides admission based on a separate entrance examination, and the student holds a JEE Mains rank within 1,50,000/-, the applicant is also eligible.\n\n7. For Medical Studies: [Course List](https://medhavikalyan.mp.gov.in/MedhaviChhatra/Public/CoursesAndInstitutes.aspx)\n\n    - The applicant should have obtained admission based on the National Eligibility cum Entrance Test (NEET) into an MBBS/BDS course of a Central or State Government Medical/Dental College. \n    - The applicant should have also obtained admission into an MBBS course of a private medical college situated in Madhya Pradesh. Applicants who have obtained admission to MBBS courses in Government of India institutions based on examinations conducted by the institutions themselves will also be eligible.\n\n8. For Law Studies: [Course List](https://medhavikalyan.mp.gov.in/MedhaviChhatra/Public/CoursesAndInstitutes.aspx)\n\n    - The applicant should have obtained admission after the twelfth class to National Law Universities (NLU) and Delhi University through the Common Law Admission Test (CLAT) or through an examination conducted by the university itself.\n\n9. For Other Graduate and Integrated Postgraduate Programs: [Course List](https://medhavikalyan.mp.gov.in/MedhaviChhatra/Public/CoursesAndInstitutes.aspx)\n\n    - The applicant should have obtained admission to a Graduation Program, an Integrated Post Graduation Program, or a Dual Degree Course (which includes a Master&amp;39;s degree along with a Bachelor&amp;39;s degree) operated in any university/institution of the Government of India.\n\n10. The applicant should have obtained admission to any course operated in all government and grant-in-aid colleges/universities of the state government.\n11. The applicant must have obtained admission to diploma courses in polytechnic colleges (where admission is based on the 12th examination).\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Is the annual income of  your family/guardian ₹ 6,00,000/- or less?\n- From which board you have passed the 12th class examination ?\n- Have you secured the minimum 70% of marks in your 12th examination?\n- Have you secured the minimum 85% of marks in your 12th examination?\n- For which level of education are you seeking financial assistance?\n- Have you passed the National Eligibility and Entrance Test (NEET) ?\n- Have you secured your rank under 1 lakh 50 thousand in the entrance exam ?\n- Have you passed the Common Law Admission Test (CLAT)?\n- Have you taken admission in the medical institutions conducting MBBS/BDS courses of the Central Government on the basis of other entrance examinations?\n- Have you taken admission to a law course at the National Law Institute, New Delhi, or the University of Delhi on the basis of their own entrance examination?",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹1,50,000",
+    "disbursal": null,
+    "details": [
+      "1. General Coverage:\n\n    - Only the admission fee and the actual fee (excluding mess fee and caution money), as determined by the Fee Regulatory Committee or Madhya Pradesh Private University Regulatory Commission or the Government of India/State Government, will be paid as an expenditure fee for graduation level.\n\n2. For Engineering Studies (after securing a rank within 1,50,000 in the Joint Entrance Examination (JEE) Mains exam):\n\n    - Full fees on admission to a government engineering colle"
+    ]
+  },
+  "documents_required": [
+    "1. Resident certificate of Madhya Pradesh.",
+    "1. Marks list of 10th and 12th exam.",
+    "1. Income certificate.",
+    "1. Aadhaar number.",
+    "1. Aadhaar-linked bank account in case of admission in aided/ private universities or colleges.",
+    "1. Item-wise fee details and receipt.",
+    "2. Marks list of 10th and 12th exam.",
+    "3. Income certificate.",
+    "4. Aadhaar number.",
+    "5. Aadhaar-linked bank account in case of admission in aided/ private universities or colleges.",
+    "6. Item-wise fee details and receipt."
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/mmvy",
+    "https://medhavikalyan.mp.gov.in/MedhaviChhatra/Resources/Files/Government_Order_Corrigendum7_14062025.pdf",
+    "https://www.medhavikalyan.mp.gov.in/SambalScholarship/Documents/pdf/Introduction%20of%20the%20scheme.pdf",
+    "https://medhavikalyan.mp.gov.in/",
+    "https://www.medhavikalyan.mp.gov.in/MedhaviChhatra/Resources/Files/FAQMMVY(1).pdf",
+    "https://medhavikalyan.mp.gov.in/MedhaviChhatra/Public/CoursesAndInstitutes.aspx"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "mmvy",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

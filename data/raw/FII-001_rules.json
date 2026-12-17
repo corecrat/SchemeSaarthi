@@ -1,0 +1,35 @@
+{
+  "slug": "pmjdy",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areYou"
+    ],
+    "properties": {
+      "areYou": {
+        "type": "string",
+        "title": "Are you a citizen of India?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "areYou": {
+        "oneOf": []
+      }
+    }
+  },
+  "uiSchema": {
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

@@ -1,0 +1,53 @@
+{
+  "scheme_id": "ESD-020",
+  "scheme_name": "Indira Gandhi Shehri/Grameen Rojgar Guarantee Yojana",
+  "level": "State",
+  "state": "Rajasthan",
+  "category": "Employment & Skill Development",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Rajasthan"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 18
+    }
+  ],
+  "eligibility_notes": "Guaranteed 125 days of wage employment in a year for families residing in urban and rural local bodies of Rajasthan.\n\nEligibility Criteria:\n- state = Rajasthan\n- age >= 18",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": null,
+    "details": [
+      "Guaranteed statutory wage employment for 125 days per household."
+    ]
+  },
+  "documents_required": [
+    "Jan Aadhaar Card"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://irgyurban.rajasthan.gov.in/",
+    "steps": [
+      "Apply via official portal: https://irgyurban.rajasthan.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://irgyurban.rajasthan.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://irgyurban.rajasthan.gov.in/"
+    ]
+  }
+}

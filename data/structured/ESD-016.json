@@ -1,0 +1,148 @@
+{
+  "scheme_id": "ESD-016",
+  "scheme_name": "Mukhyamantri Yuva Swavalamban Yojana",
+  "level": "State",
+  "state": "Uttar Pradesh",
+  "category": "Employment & Skill Development",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Gujarat"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you currently a student?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Please select your course:"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you passed the X Standard from a recognized board in Gujarat with a minimum of 80% in the board examination?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you passed the XII Standard (Science/General stream) from a recognized board in Gujarat with a minimum of 80% in the board examination?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you obtained at least 65% marks in your Diploma level examination from a recognized university in Gujarat?"
+    },
+    {
+      "field": "annual_income",
+      "operator": "<",
+      "value": 600000
+    }
+  ],
+  "eligibility_notes": "Eligibility \n\n   1. For scholarship in Diploma admissions, the candidate should have passed the Std X from a recognized board from the state of Gujarat with a minimum 80 percentile in the board examination\n   1. For scholarship in Bachelor's degree programs, the candidates should have passed Std XII Science/ General stream from a recognized board from the state of Gujarat with a minimum 80 percentile in the board examination.\n   1. For Diploma to Degree students, the minimum eligibility criteria for availing the benefits of the scheme is a 65% mark at the Diploma level examination from a recognized university situated in the state of Gujarat.\n   1. The candidates whose parents annual income is not more than Rs. 6,00,000/- per annum shall only be considered eligible for the said scheme.\n   1. The State Government has approved the validity of the income certificate for three financial years from the date of issue. Accordingly, a candidate who has a valid income certificate need not have to issue it again for the next three years financial years.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you a resident of Gujarat?\n- Are you currently a student?\n- Please select your course:\n- Have you passed the X Standard from a recognized board in Gujarat with a minimum of 80% in the board examination?\n- Have you passed the XII Standard (Science/General stream) from a recognized board in Gujarat with a minimum of 80% in the board examination?\n- Have you obtained at least 65% marks in your Diploma level examination from a recognized university in Gujarat?\n- Is your parents' annual income less than ₹6,00,000/-?",
+  "benefits": {
+    "type": "scholarship",
+    "amount": "Rs. 2,00,000",
+    "disbursal": null,
+    "details": [
+      "Benefits\nThe details of the benefit of these scholarships is as follows:-\n\nTuition Fee Grant - Maximum Limit | Courses\nRs. 2,00,000/- | Medical (MBBS), Dental (BDS)\nRs. 50,000/- | Professional Graduation Course (BE, BTech, BPharm, etc)\nRs. 25,000/- | Diploma Courses\nRs. 10,000/- | Other Graduation Courses (Bcom, BSc, BA, BCA, BBA, etc)\n\nNOTE : Applicable for Self-Finance Courses. Amount of 50% of the annual Tuition Fee.\n\nHostel Grant\n\nEvent Name | Description\nApplicable | Government, GIA, SF\nGra"
+    ],
+    "amount_tiers": [
+      {
+        "label": "Rs. 2,00,000/-",
+        "amount": "Courses: Medical (MBBS), Dental (BDS)"
+      },
+      {
+        "label": "Rs. 50,000/-",
+        "amount": "Courses: Professional Graduation Course (BE, BTech, BPharm, etc)"
+      },
+      {
+        "label": "Rs. 25,000/-",
+        "amount": "Courses: Diploma Courses"
+      },
+      {
+        "label": "Rs. 10,000/-",
+        "amount": "Courses: Other Graduation Courses (Bcom, BSc, BA, BCA, BBA, etc)"
+      },
+      {
+        "label": "Event Name",
+        "amount": "Courses: Description"
+      },
+      {
+        "label": "Applicable",
+        "amount": "Courses: Government, GIA, SF"
+      },
+      {
+        "label": "Grant Amount",
+        "amount": "Courses: Rs.1200/- Month",
+        "max": 1200
+      },
+      {
+        "label": "Admission in",
+        "amount": "Courses: Admission should be in other Taluka"
+      },
+      {
+        "label": "Amount",
+        "amount": "Courses: Courses"
+      },
+      {
+        "label": "Rs.1,000/-",
+        "amount": "Courses: Medical (MBBS), Dental (BDS)"
+      },
+      {
+        "label": "Rs.5,000/-",
+        "amount": "Courses: Engineering, Technology, Pharmacy, Architecture"
+      },
+      {
+        "label": "Rs.3,000/-",
+        "amount": "Courses: Diploma Courses"
+      }
+    ]
+  },
+  "documents_required": [
+    "List of required documents",
+    "1. Income certificate.",
+    "2. Adhaar Card.",
+    "3. Self-declaration form.",
+    "4. Certificate from the institute for new students.",
+    "5. Renewal certificate from institute.",
+    "6. Self-declaration for non-IT returns.",
+    "7. 10th and 12th standard mark sheet.",
+    "8. Admission letter and fee receipt.",
+    "9. Bank account proof.",
+    "10. Hostel admission letter and fee receipt.",
+    "11. Affidavit (non-judicial stamp paper Rs 20).",
+    "12. Recent passport-size photo."
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/mysy",
+    "https://mysy.guj.nic.in/",
+    "https://mysy.guj.nic.in/Noticeboard/sso_user_manual.pdf",
+    "https://mysy.guj.nic.in/Noticeboard/FAQs.pdf",
+    "https://mysy.guj.nic.in/Noticeboard/Instructions%20to%20Students.pdf",
+    "https://mysy.guj.nic.in/Noticeboard/Documents%20Formates.pdf"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "mysy",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

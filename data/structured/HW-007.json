@@ -1,0 +1,99 @@
+{
+  "scheme_id": "HW-007",
+  "scheme_name": "Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP)",
+  "level": "Central",
+  "state": null,
+  "category": "Health & Wellness",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "citizenship",
+      "operator": "equals",
+      "value": true
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Is this scheme a Direct Benefit Transfer (DBT) Scheme?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are applications for this scheme open throughout the year?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do you have Proof of securing a pharmacist with name, Registration with the State Council?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do you have your own space or hired space duly supported by the proper lease agreement?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you already avail of benefits under any other scheme meant for this purpose?"
+    }
+  ],
+  "eligibility_notes": "Individuals: \n\n- The applicant must hold D. Pharma/B. Pharma degree or employ qualified pharmacists.\n\nOrganizations/NGOs: \n\n- The applicant must employ B. Pharma/D. Pharma degree holders.\n\nGovernment hospital premises (including medical colleges): \n\n- Preference to reputed NGOs/charitable organizations though individuals are also eligible.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you a citizen of India?\n- Is this scheme a Direct Benefit Transfer (DBT) Scheme?\n- Are applications for this scheme open throughout the year?\n- Do you have Proof of securing a pharmacist with name, Registration with the State Council?\n- Do you have your own space or hired space duly supported by the proper lease agreement?\n- Are you already avail of benefits under any other scheme meant for this purpose?",
+  "benefits": {
+    "type": "ration",
+    "amount": "rs.\n\n1",
+    "disbursal": null,
+    "details": [
+      "> The scheme is operated by government agencies as well as private entrepreneurs.\n\n1.\tNormal Incentive:\n\n- PMBJKs run by entrepreneurs/Pharmacists/Trusts/Societies & Charitable Organizations linked with PMBI headquarters through PoS software receive incentives.\n- Incentive @ 20% of monthly purchase from PMBI, subject to a ceiling of Rs. 20,000 per month.\n- Disbursed on a 50:50 basis:\n- 10% incentive on purchase (up to Rs. 10,000).\n- 10% incentive for maintaining stock of 200 medicines (up to Rs."
+    ]
+  },
+  "documents_required": [
+    "At the Application Stage",
+    "Aadhaar Card (mandatory for individual or proprietor applications)",
+    "PAN Card",
+    "Darpan ID (only for NGO)",
+    "Registration Certificate (for institutions, NGOs, or charitable institutes)",
+    "Details of Department Who Has Allocated the Space along with Supporting Documents or Sanction Order (for Government-nominated Agencies)",
+    "Certificate of SC/ST or Divyang (if applying for special incentive)",
+    "Pharmacist Registration Certification",
+    "ITR for Last Two Years (if nominated operating agency is a private entity)",
+    "Bank Statement for Last Six Months",
+    "Declaration for GST Registration Once Threshold Limit is Achieved",
+    "Undertaking of Distance Policy as per Guideline",
+    "Self-Undertaking of PMBJP Kendra for Availing One-Time Special Incentive (if applying under the category of woman entrepreneur, Divyang, SC, ST, ex-serviceman, aspirational district, Himalayan, island territories, or North-Eastern States)",
+    "At the Setup and Final Approval Stage",
+    "Proper Lease Agreement or Space Allotment Letter",
+    "Proof of Securing a Pharmacist with Name and Registration with the State Council",
+    "Drug License in the Name of Pradhan Mantri Bhartiya Janaushadhi Kendra",
+    "Three Cheques Issued from Indian Nationalized Banks",
+    "One Cancelled Cheque Issued from an Indian Nationalized Bank",
+    "## At the Application Stage",
+    "## At the Setup and Final Approval Stage"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://web.umang.gov.in/web_new/department?url=dept%2F100127&dept_id=100127&dept_name=Pradhan%20Mantri%20Bhartiya%20Janaushadhi%20Pariyojana",
+    "steps": [
+      "UMANG: https://web.umang.gov.in/web_new/department?url=dept%2F100127&dept_id=100127&dept_name=Pradhan%20Mantri%20Bhartiya%20Janaushadhi%20Pariyojana"
+    ]
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/pmbjp",
+    "https://janaushadhi.gov.in/pdf/Guidelines_for_PMBJK_Opening.pdf",
+    "https://janaushadhi.gov.in/"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "pmbjp",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

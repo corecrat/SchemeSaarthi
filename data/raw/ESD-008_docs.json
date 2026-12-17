@@ -1,0 +1,62 @@
+{
+  "_id": "63f3371f83582eabb56ff422",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Caste Certificate "
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Special Category Certificate, wherever required "
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Rural Area Certificate "
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Project Report "
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Education / EDP / Skill Development Training Certificate "
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Any other applicable document "
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "\n1. Caste Certificate \n1. Special Category Certificate, wherever required \n1. Rural Area Certificate \n1. Project Report \n1. Education / EDP / Skill Development Training Certificate \n1. Any other applicable document \n\n"
+  },
+  "schemeId": "63f30d1683582eabb56ff262"
+}

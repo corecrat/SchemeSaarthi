@@ -1,0 +1,65 @@
+{
+  "scheme_id": "ES-026",
+  "scheme_name": "Rajarshi Chhatrapati Shahu Maharaj Scholarship",
+  "level": "State",
+  "state": "Maharashtra",
+  "category": "Education & Scholarships",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Maharashtra"
+    },
+    {
+      "field": "annual_income",
+      "operator": "<=",
+      "value": 800000
+    },
+    {
+      "field": "education_level",
+      "operator": "in_any",
+      "value": [
+        "undergraduate",
+        "postgraduate",
+        "diploma"
+      ]
+    }
+  ],
+  "eligibility_notes": "Tuition and exam fee reimbursement for economically backward class students in professional and higher education courses.\n\nEligibility Criteria:\n- state = Maharashtra\n- annual_income <= 800000\n- education_level in ['undergraduate', 'postgraduate', 'diploma']",
+  "benefits": {
+    "type": "scholarship",
+    "amount": null,
+    "details": [
+      "50% tuition and exam fee waiver in professional higher education institutes."
+    ]
+  },
+  "documents_required": [
+    "Income Certificate (<₹8 lakh)",
+    "Domicile Certificate",
+    "College Admission Receipt",
+    "Aadhaar Card"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://mahadbt.maharashtra.gov.in/",
+    "steps": [
+      "Apply via official portal: https://mahadbt.maharashtra.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://mahadbt.maharashtra.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://mahadbt.maharashtra.gov.in/"
+    ]
+  }
+}

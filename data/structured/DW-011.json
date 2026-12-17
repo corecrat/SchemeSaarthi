@@ -1,0 +1,60 @@
+{
+  "scheme_id": "DW-011",
+  "scheme_name": "Mukhyamantri Vishesh Yogyajan Swavalamban Yojana",
+  "level": "State",
+  "state": "Rajasthan",
+  "category": "Disability Welfare",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Rajasthan"
+    },
+    {
+      "field": "disability_status",
+      "operator": "equals",
+      "value": true
+    },
+    {
+      "field": "disability_percentage",
+      "operator": ">=",
+      "value": 40
+    }
+  ],
+  "eligibility_notes": "Subsidized loan and margin money for specially-abled individuals to establish self-employment ventures in Rajasthan.\n\nEligibility Criteria:\n- state = Rajasthan\n- disability_status = True\n- disability_percentage >= 40",
+  "benefits": {
+    "type": "subsidy",
+    "amount": "₹50,000",
+    "details": [
+      "Subsidy of up to ₹50,000 or 50% of project cost for micro business setup."
+    ]
+  },
+  "documents_required": [
+    "Disability Certificate (min 40%)",
+    "Jan Aadhaar Card",
+    "Project Proposal"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://sje.rajasthan.gov.in/",
+    "steps": [
+      "Apply via official portal: https://sje.rajasthan.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://sje.rajasthan.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://sje.rajasthan.gov.in/"
+    ]
+  }
+}

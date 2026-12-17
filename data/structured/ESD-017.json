@@ -1,0 +1,56 @@
+{
+  "scheme_id": "ESD-017",
+  "scheme_name": "Mukhyamantri Rojgar Nirmiti Karyakram",
+  "level": "State",
+  "state": "Maharashtra",
+  "category": "Employment & Skill Development",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Maharashtra"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 18
+    }
+  ],
+  "eligibility_notes": "Credit-linked subsidy programme for generating micro-enterprises and self-employment across Maharashtra.\n\nEligibility Criteria:\n- state = Maharashtra\n- age >= 18",
+  "benefits": {
+    "type": "subsidy",
+    "amount": "₹5,00,000",
+    "details": [
+      "Financial subsidy of 15% to 35% on projects up to ₹50 lakh for manufacturing, ₹10 lakh for services."
+    ]
+  },
+  "documents_required": [
+    "Aadhaar Card",
+    "Project Report",
+    "Education Proof",
+    "Bank Account Details"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://maha-cmegp.gov.in/",
+    "steps": [
+      "Apply via official portal: https://maha-cmegp.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://maha-cmegp.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://maha-cmegp.gov.in/"
+    ]
+  }
+}

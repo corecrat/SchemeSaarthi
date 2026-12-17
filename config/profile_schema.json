@@ -1,0 +1,224 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SchemeSaarthiCanonicalProfile",
+  "description": "Single source of truth for canonical user/citizen profile fields targeted by eligibility rules.",
+  "fields": {
+    "age": {
+      "type": "integer",
+      "description": "Age of the applicant in years"
+    },
+    "gender": {
+      "type": "string",
+      "enum": [
+        "female",
+        "male",
+        "transgender",
+        "all"
+      ],
+      "description": "Gender of the applicant"
+    },
+    "state": {
+      "type": "string",
+      "description": "State or Union Territory of residence (e.g. 'Rajasthan', 'West Bengal')"
+    },
+    "citizenship": {
+      "type": "boolean",
+      "description": "Whether the applicant is a citizen of India (true/false) or 'Indian'"
+    },
+    "annual_income": {
+      "type": "number",
+      "description": "Total annual family or individual income in INR"
+    },
+    "monthly_pension_amount": {
+      "type": "number",
+      "description": "Monthly pension amount in INR"
+    },
+    "poverty_line_status": {
+      "type": "string",
+      "enum": [
+        "BPL",
+        "APL"
+      ],
+      "description": "Poverty line status"
+    },
+    "income_category": {
+      "type": "string",
+      "description": "Categorical income or entitlement tier (e.g., NFSA_eligible, SECC_2011_eligible, EWS)"
+    },
+    "premium_tier": {
+      "type": "string",
+      "description": "Insurance/benefit contribution tier (e.g. free, subsidized)"
+    },
+    "occupation": {
+      "type": "string",
+      "description": "Primary occupation (e.g., farmer, student, artisan)"
+    },
+    "land_ownership": {
+      "type": "boolean",
+      "description": "Whether the family or applicant owns cultivable land"
+    },
+    "is_institutional_landholder": {
+      "type": "boolean",
+      "description": "Whether the family holds institutional land"
+    },
+    "holds_constitutional_or_elected_post": {
+      "type": "boolean",
+      "description": "Whether any family member holds or held a constitutional or elected office"
+    },
+    "education_level": {
+      "type": "string",
+      "description": "Highest education level achieved or currently pursuing"
+    },
+    "social_category": {
+      "type": "string",
+      "enum": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "Minority"
+      ],
+      "description": "Social caste or community category"
+    },
+    "marital_status": {
+      "type": "string",
+      "enum": [
+        "single",
+        "married",
+        "widowed",
+        "divorced"
+      ],
+      "description": "Marital status of the applicant"
+    },
+    "disability_status": {
+      "type": "boolean",
+      "description": "Whether the applicant has a qualifying disability"
+    },
+    "is_govt_employee_or_pensioner": {
+      "type": "boolean",
+      "description": "Whether the applicant or family member is a government employee or pensioner"
+    },
+    "is_income_tax_payer": {
+      "type": "boolean",
+      "description": "Whether any family member paid income tax in the last assessment year"
+    },
+    "is_registered_professional": {
+      "type": "boolean",
+      "description": "Whether any family member is a practicing registered professional (doctor, lawyer, CA, engineer, architect)"
+    },
+    "is_nri": {
+      "type": "boolean",
+      "description": "Whether any family member is a Non-Resident Indian under Income Tax Act"
+    },
+    "family_deceased_breadwinner.occurred": {
+      "type": "boolean",
+      "description": "Whether the primary breadwinner in the family has passed away"
+    },
+    "family_deceased_breadwinner.age_at_death": {
+      "type": "integer",
+      "description": "Age of the primary breadwinner at the time of death"
+    },
+    "applicant_relation": {
+      "type": "string",
+      "description": "Relation of applicant to the family/deceased/beneficiary (e.g., succeeding_primary_breadwinner, parent_or_guardian)"
+    },
+    "has_girl_child": {
+      "type": "boolean",
+      "description": "Whether the family has a girl child"
+    },
+    "girl_child_age": {
+      "type": "integer",
+      "description": "Age of the girl child"
+    },
+    "girl_child_account_count": {
+      "type": "integer",
+      "description": "Number of active scheme accounts already opened for girl children in the family"
+    },
+    "has_existing_scheme_account": {
+      "type": "boolean",
+      "description": "Whether an individual account under this specific scheme is already open in the beneficiary's name"
+    },
+    "enrolled_schemes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of schemes the applicant or household is currently enrolled in (e.g. ['Swasthyasathi'])"
+    },
+    "requested_loan_amount": {
+      "type": "number",
+      "description": "Requested or needed credit/loan amount in INR"
+    },
+    "deprivation_criteria": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Qualifying socio-economic or rural deprivation criteria"
+    },
+    "exclusion_criteria": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Socio-economic exclusion asset/income parameters"
+    },
+    "area_of_residence": {
+      "type": "string",
+      "enum": [
+        "rural",
+        "urban"
+      ],
+      "description": "Area classification of residence"
+    },
+    "loan_purpose": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Qualifying commercial or business purposes for loan schemes"
+    },
+    "business_activity": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Qualifying business activity sectors"
+    },
+    "auto_inclusion_criteria": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "SECC rural auto-inclusion criteria"
+    },
+    "is_bank_defaulter": {
+      "type": "boolean",
+      "description": "Whether the applicant is currently under default to any bank or financial institution"
+    },
+    "household_annual_income": {
+      "type": "number",
+      "description": "Total annual family or household income in INR"
+    },
+    "individual_annual_income": {
+      "type": "number",
+      "description": "Total annual individual or personal income in INR"
+    },
+    "disability_percentage": {
+      "type": "number",
+      "description": "Certified disability percentage (0-100)"
+    },
+    "application_type": {
+      "type": "string",
+      "description": "Application track or project type (e.g. new_enterprise, upgradation)"
+    },
+    "has_govt_employed_family_member": {
+      "type": "boolean",
+      "description": "Whether any member of the household is employed with the government"
+    },
+    "family_member_monthly_income_above_threshold": {
+      "type": "boolean",
+      "description": "Whether any member of the household earns more than ₹10,000 per month"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "scheme_id": "ESD-011",
+  "scheme_name": "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission",
+  "level": "Central",
+  "state": null,
+  "category": "Employment & Skill Development",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Is the Self-Help Group (SHG) in active existence since the last six months as per its books of account?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Is the SHG practising the Panchasutras?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Is the SHG qualified as per grading norms fixed by the National Bank for Agriculture and Rural Development (NABARD)?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Is the SHG defunct?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Has the SHG been revived and continue to be active for at least 3 months?"
+    }
+  ],
+  "eligibility_notes": "1. SHGs should be in active existence at least for the last 6 months as per the books of account of SHGs and not from the date of opening of the S/B account.\n1. SHGs should be practicing ‘Panchasutras’ i.e., Regular meetings; Regular savings; Regular inter-loaning; Timely repayment; and Up-to-date books of accounts.\n1. Qualified as per grading norms fixed by NABARD. As and when the federations of the SHGs come to existence, the grading exercise may be done by the Federations to support the banks.\n1. The existing defunct SHGs are also eligible for the credit if they are revived and continue to be active for a minimum period of 3 months\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Is the Self-Help Group (SHG) in active existence since the last six months as per its books of account?\n- Is the SHG practising the Panchasutras?\n- Is the SHG qualified as per grading norms fixed by the National Bank for Agriculture and Rural Development (NABARD)?\n- Is the SHG defunct?\n- Has the SHG been revived and continue to be active for at least 3 months?",
+  "benefits": {
+    "type": "loan",
+    "amount": null,
+    "disbursal": null,
+    "details": [
+      "> Key benefits of the Scheme include:\n\n1. One member (preferably a woman) from each rural poor household would be brought under the Self Help Group (SHG) network. Women SHG groups would have bank-linkage arrangements.\n2. SHGs would be federated at the village level and higher levels to provide space, voice and resources and to reduce dependence on external agencies.\n3. The Mission consists of four components, viz., (i) social mobilization, community institution, and capacity building; (ii) finan"
+    ]
+  },
+  "documents_required": [
+    "1. Aadhar Number",
+    "2. Proof of Identity",
+    "3. Proof of Residence",
+    "4. Voter ID Card",
+    "5. Passport Size Photo"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/day-nrlm",
+    "https://aajeevika.gov.in/",
+    "https://darpg.gov.in/sites/default/files/National%20Rural%20Livilihood%20Mission.pdf",
+    "https://aajeevika.gov.in/en/content/faq",
+    "https://aajeevika.gov.in/en/member/register"
+  ],
+  "last_verified": "2026-10-12",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "day-nrlm",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

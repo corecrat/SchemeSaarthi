@@ -1,0 +1,331 @@
+{
+  "slug": "pmay-g",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "IndianCitizen",
+      "Landless",
+      "LiterateMember",
+      "Age15",
+      "Disabled",
+      "Permanent",
+      "Motorized",
+      "KisanCC",
+      "Employed",
+      "Tax",
+      "Fridge",
+      "Landline"
+    ],
+    "properties": {
+      "IndianCitizen": {
+        "type": "boolean",
+        "title": "Are you an Indian citizen?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "Landless": {
+        "type": "boolean",
+        "title": "Is your family landless or homeless?",
+        "positive": "Yes",
+        "negative": "No"
+      }
+    },
+    "dependencies": {
+      "Landless": {
+        "oneOf": [
+          {
+            "properties": {
+              "Landless": {
+                "const": true
+              },
+              "LiterateMember": {
+                "type": "boolean",
+                "title": "Does your family have any literate adult member in your family above the age of 25 years?",
+                "positive": "Yes",
+                "negative": "No"
+              },
+              "Age15": {
+                "type": "boolean",
+                "title": "Do you have a family member between the ages of 15 and 59?",
+                "positive": "Yes",
+                "negative": "No"
+              },
+              "Disabled": {
+                "type": "boolean",
+                "title": "Does your family have a disabled member?",
+                "positive": "Yes",
+                "negative": "No"
+              }
+            }
+          },
+          {
+            "properties": {
+              "Landless": {
+                "const": false
+              },
+              "KachaHouse": {
+                "type": "boolean",
+                "title": "Does your family have either one or two-roomed non-permanent (kaccha) housing?",
+                "positive": "Yes",
+                "negative": "No"
+              },
+              "LiterateMember": {
+                "type": "boolean",
+                "title": "Does your family have any literate adult member in your family above the age of 25 years?",
+                "positive": "Yes",
+                "negative": "No"
+              },
+              "Age15": {
+                "type": "boolean",
+                "title": "Do you have a family member between the ages of 15 and 59?",
+                "positive": "Yes",
+                "negative": "No"
+              },
+              "Disabled": {
+                "type": "boolean",
+                "title": "Does your family have a disabled member?",
+                "positive": "Yes",
+                "negative": "No"
+              }
+            },
+            "required": [
+              "KachaHouse"
+            ]
+          }
+        ]
+      },
+      "Disabled": {
+        "oneOf": [
+          {
+            "properties": {
+              "Disabled": {
+                "const": true
+              },
+              "AbleBodied": {
+                "type": "boolean",
+                "title": "Does your family have an able-bodied member?",
+                "positive": "Yes",
+                "negative": "No"
+              },
+              "Permanent": {
+                "type": "boolean",
+                "title": "Do you have a permanent job?",
+                "positive": "Yes",
+                "negative": "No"
+              }
+            },
+            "required": [
+              "AbleBodied"
+            ]
+          },
+          {
+            "properties": {
+              "Disabled": {
+                "const": false
+              },
+              "Permanent": {
+                "type": "boolean",
+                "title": "Do you have a permanent job?",
+                "positive": "Yes",
+                "negative": "No"
+              }
+            }
+          }
+        ]
+      },
+      "Permanent": {
+        "oneOf": [
+          {
+            "properties": {
+              "Permanent": {
+                "const": false
+              },
+              "CasualLabor": {
+                "type": "boolean",
+                "title": "Are you only engaged in casual labor?",
+                "positive": "Yes",
+                "negative": "No"
+              },
+              "Motorized": {
+                "type": "boolean",
+                "title": "Do you own a motorized two-wheeler, three-wheeler, four-wheeler, or an agriculture equipment or a fishing boat?",
+                "positive": "Yes",
+                "negative": "No"
+              },
+              "KisanCC": {
+                "type": "boolean",
+                "title": "Do you hold a Kisan Credit Card with a limit greater or equal to ₹ 50,000?",
+                "positive": "Yes",
+                "negative": "No"
+              },
+              "Employed": {
+                "type": "boolean",
+                "title": "Does your household has a member who is employed with the government or earning more than ₹ 10,000 per month?",
+                "positive": "Yes",
+                "negative": "No"
+              },
+              "Tax": {
+                "type": "boolean",
+                "title": "Do you pay income tax or professional tax?",
+                "positive": "Yes",
+                "negative": "No"
+              },
+              "Fridge": {
+                "type": "boolean",
+                "title": "Do you own a refrigerator?",
+                "positive": "Yes",
+                "negative": "No"
+              },
+              "Landline": {
+                "type": "boolean",
+                "title": "Do you own a landline phone connection?",
+                "positive": "Yes",
+                "negative": "No"
+              }
+            },
+            "required": [
+              "CasualLabor"
+            ]
+          },
+          {
+            "properties": {
+              "Permanent": {
+                "const": true
+              },
+              "Motorized": {
+                "type": "boolean",
+                "title": "Do you own a motorized two-wheeler, three-wheeler, four-wheeler, or an agriculture equipment or a fishing boat?",
+                "positive": "Yes",
+                "negative": "No"
+              },
+              "KisanCC": {
+                "type": "boolean",
+                "title": "Do you hold a Kisan Credit Card with a limit greater or equal to ₹ 50,000?",
+                "positive": "Yes",
+                "negative": "No"
+              },
+              "Employed": {
+                "type": "boolean",
+                "title": "Does your household has a member who is employed with the government or earning more than ₹ 10,000 per month?",
+                "positive": "Yes",
+                "negative": "No"
+              },
+              "Tax": {
+                "type": "boolean",
+                "title": "Do you pay income tax or professional tax?",
+                "positive": "Yes",
+                "negative": "No"
+              },
+              "Fridge": {
+                "type": "boolean",
+                "title": "Do you own a refrigerator?",
+                "positive": "Yes",
+                "negative": "No"
+              },
+              "Landline": {
+                "type": "boolean",
+                "title": "Do you own a landline phone connection?",
+                "positive": "Yes",
+                "negative": "No"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "IndianCitizen": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Landless": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "KachaHouse": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "LiterateMember": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Age15": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "AbleBodied": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Disabled": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Permanent": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Motorized": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "KisanCC": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Employed": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Tax": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Fridge": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Landline": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "CasualLabor": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

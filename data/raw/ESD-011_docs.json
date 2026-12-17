@@ -1,0 +1,53 @@
+{
+  "_id": "6304b8c17c4dae5705ff1f18",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Aadhar Number"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Proof of Identity"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Proof of Residence"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Voter ID Card"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Passport Size Photo"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "schemeId": "6304af2659cea0957fda3086"
+}

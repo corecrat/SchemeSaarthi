@@ -1,0 +1,110 @@
+{
+  "_id": "65c354f9ed4030e118cf020f",
+  "en": {
+    "documents_required": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "1.\tPassport size photograph"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "2.\tProof of age, i.e. Birth Certificate"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "3.\tAadhaar Card"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "4.\tPAN Card"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "5.\tPay-in-Slip along with deposit amount or cheque"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "6.\tThe following documents are accepted as valid documents for the purpose of identification and address proof:"
+          }
+        ]
+      },
+      {
+        "type": "ul_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Passport"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Driving license"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Voter’s ID card"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Job card issued by NREGA signed by the State Government officer "
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Letter issued by the National Population Register containing details of name and address"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": ""
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "1.\tPassport size photograph\n2.\tProof of age, i.e. Birth Certificate\n3.\tAadhaar Card\n4.\tPAN Card\n5.\tPay-in-Slip along with deposit amount or cheque\n6.\tThe following documents are accepted as valid documents for the purpose of identification and address proof:\n\n- Passport\n- Driving license\n- Voter’s ID card\n- Job card issued by NREGA signed by the State Government officer \n- Letter issued by the National Population Register containing details of name and address\n\n<br>\n\n"
+  },
+  "schemeId": "65c354c1cd96dc5e07489660"
+}

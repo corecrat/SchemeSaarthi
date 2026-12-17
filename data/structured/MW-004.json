@@ -1,0 +1,83 @@
+{
+  "scheme_id": "MW-004",
+  "scheme_name": "Maulana Azad National Fellowship For Minority Students",
+  "level": "Central",
+  "state": null,
+  "category": "Minority Welfare",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "exclusion_criteria",
+      "operator": "none_of",
+      "value": [
+        "buddhist",
+        "christian",
+        "jain",
+        "muslim",
+        "sikh",
+        "zoroastrian_parsi"
+      ]
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you qualified for the UGC-NET or Joint CSIR-UGC NET examination?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you completed your research work within the period of fellowship?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you ever completely or partially availed any fellowship earlier?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you currently employed at any university, college, educational institution, or central, state, or union territory government?"
+    }
+  ],
+  "eligibility_notes": "1. The applicant should be a part of one of the minority communities (Buddhist, Christian, Jain, Muslim, Sikh, or Zoroastrian (Parsi)).\n1. Applicant must qualify the UGC-NET or Joint CSIR-UGC NET examination.\n1. If  applicant does not complete his/her research work during the period of fellowship shall not be eligible to apply again under this scheme.\n1. If applicant completely or partially availed any fellowship earlier shall also not be eligible for fellowship under this scheme.\n1. Employees of any university, college, educational institution, or central, state, or union territory government are not eligible for fellowships, even if they are on study leave or end of life (EOL) leave to pursue an M.Phil. or Ph.D. course\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Do you belong to one of the following minority communities?\n- Have you qualified for the UGC-NET or Joint CSIR-UGC NET examination?\n- Have you completed your research work within the period of fellowship?\n- Have you ever completely or partially availed any fellowship earlier?\n- Are you currently employed at any university, college, educational institution, or central, state, or union territory government?",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹ 31,000",
+    "disbursal": null,
+    "details": [
+      "The rate of fellowship for JRF and SRF is at par with the UGC fellowship, presently the rates are as follows:\n\n- Fellowship in Science Humanities and Social Science:  ₹ 31,000/- p.m. for initial two years (JRF), and ₹ 35,000/- pm. for remaining tenure (SRF)- Fellowship in Engineering & Technology: ₹ 31,000/- p.m. for initial two years (JRF), and ₹ 35,000/- pm. for remaining tenure (SRF)- Contingency for Humanities & Social Sciences:  ₹ 10,000/- p.a. for initial two years, and ₹ 20,500/- p.a. for"
+    ]
+  },
+  "documents_required": [
+    "The awardee needs to submit the following documents to the designated branch of the UGC designated Bank at the stipulated period interval. The approved Agency may verify the genuineness of records before releasing funds.",
+    "At the end of every three months, the fellow shall submit a 'Continuation Certificate' in the prescribed proforma. Annexure-II. This will make the awardee eligible to draw the fellowship for the next three months.",
+    "After completion of one year of the award of fellowship, the concerned fellow/awardee shall submit and present its Progress Report in the proforma prescribed by the UGC as given in Annexure-III.",
+    "The Fellow/awardee shall also submit and present accounts of contingency grants in the proforma prescribed by the UGC as given in Annexure-IV.",
+    "Fellow/awardee shall submit and present its HRA Certificate in the prescribed proforma Annexure-V."
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/manf",
+    "https://www.minorityaffairs.gov.in/WriteReadData/RTF1984/4861653625.pdf",
+    "https://www.minorityaffairs.gov.in/WriteReadData/RTF1984/5811783342.pdf",
+    "https://www.minorityaffairs.gov.in/showfile.php?lang=1&level=1&ls_id=626&lid=788"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "manf",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

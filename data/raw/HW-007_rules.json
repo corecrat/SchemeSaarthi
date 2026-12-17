@@ -1,0 +1,190 @@
+{
+  "slug": "pmbjp",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areYou"
+    ],
+    "properties": {
+      "areYou": {
+        "type": "string",
+        "title": "Are you a citizen of India? ",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "areYouAlready": {
+        "oneOf": []
+      },
+      "doYouHave": {
+        "oneOf": [
+          {
+            "properties": {
+              "doYouHave": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYouAlready": {
+                "type": "string",
+                "title": "Are you already avail of benefits under any other scheme meant for this purpose?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouAlready"
+            ]
+          }
+        ]
+      },
+      "doYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "doYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "doYouHave": {
+                "type": "string",
+                "title": "Do you have your own space or hired space duly supported by the proper lease agreement?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "doYouHave"
+            ]
+          }
+        ]
+      },
+      "areApplications": {
+        "oneOf": [
+          {
+            "properties": {
+              "areApplications": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "doYou": {
+                "type": "string",
+                "title": "Do you have Proof of securing a pharmacist with name, Registration with the State Council?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "doYou"
+            ]
+          }
+        ]
+      },
+      "isThis": {
+        "oneOf": [
+          {
+            "properties": {
+              "isThis": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areApplications": {
+                "type": "string",
+                "title": "Are applications for this scheme open throughout the year?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areApplications"
+            ]
+          }
+        ]
+      },
+      "areYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isThis": {
+                "type": "string",
+                "title": "Is this scheme a Direct Benefit Transfer (DBT) Scheme?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isThis"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isThis": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areApplications": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "doYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "doYouHave": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouAlready": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

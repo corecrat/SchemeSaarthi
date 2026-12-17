@@ -1,0 +1,61 @@
+{
+  "scheme_id": "WCD-019",
+  "scheme_name": "Rajasthan Kanyadan Yojana",
+  "level": "State",
+  "state": "Rajasthan",
+  "category": "Women & Child Development",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Rajasthan"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 18
+    },
+    {
+      "field": "poverty_line_status",
+      "operator": "equals",
+      "value": "BPL"
+    }
+  ],
+  "eligibility_notes": "Marriage grant for daughters of BPL families, widows, and minority/SC/ST households in Rajasthan.\n\nEligibility Criteria:\n- state = Rajasthan\n- age >= 18\n- poverty_line_status = BPL",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹31,000 - ₹51,000",
+    "details": [
+      "Financial grant of ₹31,000, additional ₹10,000 if 10th pass, or ₹20,000 if graduate."
+    ]
+  },
+  "documents_required": [
+    "BPL Card",
+    "Marriage Card/Certificate",
+    "Age Proof of Girl (18+)",
+    "Bank Passbook"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://sje.rajasthan.gov.in/",
+    "steps": [
+      "Apply via official portal: https://sje.rajasthan.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://sje.rajasthan.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://sje.rajasthan.gov.in/"
+    ]
+  }
+}

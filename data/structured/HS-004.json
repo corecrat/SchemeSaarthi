@@ -1,0 +1,38 @@
+{
+  "scheme_id": "HS-004",
+  "scheme_name": "Affordable Rental Housing Complexes (ARHC)",
+  "level": "Central",
+  "state": null,
+  "category": "Housing & Shelter",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [],
+  "eligibility_notes": "",
+  "benefits": {
+    "type": "unknown",
+    "amount": null,
+    "disbursal": null,
+    "details": []
+  },
+  "documents_required": [],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://arhc.mohua.gov.in/"
+  ],
+  "last_verified": "2026-10-12",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "unresolved",
+    "scraper_notes": [
+      "search_challenge_blocked: DuckDuckGo returned HTTP 202 anti-bot challenge",
+      "Official government portal verified: https://arhc.mohua.gov.in/ (Sub-scheme under PMAY-Urban administered by Ministry of Housing and Urban Affairs (MoHUA). Official portal verified at arhc.mohua.gov.in; not indexed as an individual citizen eligibility schema on myScheme.)"
+    ]
+  }
+}

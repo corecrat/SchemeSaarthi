@@ -1,0 +1,42 @@
+{
+  "scheme_id": "DW-006",
+  "scheme_name": "Unique Disability Identity - DNH & DD",
+  "level": "State/ UT",
+  "state": null,
+  "category": "Disability Welfare",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [],
+  "eligibility_notes": "1. The applicant should be suffering from any of the 21 specified disabilities listed under the Rights of Persons with Disabilities Act, 2016.\n1. The applicant should apply for issuance of a Disability Certificate and Unique Disability Identity (UDID) card through the UDID portal.\n1. The applicant should undergo disability assessment by the concerned hospital, Medical Board, or competent medical authority for the determination of disability percentage.\n1. The applicant should get the disability verified and certified by medical authorities notified by the respective State Government or Union Territory Administration.\n1. The applicant should provide the required personal, medical, and disability-related details during the application process.",
+  "benefits": {
+    "type": "unknown",
+    "amount": null,
+    "disbursal": null,
+    "details": [
+      "The Unique Disability Identity (UDID) card, also known as the Swavlamban Card, is a mandatory document for persons with disabilities (PwDs) in the Union Territory of Dadra & Nagar Haveli and Daman & Diu to access various central and state government welfare schemes. The UDID card ensures a uniform, digitized record that eliminates the need for carrying multiple documents and provides a single, nation-wide proof of disability."
+    ]
+  },
+  "documents_required": [
+    "1. Aadhaar Card",
+    "2. Passport Size photo"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/udid",
+    "https://swavlambancard.gov.in/",
+    "https://depwd.gov.in/en/unique-disability-id-udid/"
+  ],
+  "last_verified": "2026-10-03",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "udid",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

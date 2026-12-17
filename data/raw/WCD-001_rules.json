@@ -1,0 +1,111 @@
+{
+  "slug": "pmmvy",
+  "extraErrors": {
+    "age": {
+      "__errors": [
+        "should be less than 110"
+      ]
+    }
+  },
+  "schema": {
+    "type": "object",
+    "required": [
+      "IndianCitizen",
+      "PregnantWoman",
+      "ExpectingFirst",
+      "EmployedBeforeConceiving",
+      "WageLossDueToPregnancy",
+      "ApplyingScheme",
+      "AreYouAvailing"
+    ],
+    "properties": {
+      "IndianCitizen": {
+        "type": "boolean",
+        "title": "Are you an Indian citizen?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "PregnantWoman": {
+        "type": "boolean",
+        "title": "Are you a pregnant woman?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "ExpectingFirst": {
+        "type": "boolean",
+        "title": "Are you expecting your first child birth?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "EmployedBeforeConceiving": {
+        "type": "boolean",
+        "title": "Were you employed before you conceived the pregnancy?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "WageLossDueToPregnancy": {
+        "type": "boolean",
+        "title": "Have you experienced a wage-loss due to the pregnancy?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "ApplyingScheme": {
+        "type": "boolean",
+        "title": "Are you applying for this scheme within 730 days from LMP (Last Menstrual Period) date or within 460 days from the date of child birth (in case of unavailability of LMP date)?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "AreYouAvailing": {
+        "type": "boolean",
+        "title": "Are you availing any paid maternity scheme or a paid maternity leave from your employer?",
+        "positive": "Yes",
+        "negative": "No"
+      }
+    }
+  },
+  "uiSchema": {
+    "IndianCitizen": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "PregnantWoman": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "ExpectingFirst": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "EmployedBeforeConceiving": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "WageLossDueToPregnancy": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "ApplyingScheme": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "AreYouAvailing": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

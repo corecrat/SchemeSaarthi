@@ -1,0 +1,85 @@
+{
+  "scheme_id": "WCD-016",
+  "scheme_name": "Mukhyamantri Kanya Vivah Yojana",
+  "level": "State",
+  "state": "Uttar Pradesh",
+  "category": "Women & Child Development",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you a native of Bihar State?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you a girl ?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do you belong to BPL category?"
+    },
+    {
+      "field": "household_annual_income",
+      "operator": "<=",
+      "value": 60000
+    }
+  ],
+  "eligibility_notes": "1. The applicant should be a girl who is 18 years of age or older at the time of application.\n1. The applicant should be a native of Bihar.\n1. The applicant's family should be Below Poverty Line (BPL) card holders.\n1. The annual income of the applicant's family should not exceed ₹60,000/-.\n1. The applicant should be marrying a boy who is 21 years of age or older.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you a native of Bihar State?\n- Are you a girl ?\n- Do you belong to BPL category?\n- Is your family's annual income more than ₹ 60,000/-?",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹5,000",
+    "disbursal": null,
+    "details": [
+      "- Under the scheme, an amount of ₹5,000/- will be given at the time of marriage of the girl child."
+    ]
+  },
+  "documents_required": [
+    "1. Aadhaar card",
+    "1. Basic address proof",
+    "1. Caste certificate",
+    "1. BPL ration card",
+    "1. Date of birth of the girl",
+    "1. Income certificate",
+    "1. Bank account number",
+    "1. Mobile number",
+    "1. Passport-size photo",
+    "1. Birth certificate or age certificate of the boy and the girl",
+    "1. Self-attested declaration of non-payment of dowry",
+    "2. Basic address proof",
+    "3. Caste certificate",
+    "4. BPL ration card",
+    "5. Date of birth of the girl",
+    "6. Income certificate",
+    "7. Bank account number",
+    "8. Mobile number",
+    "9. Passport-size photo",
+    "10. Birth certificate or age certificate of the boy and the girl",
+    "11. Self-attested declaration of non-payment of dowry"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/mkvy",
+    "https://state.bihar.gov.in/cache/39/Chhatra%20Yojna/Mukhyamantri%20Mahila%20Shashaktikaran%20Chatra%20Yojna/Mukhayamantri%20Kanya%20Vivah%20Yojna.pdf",
+    "https://serviceonline.bihar.gov.in/viewServiceApplicationForm.do?serviceId=8930001&tempId=2959&templStatus=243&state=10&backButtonUrl=&OWASP_CSRFTOKEN=JKAS-5G5F-YK7W-81YZ-LMMJ-ZBTH-VGKQ-QQ8P"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "mkvy",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

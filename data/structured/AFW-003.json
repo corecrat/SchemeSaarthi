@@ -1,0 +1,55 @@
+{
+  "scheme_id": "AFW-003",
+  "scheme_name": "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)",
+  "level": "Central",
+  "state": null,
+  "category": "Agriculture & Farmer Welfare",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "occupation",
+      "operator": "equals",
+      "value": "farmer"
+    },
+    {
+      "field": "land_ownership",
+      "operator": "equals",
+      "value": true
+    }
+  ],
+  "eligibility_notes": "National irrigation and micro-irrigation subsidy program (Per Drop More Crop) for farmers owning cultivable agricultural land.\n\nEligibility Criteria:\n- occupation = farmer\n- land_ownership = True",
+  "benefits": {
+    "type": "subsidy",
+    "amount": null,
+    "details": [
+      "Subsidy of up to 55% for small/marginal farmers and 45% for other farmers on micro-irrigation systems."
+    ]
+  },
+  "documents_required": [
+    "Land RoR (Khata/Khesra)",
+    "Aadhaar Card",
+    "Bank Account Details"
+  ],
+  "application": {
+    "mode": "both",
+    "portal": "https://pmksy.gov.in/",
+    "steps": [
+      "Apply via official portal: https://pmksy.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://pmksy.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://pmksy.gov.in/"
+    ]
+  }
+}

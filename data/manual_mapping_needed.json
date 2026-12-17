@@ -1,0 +1,448 @@
+[
+  {
+    "scheme_id": "WCD-012",
+    "scheme_name": "Sukanya Samriddhi Yojana",
+    "unmapped_questions": [
+      "Are you the guardian of a girl child?",
+      "Is an account already open in her name under this scheme?"
+    ]
+  },
+  {
+    "scheme_id": "HW-001",
+    "scheme_name": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana",
+    "unmapped_questions": [
+      "Please Select Your Area of Residence",
+      "Does Your Household Qualify for at Least One of the Following Five Parameters?",
+      "Is Your Occupation One of the Following?",
+      "Do you meet any one of the following criteria?",
+      "Does Your Household Qualify for at Least One of the Following Parameters?"
+    ]
+  },
+  {
+    "scheme_id": "BE-001",
+    "scheme_name": "Pradhan Mantri Mudra Yojana",
+    "unmapped_questions": [
+      "Are you under default to a Bank or to a Financial Institution?"
+    ]
+  },
+  {
+    "scheme_id": "WCD-011",
+    "scheme_name": "Beti Bachao Beti Padhao",
+    "unmapped_questions": [
+      "Has a Sukanya Samriddhi Account (SSA) been opened in any Indian bank in the name of the girl child?"
+    ]
+  },
+  {
+    "scheme_id": "AFW-002",
+    "scheme_name": "Pradhan Mantri Fasal Bima Yojna (PMFBY)",
+    "unmapped_questions": [
+      "Are you a cultivator or sharecropper on the insured land?",
+      "Do you have a valid and authenticated land ownership certificate or a valid land tenancy agreement?",
+      "Have you applied for insurance coverage within the prescribed time frame, which is generally within 2 weeks of the start of the sowing season?",
+      "Have you received any compensation for the same crop loss from any other source?",
+      "Do you have a valid bank account and can you provide the details of your bank account along with a valid identity proof at the time of enrollment?",
+      "Are you growing notified crops in a notified area during the season and have an insurable interest in the crop?"
+    ]
+  },
+  {
+    "scheme_id": "HS-002",
+    "scheme_name": "Pradhan Mantri Awas Yojana - Urban",
+    "unmapped_questions": [
+      "Do you or your family member own a pucca-house in any part of the country?",
+      "Is {your town/city} covered under this scheme?",
+      "Has your family received the benefit(s) of any housing-related scheme(s) set up by the Government of India?"
+    ]
+  },
+  {
+    "scheme_id": "WCD-010",
+    "scheme_name": "PM POSHAN - Prime Minister's Overarching Scheme For Holistic Nourishment",
+    "unmapped_questions": [
+      "Are you studying in a Government School or a Government-aided school?",
+      "Are you studying in Class 1st to Class 8th?"
+    ]
+  },
+  {
+    "scheme_id": "SSP-001",
+    "scheme_name": "Atal Pension Yojana",
+    "unmapped_questions": [
+      "Do you have your Aadhaar Card?",
+      "Are you already enrolled in any statutory social security scheme?",
+      "Do you have a savings bank account/ post office savings bank account?",
+      "Are you an income-tax payer?",
+      "Do you have an existing 'Atal Pension Yojana' account?",
+      "Do you have an active mobile number?"
+    ]
+  },
+  {
+    "scheme_id": "SSP-007",
+    "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+    "unmapped_questions": [
+      "Are you in the age group of 18 years (completed) and 50 years (age nearer birthday)?",
+      "Do you hold an individual account in a participating bank / post office?",
+      "Has Aadhaar based KYC been done for the concerned bank account / post office account?"
+    ]
+  },
+  {
+    "scheme_id": "HW-015",
+    "scheme_name": "Mahatma Jyotirao Phule Jan Arogya Yojana",
+    "unmapped_questions": [
+      "Are you any of the following?"
+    ]
+  },
+  {
+    "scheme_id": "WCD-018",
+    "scheme_name": "Mukhyamantri - Majhi Ladki Bahin Yojana",
+    "unmapped_questions": [
+      "Are you between 21 and 65 years of age?",
+      "Do you have a bank account linked to Aadhaar?",
+      "Are you an outsourced employee, voluntary worker, or contract worker with income up to ₹2,50,000/-?",
+      "Do you belong to the following category"
+    ]
+  },
+  {
+    "scheme_id": "ES-001",
+    "scheme_name": "National Means-cum-Merit Scholarship Scheme",
+    "unmapped_questions": [
+      "Are you studying in 9th Standard?",
+      "Is your school one of the following?",
+      "Are you studying in one of these Schools?",
+      "Please select your Social Category",
+      "Have you obtained atleast 50% marks (or an equivalent grade) in Class 7th?",
+      "Have you obtained atleast 55% marks (or an equivalent grade) in Class 7th?"
+    ]
+  },
+  {
+    "scheme_id": "ESD-011",
+    "scheme_name": "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission",
+    "unmapped_questions": [
+      "Is the Self-Help Group (SHG) in active existence since the last six months as per its books of account?",
+      "Is the SHG practising the Panchasutras?",
+      "Is the SHG qualified as per grading norms fixed by the National Bank for Agriculture and Rural Development (NABARD)?",
+      "Is the SHG defunct?",
+      "Has the SHG been revived and continue to be active for at least 3 months?"
+    ]
+  },
+  {
+    "scheme_id": "ES-029",
+    "scheme_name": "Moovalur Ramamirtham Ammaiyar Higher Education Assurance Scheme",
+    "unmapped_questions": [
+      "Do you live in Tamil Nadu?",
+      "Are you a girl student?",
+      "Are you enrolled in a class from 6th to 12th in a Government school of Tamil Nadu?",
+      "Are you pursuing an undergraduate degree, diploma, ITI, or any other recognized course at a recognized institution/college/university?",
+      "Is this your first higher education course?"
+    ]
+  },
+  {
+    "scheme_id": "AFW-004",
+    "scheme_name": "Kisan Credit Card",
+    "unmapped_questions": [
+      "Are you among the following categories?"
+    ]
+  },
+  {
+    "scheme_id": "AFW-010",
+    "scheme_name": "Paramparagat Krishi Vikas Yojana",
+    "unmapped_questions": [
+      "Are you an Indian?",
+      "Are you a farmer?",
+      "Do you have a maximum land holding of 2 hectares?"
+    ]
+  },
+  {
+    "scheme_id": "AFW-011",
+    "scheme_name": "Sub-mission On Agriculture Mechanization",
+    "unmapped_questions": [
+      "Are you a native of India?",
+      "Are you considered financially weak?",
+      "Have you received any subsidy benefits from other central schemes earlier?"
+    ]
+  },
+  {
+    "scheme_id": "AFW-019",
+    "scheme_name": "Pradhan Mantri Matsya Sampada Yojana",
+    "unmapped_questions": [
+      "Are you one of the following?"
+    ]
+  },
+  {
+    "scheme_id": "ES-005",
+    "scheme_name": "National Fellowship For OBC Students",
+    "unmapped_questions": [
+      "Are you an “Other Backward Class (OBC)” Community?",
+      "Have you obtained placement in a University/IIT/Institution?",
+      "Are you pursuing a regular and full-time M.Phil./PhD course at a University/Research Institution?",
+      "Are you an employee of any University/College/Educational institution/Central/State/UT Government?"
+    ]
+  },
+  {
+    "scheme_id": "ES-006",
+    "scheme_name": "National Scheme Of Incentive To Girls For Secondary Education",
+    "unmapped_questions": [
+      "Is the applicant a girl child?",
+      "Does the applicant belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category?",
+      "Has the applicant passed Class 8th?",
+      "Has the applicant passed class 8th from Kasturba Gandhi Balika Vidyalayas?",
+      "Is the applicant unmarried?",
+      "Is the applicant enrolled for class 9th in a State/UT Government, Government-aided, or local body school?"
+    ]
+  },
+  {
+    "scheme_id": "HW-004",
+    "scheme_name": "Pradhan Mantri Surakshit Matritva Abhiyan",
+    "unmapped_questions": [
+      "Are you residing in India?",
+      "Are you a pregnant woman?",
+      "Have you completed the first trimester of pregnancy (beyond 12 weeks of gestation)?",
+      "Are you in the 2nd trimester (13-28 weeks) or 3rd trimester (29-40 weeks) of pregnancy?",
+      "Are you willing to visit designated Government health facilities on the 9th of every month?"
+    ]
+  },
+  {
+    "scheme_id": "HW-007",
+    "scheme_name": "Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP)",
+    "unmapped_questions": [
+      "Is this scheme a Direct Benefit Transfer (DBT) Scheme?",
+      "Are applications for this scheme open throughout the year?",
+      "Do you have Proof of securing a pharmacist with name, Registration with the State Council?",
+      "Do you have your own space or hired space duly supported by the proper lease agreement?",
+      "Are you already avail of benefits under any other scheme meant for this purpose?"
+    ]
+  },
+  {
+    "scheme_id": "ESD-004",
+    "scheme_name": "Mahatma Gandhi National Rural Employment Guarantee Act",
+    "unmapped_questions": [
+      "Are you residing in a Rural Area?"
+    ]
+  },
+  {
+    "scheme_id": "ESD-007",
+    "scheme_name": "National Apprenticeship Promotion Scheme-2",
+    "unmapped_questions": [
+      "Are you enrolled in Aadhaar?"
+    ]
+  },
+  {
+    "scheme_id": "WCD-001",
+    "scheme_name": "Pradhan Mantri Matru Vandana Yojana",
+    "unmapped_questions": [
+      "Are you a pregnant woman?",
+      "Are you expecting your first child birth?",
+      "Were you employed before you conceived the pregnancy?",
+      "Have you experienced a wage-loss due to the pregnancy?",
+      "Are you applying for this scheme within 730 days from LMP (Last Menstrual Period) date or within 460 days from the date of child birth (in case of unavailability of LMP date)?",
+      "Are you availing any paid maternity scheme or a paid maternity leave from your employer?"
+    ]
+  },
+  {
+    "scheme_id": "WCD-013",
+    "scheme_name": "Pradhan Mantri Ujjwala Yojana",
+    "unmapped_questions": [
+      "Is there an  LPG connection in the Households?",
+      "Do you belong to BPL family ?"
+    ]
+  },
+  {
+    "scheme_id": "SSP-006",
+    "scheme_name": "Employees' Pension Scheme",
+    "unmapped_questions": [
+      "Are you a member of the Employees' Provident Fund Scheme, 1952, or an exempted establishment under Section 17 of the Act?",
+      "Does your pay exceed ₹15,000/- per month?",
+      "Have you contributed an additional 1.16% above this limit, if your pay exceeds ₹15,000/- per month?",
+      "Have you completed a minimum of 10 years of eligible service for pension?",
+      "Have you contributed to the Employees' Pension Fund?",
+      "Please Select Any One Option to Proceed",
+      "Are you 58 years or older?",
+      "Are you the spouse or child of a deceased member who fulfilled the eligibility conditions?",
+      "Are you opting for early pension between the ages of 50 and 58 years?",
+      "Can you provide proof of your relationship and the member's death?",
+      "Did the deceased member contribute to the pension fund for at least one month?"
+    ]
+  },
+  {
+    "scheme_id": "SSP-008",
+    "scheme_name": "Pradhan Mantri Suraksha Bima Yojana",
+    "unmapped_questions": [
+      "Does your age lies between 18-70?",
+      "Do you have an Aadhaar linked Bank/Post office savings account?"
+    ]
+  },
+  {
+    "scheme_id": "MW-004",
+    "scheme_name": "Maulana Azad National Fellowship For Minority Students",
+    "unmapped_questions": [
+      "Have you qualified for the UGC-NET or Joint CSIR-UGC NET examination?",
+      "Have you completed your research work within the period of fellowship?",
+      "Have you ever completely or partially availed any fellowship earlier?",
+      "Are you currently employed at any university, college, educational institution, or central, state, or union territory government?"
+    ]
+  },
+  {
+    "scheme_id": "FII-003",
+    "scheme_name": "Atal Beemit Vyakti Kalyan Yojana",
+    "unmapped_questions": [
+      "Are you an Insured Person and have been rendered unemployed?",
+      "Do you have been in insurable employment for a minimum period of two years?",
+      "Have you contributed not less than 78 days during each of the preceding three contribution periods?",
+      "Has the contribution been paid or payable by the employer?",
+      "Has the unemployment contingency resulted from any punishment for misconduct, superannuation, or voluntary retirement?"
+    ]
+  },
+  {
+    "scheme_id": "FII-004",
+    "scheme_name": "Aam Aadmi Bima Yojana",
+    "unmapped_questions": [
+      "Are you employed in any of the following sectors",
+      "Are you covered under any other social security scheme, such as the National Pension Scheme, Employees State Insurance Scheme, or any other government-run life insurance scheme?"
+    ]
+  },
+  {
+    "scheme_id": "FII-008",
+    "scheme_name": "Senior Citizens Saving Scheme",
+    "unmapped_questions": [
+      "Are you a retiree?",
+      "Are you a retired defence personnel?",
+      "Have you opted for Voluntary Retirement Scheme or Superannuation?",
+      "Are you from a Hindu Undivided Family?"
+    ]
+  },
+  {
+    "scheme_id": "ES-023",
+    "scheme_name": "Bihar Student Credit Card Scheme",
+    "unmapped_questions": [
+      "Have you passed 12th class from Bihar State?",
+      "Are you older than 25?",
+      "Are you enrolled in any educational institution recognized by the concerned regulatory agency of Bihar and other state or central government?",
+      "Would you like to avail loan for higher education courses and various professional/technical courses like BA/BSc/Engineering/MBBS/Management/Law etc.?"
+    ]
+  },
+  {
+    "scheme_id": "ESD-016",
+    "scheme_name": "Mukhyamantri Yuva Swavalamban Yojana",
+    "unmapped_questions": [
+      "Are you currently a student?",
+      "Please select your course:",
+      "Have you passed the X Standard from a recognized board in Gujarat with a minimum of 80% in the board examination?",
+      "Have you passed the XII Standard (Science/General stream) from a recognized board in Gujarat with a minimum of 80% in the board examination?",
+      "Have you obtained at least 65% marks in your Diploma level examination from a recognized university in Gujarat?"
+    ]
+  },
+  {
+    "scheme_id": "WCD-016",
+    "scheme_name": "Mukhyamantri Kanya Vivah Yojana",
+    "unmapped_questions": [
+      "Are you a native of Bihar State?",
+      "Are you a girl ?",
+      "Do you belong to BPL category?"
+    ]
+  },
+  {
+    "scheme_id": "SCW-009",
+    "scheme_name": "Mukhyamantri Teerth Darshan Yojana",
+    "unmapped_questions": [
+      "Are you a native of Madhya Pradesh?",
+      "Are you a taxpayer?",
+      "Have you taken the benefit of this scheme earlier?",
+      "Are you physically and mentally fit for the journey and not suffering from any infectious disease like TB, congestive cardiac, obstructive respiratory disease, coronary insufficiency, coronary thrombosis, mental illness, infectious leprosy, etc.?",
+      "Do you qualify for one of the following conditions?"
+    ]
+  },
+  {
+    "scheme_id": "ES-032",
+    "scheme_name": "Mukhyamantri Medhavi Vidhyarti Yojana",
+    "unmapped_questions": [
+      "Is the annual income of  your family/guardian ₹ 6,00,000/- or less?",
+      "From which board you have passed the 12th class examination ?",
+      "Have you secured the minimum 70% of marks in your 12th examination?",
+      "Have you secured the minimum 85% of marks in your 12th examination?",
+      "For which level of education are you seeking financial assistance?",
+      "Have you passed the National Eligibility and Entrance Test (NEET) ?",
+      "Have you secured your rank under 1 lakh 50 thousand in the entrance exam ?",
+      "Have you passed the Common Law Admission Test (CLAT)?",
+      "Have you taken admission in the medical institutions conducting MBBS/BDS courses of the Central Government on the basis of other entrance examinations?",
+      "Have you taken admission to a law course at the National Law Institute, New Delhi, or the University of Delhi on the basis of their own entrance examination?"
+    ]
+  },
+  {
+    "scheme_id": "ES-014",
+    "scheme_name": "National Overseas Scholarship For Scheduled Caste Etc. Candidates",
+    "unmapped_questions": [
+      "Do you belong to one of the following communities?",
+      "Have you been admitted to or received an unconditional offer of admission for pursuing Masters / PhD course from a foreign university?",
+      "Is the university accredited by the government/authorized body of that country?",
+      "Have you secured at least 60% marks (or equivalent grade) in the qualifying examination?",
+      "Have two of your siblings already availed this scholarship?"
+    ]
+  },
+  {
+    "scheme_id": "BE-015",
+    "scheme_name": "Stand-Up India",
+    "unmapped_questions": [
+      "Are you an SC/ST and/or Woman Entrepreneur?",
+      "Is your project a greenfield project?",
+      "(In case of non-individual enterprises) Do you hold at least 51% of the shareholding and controlling stake?",
+      "Are you in default to any bank/financial institution?"
+    ]
+  },
+  {
+    "scheme_id": "HS-001",
+    "scheme_name": "Pradhan Mantri Awaas Yojana - Gramin",
+    "unmapped_questions": [
+      "Is your family landless or homeless?",
+      "Does your family have any literate adult member in your family above the age of 25 years?",
+      "Do you have a family member between the ages of 15 and 59?",
+      "Does your family have a disabled member?",
+      "Does your family have either one or two-roomed non-permanent (kaccha) housing?",
+      "Does your family have an able-bodied member?",
+      "Do you have a permanent job?",
+      "Are you only engaged in casual labor?",
+      "Do you own a motorized two-wheeler, three-wheeler, four-wheeler, or an agriculture equipment or a fishing boat?",
+      "Do you hold a Kisan Credit Card with a limit greater or equal to ₹ 50,000?",
+      "Do you pay income tax or professional tax?",
+      "Do you own a refrigerator?",
+      "Do you own a landline phone connection?"
+    ]
+  },
+  {
+    "scheme_id": "HW-016",
+    "scheme_name": "Mukhyamantri Chiranjeevi Swasthya Beema Yojana",
+    "unmapped_questions": [
+      "Is your family receiving benefits under the Medical Attendance Rules?"
+    ]
+  },
+  {
+    "scheme_id": "HW-017",
+    "scheme_name": "Chief Minister's Comprehensive Health Insurance Scheme",
+    "unmapped_questions": [
+      "Are you and your family members listed in the ration card?",
+      "Are you one of the following?"
+    ]
+  },
+  {
+    "scheme_id": "SCW-004",
+    "scheme_name": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+    "unmapped_questions": [
+      "Are you one of the following- ‘Male’ or ‘Female’",
+      "Do you belong to BPL family?"
+    ]
+  },
+  {
+    "scheme_id": "SSP-005",
+    "scheme_name": "Indira Gandhi National Disability Pension Scheme",
+    "unmapped_questions": [
+      "Are you a Divyangjan?"
+    ]
+  },
+  {
+    "scheme_id": "WCD-027",
+    "scheme_name": "Ladli Laxmi Yojana",
+    "unmapped_questions": [
+      "Are the parents of the girl child natives of Madhya Pradesh?",
+      "Was the girl child born on or after 1st January 2006?",
+      "Have you registered the girl child at the local Anganwadi center?",
+      "Do the parents of the girl child have two or less than two children?",
+      "If Yes, was family planning adopted after the birth of the second child?"
+    ]
+  }
+]

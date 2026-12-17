@@ -1,0 +1,67 @@
+{
+  "slug": "nfbs",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "CitizenOfIndia",
+      "UnderBPL",
+      "BreadwinnerDead",
+      "DeceasedAge"
+    ],
+    "properties": {
+      "CitizenOfIndia": {
+        "type": "boolean",
+        "title": "Are you Indian citizen?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "UnderBPL": {
+        "type": "boolean",
+        "title": "Do you come under Below Poverty Line (BPL)?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "BreadwinnerDead": {
+        "type": "boolean",
+        "title": "Has the $%main breadwinner%$ of you family passed away?",
+        "positive": "Yes",
+        "negative": "No",
+        "hoverData": "The “main breadwinner” is the family member whose income constitutes a major share of the family’s total earnings"
+      },
+      "DeceasedAge": {
+        "type": "boolean",
+        "title": "Was age of the deceased breadwinner between 18 years and 60 years?",
+        "positive": "Yes",
+        "negative": "No"
+      }
+    }
+  },
+  "uiSchema": {
+    "CitizenOfIndia": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "UnderBPL": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "BreadwinnerDead": {
+      "ui:widget": "infoButton",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "DeceasedAge": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

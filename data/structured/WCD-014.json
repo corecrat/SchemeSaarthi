@@ -1,0 +1,35 @@
+{
+  "scheme_id": "WCD-014",
+  "scheme_name": "Mukhyamantri Kanya Utthan Yojana",
+  "level": "State",
+  "state": null,
+  "category": "Women & Child Development",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [],
+  "eligibility_notes": "",
+  "benefits": {
+    "type": "unknown",
+    "amount": null,
+    "disbursal": null,
+    "details": []
+  },
+  "documents_required": [],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [],
+  "last_verified": "2026-10-03",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "unresolved",
+    "scraper_notes": [
+      "No slug resolved from API or DDG search"
+    ]
+  }
+}

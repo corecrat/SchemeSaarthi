@@ -1,0 +1,128 @@
+{
+  "slug": "ssy",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areYou"
+    ],
+    "properties": {
+      "areYou": {
+        "type": "string",
+        "title": "Are you the guardian of a girl child?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "doTwo": {
+        "oneOf": []
+      },
+      "isAn": {
+        "oneOf": [
+          {
+            "properties": {
+              "isAn": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "doTwo": {
+                "type": "string",
+                "title": "Do two girl children of your family already have accounts under this scheme?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "doTwo"
+            ]
+          }
+        ]
+      },
+      "isThe": {
+        "oneOf": [
+          {
+            "properties": {
+              "isThe": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isAn": {
+                "type": "string",
+                "title": "Is an account already open in her name under this scheme?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isAn"
+            ]
+          }
+        ]
+      },
+      "areYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isThe": {
+                "type": "string",
+                "title": "Is the girl child less than ten years in age?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isThe"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isAn": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "doTwo": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

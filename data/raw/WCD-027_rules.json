@@ -1,0 +1,190 @@
+{
+  "slug": "lly",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areThe"
+    ],
+    "properties": {
+      "areThe": {
+        "type": "string",
+        "title": "Are the parents of the girl child natives of Madhya Pradesh?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "ifYes": {
+        "oneOf": []
+      },
+      "doThe": {
+        "oneOf": [
+          {
+            "properties": {
+              "doThe": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "ifYes": {
+                "type": "string",
+                "title": "If Yes, was family planning adopted after the birth of the second child?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "ifYes"
+            ]
+          }
+        ]
+      },
+      "areTheParents": {
+        "oneOf": [
+          {
+            "properties": {
+              "areTheParents": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "doThe": {
+                "type": "string",
+                "title": "Do the parents of the girl child have two or less than two children?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "doThe"
+            ]
+          }
+        ]
+      },
+      "haveYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areTheParents": {
+                "type": "string",
+                "title": "Are the parents of the girl child income taxpayers?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areTheParents"
+            ]
+          }
+        ]
+      },
+      "wasThe": {
+        "oneOf": [
+          {
+            "properties": {
+              "wasThe": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "haveYou": {
+                "type": "string",
+                "title": "Have you registered the girl child at the local Anganwadi center?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYou"
+            ]
+          }
+        ]
+      },
+      "areThe": {
+        "oneOf": [
+          {
+            "properties": {
+              "areThe": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "wasThe": {
+                "type": "string",
+                "title": "Was the girl child born on or after 1st January 2006?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "wasThe"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "areThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "wasThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areTheParents": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "doThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "ifYes": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

@@ -1,0 +1,60 @@
+{
+  "scheme_id": "SSP-002",
+  "scheme_name": "Pradhan Mantri Shram Yogi Maan-dhan",
+  "level": "Central",
+  "state": null,
+  "category": "Social Security & Pension",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "age",
+      "operator": "between",
+      "value": [
+        18,
+        40
+      ]
+    }
+  ],
+  "eligibility_notes": "1. The applicant must be an unorganised worker.\n1. The applicant must have an entry age between 18 and 40 years.\n1. The applicant must have a monthly income of ₹15,000/- or less.\n1. The applicant must possess a Savings Bank Account or Jan Dhan account number with an Indian Financial System Code.\n1. The applicant must possess a mobile phone.",
+  "benefits": {
+    "type": "pension",
+    "amount": "₹3,000",
+    "disbursal": null,
+    "details": [
+      "- A minimum assured pension of ₹3,000/- per month is provided to the subscriber after attaining the age of 60 years.- A matching contribution is provided by the Central Government on a 50:50 basis, where an equal amount to the subscriber's age-specific contribution (ranging from ₹55/- to ₹200/-) is credited to the pension account.\n\n   During the receipt of the pension, if the subscriber dies: The spouse of the beneficiary shall be entitled to receive a family pension equal to 50% of the pension "
+    ]
+  },
+  "documents_required": [
+    "Aadhaar Card",
+    "Savings Bank Account Passbook / Jan-Dhan Account Passbook",
+    "Mobile Number",
+    "Self-Certification (At the time of enrollment)",
+    "Any other documents as required"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/pm-sym",
+    "https://www.labour.gov.in/offerings/schemes-and-services/details/pm-sym-QTOzATMtQWa",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2108082&reg=48&lang=2",
+    "https://maandhan.in/showfile.php?lang=1&level=1&ls_id=171&lid=260&page=101",
+    "https://maandhan.in/show_content.php?lang=1&level=1&ls_id=79&lid=63&page=74",
+    "https://maandhan.in/show_content.php?lang=1&level=1&ls_id=104&lid=88&page=101",
+    "https://findmycsc.nic.in/csc/"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "pm-sym",
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "No structured eligibility schema from rules.myscheme.gov.in"
+    ]
+  }
+}

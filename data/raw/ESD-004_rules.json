@@ -1,0 +1,46 @@
+{
+  "slug": "mgnrega",
+  "extraErrors": {
+    "age": {
+      "__errors": [
+        "should be less than 110"
+      ]
+    }
+  },
+  "schema": {
+    "type": "object",
+    "required": [
+      "age",
+      "WhichAreaDoYouLiveIn"
+    ],
+    "properties": {
+      "age": {
+        "type": "boolean",
+        "title": "Is your age 18 years or more?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "WhichAreaDoYouLiveIn": {
+        "title": "Are you residing in a Rural Area?",
+        "type": "boolean",
+        "positive": "Yes",
+        "negative": "No"
+      }
+    }
+  },
+  "uiSchema": {
+    "age": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "WhichAreaDoYouLiveIn": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

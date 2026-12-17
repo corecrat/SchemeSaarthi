@@ -1,0 +1,41 @@
+{
+  "slug": "mjpjay",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areYou"
+    ],
+    "properties": {
+      "areYou": {
+        "type": "string",
+        "title": "Are you any of the following?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": [
+          "A family member holding a Yellow ration card, Antyodaya Anna Yojana ration card, Annapurna ration card, or Orange ration card (annual income up to ₹1,00,000/-) issued by the Civil Supplies Department, Government of Maharashtra for the 36 districts of Maharashtra.",
+          "A family member holding a White ration card from one of the 14 agriculturally distressed districts of Maharashtra (Aurangabad, Jalna, Beed, Parbhani, Hingoli, Latur, Nanded, Osmanabad, Amravati, Akola, Buldhana, Washim, Yavatmal, and Wardha).",
+          "A child from a Government Orphanage, a student of a Government Ashram Shala, a female inmate of a Government Mahila Ashram, or a senior citizen of a Government Old Age Home.",
+          "A journalist or a dependent family member approved by DGIPR.",
+          "A construction worker or a family member with live registration with the Maharashtra Building & Other Construction Worker Welfare Board."
+        ]
+      }
+    },
+    "dependencies": {
+      "areYou": {
+        "oneOf": []
+      }
+    }
+  },
+  "uiSchema": {
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

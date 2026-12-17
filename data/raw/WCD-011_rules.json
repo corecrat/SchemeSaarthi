@@ -1,0 +1,97 @@
+{
+  "slug": "bbbp",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "doesYour"
+    ],
+    "properties": {
+      "doesYour": {
+        "type": "string",
+        "title": "Does your family have a girl child below 10 years of age?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "hasA": {
+        "oneOf": []
+      },
+      "isThe": {
+        "oneOf": [
+          {
+            "properties": {
+              "isThe": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "hasA": {
+                "type": "string",
+                "title": "Has a Sukanya Samriddhi Account (SSA) been opened in any Indian bank in the name of the girl child?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "hasA"
+            ]
+          }
+        ]
+      },
+      "doesYour": {
+        "oneOf": [
+          {
+            "properties": {
+              "doesYour": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isThe": {
+                "type": "string",
+                "title": "Is the girl child a resident Indian?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isThe"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "doesYour": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "hasA": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

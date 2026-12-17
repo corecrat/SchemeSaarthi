@@ -1,0 +1,56 @@
+{
+  "scheme_id": "AFW-004",
+  "scheme_name": "Kisan Credit Card",
+  "level": "Central",
+  "state": null,
+  "category": "Agriculture & Farmer Welfare",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you among the following categories?"
+    }
+  ],
+  "eligibility_notes": "1. Farmers - individual/joint borrowers who are owner cultivators;\n1. Tenant farmers, oral lessees & share croppers;\n1. Self Help Groups (SHGs) or Joint Liability Groups (JLGs) of farmers including tenant farmers, share croppers etc\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you among the following categories?",
+  "benefits": {
+    "type": "loan",
+    "amount": "rs.1",
+    "disbursal": null,
+    "details": [
+      "Fixation of credit limit/Loan amount\n\n1. The short-term limit to arrive for the first year: For farmers raising a single crop in a year: Scale of finance for the crop (as decided by District Level Technical Committee) x Extent of area cultivated + 10% of limit towards post-harvest / household/consumption requirements + 20% of limit towards repairs and maintenance expenses of farm assets + crop insurance, PAIS & asset insurance.1. Limit for second & subsequent year: First-year limit for crop cult"
+    ]
+  },
+  "documents_required": [
+    "1. Application Form.",
+    "2. Two Passport Size Photographs.",
+    "3. ID proof such as Driving License / Aadhar Card / Voter Identity Card / Passport.",
+    "4. Address Proof such as Driving License, Aadhar Card.",
+    "5. Proof of landholding duly certified by the revenue authorities.",
+    "6. Cropping pattern (Crops grown) with acreage.",
+    "7. Security documents for loan limit above Rs.1.60 lakhs / Rs.3.00 lakhs, as applicable.",
+    "8. Any other document as per sanction."
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/kcc",
+    "https://pib.gov.in/FactsheetDetails.aspx?Id=148600",
+    "https://sbi.co.in/web/agri-rural/agriculture-banking/crop-loan/kisan-credit-card",
+    "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/04MCKCC030720171E79A08735884C429CF26F5414AB36D9.PDF"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "kcc",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

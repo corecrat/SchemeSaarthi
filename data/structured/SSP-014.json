@@ -1,0 +1,55 @@
+{
+  "scheme_id": "SSP-014",
+  "scheme_name": "Sambal Yojana",
+  "level": "State",
+  "state": "Madhya Pradesh",
+  "category": "Social Security & Pension",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Madhya Pradesh"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 18
+    }
+  ],
+  "eligibility_notes": "Mukhyamantri Jan Kalyan (Sambal 2.0) scheme providing social security, maternity benefit, education fee waiver, and accidental insurance to unorganized workers.\n\nEligibility Criteria:\n- state = Madhya Pradesh\n- age >= 18",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹2,00,000 - ₹4,00,000",
+    "details": [
+      "₹4,00,000 accidental death relief, ₹2,00,000 normal death relief, and electricity subsidy."
+    ]
+  },
+  "documents_required": [
+    "Samagra ID",
+    "Aadhaar Card",
+    "Unorganized Worker Registration"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://sambal.mp.gov.in/",
+    "steps": [
+      "Apply via official portal: https://sambal.mp.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://sambal.mp.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://sambal.mp.gov.in/"
+    ]
+  }
+}

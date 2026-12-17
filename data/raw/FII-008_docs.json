@@ -1,0 +1,55 @@
+{
+  "_id": "6305c0258285c16d2aaaec0f",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "KYC Documents: ",
+                "bold": true
+              },
+              {
+                "text": "Aadhaar Card, Voter ID Card, PAN Card, Passport"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Utility Bills: ",
+                "bold": true
+              },
+              {
+                "text": "Telephone bill, Electricity bill"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Senior Citizen Card or Birth Certificate (Case Specific)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "2 passport-size photographs",
+                "bold": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "schemeId": "6302fcec09bb160a0610c2eb"
+}

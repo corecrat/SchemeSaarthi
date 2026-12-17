@@ -1,0 +1,59 @@
+{
+  "scheme_id": "WCD-010",
+  "scheme_name": "PM POSHAN - Prime Minister's Overarching Scheme For Holistic Nourishment",
+  "level": "Central",
+  "state": null,
+  "category": "Women & Child Development",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "citizenship",
+      "operator": "equals",
+      "value": true
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you studying in a Government School or a Government-aided school?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you studying in Class 1st to Class 8th?"
+    }
+  ],
+  "eligibility_notes": "1. The applicant must be a citizen of India.\n1. The applicant must be studying in a Primary or Upper Primary class (Class 1st to Class 8th) in a Government or a Government-aided school.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you an Indian citizen?\n- Are you studying in a Government School or a Government-aided school?\n- Are you studying in Class 1st to Class 8th?",
+  "benefits": {
+    "type": "ration",
+    "amount": null,
+    "disbursal": null,
+    "details": [
+      "Nutrition norm per child per day:\n\n1. Primary: Calorie – 450; Protein - 12 gms\n1. Upper Primary: Calorie – 700; Protein - 20 gms\n\nFood norms per child per day:\n\n1. Primary: Food grains - 100 gms; Pulses - 20 gms; Vegetables - 50 gms; Oil & fat - 5 gms, Salt & condiments - As per need.\n1. Upper Primary: Food grains - 150 gms; Pulses - 30 gms; Vegetables - 75 gms; Oil & fat – 7.5 gms, Salt & condiments - As per need.\n\nUnder the Scheme, there is the provision of hot cooked meals to children of pre-"
+    ]
+  },
+  "documents_required": [
+    "No documents are required for availing the benefits of this scheme."
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/pm-poshan",
+    "https://www.india.gov.in/search?search=PM+POSHAN++Prime+Ministers+Overarching+Scheme+For+Holistic+Nourishment&type=",
+    "https://pib.gov.in/Pressreleaseshare.aspx?PRID=1812421#:~:text=The%20Government%20has%20approved%20the,by%20the%20Ministry%20of%20Education."
+  ],
+  "last_verified": "2026-10-03",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "pm-poshan",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

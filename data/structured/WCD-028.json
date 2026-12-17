@@ -1,0 +1,61 @@
+{
+  "scheme_id": "WCD-028",
+  "scheme_name": "Mukhyamantri Kanya Vivah Yojana (MP)",
+  "level": "State",
+  "state": "Madhya Pradesh",
+  "category": "Women & Child Development",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Madhya Pradesh"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 18
+    },
+    {
+      "field": "poverty_line_status",
+      "operator": "equals",
+      "value": "BPL"
+    }
+  ],
+  "eligibility_notes": "Financial assistance for mass marriages of daughters from BPL and destitute families in Madhya Pradesh.\n\nEligibility Criteria:\n- state = Madhya Pradesh\n- age >= 18\n- poverty_line_status = BPL",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹55,000",
+    "details": [
+      "₹55,000 total assistance per bride for household goods and direct bank deposit."
+    ]
+  },
+  "documents_required": [
+    "Samagra ID",
+    "BPL Card",
+    "Age Proof",
+    "Bank Details"
+  ],
+  "application": {
+    "mode": "both",
+    "portal": "https://samagra.gov.in/",
+    "steps": [
+      "Apply via official portal: https://samagra.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://samagra.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://samagra.gov.in/"
+    ]
+  }
+}

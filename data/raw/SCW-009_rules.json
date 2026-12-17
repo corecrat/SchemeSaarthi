@@ -1,0 +1,160 @@
+{
+  "slug": "mtdy",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areYou"
+    ],
+    "properties": {
+      "areYou": {
+        "type": "string",
+        "title": "Are you a native of Madhya Pradesh?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "doYou": {
+        "oneOf": []
+      },
+      "areYouPhysically": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouPhysically": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "doYou": {
+                "type": "string",
+                "title": "Do you qualify for one of the following conditions?",
+                "enum": [
+                  "A male applicant of 60 years or above age.",
+                  "A female applicant of 58 years or above age.",
+                  "A disabled person having more than 60% disability."
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "doYou"
+            ]
+          }
+        ]
+      },
+      "haveYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYou": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "areYouPhysically": {
+                "type": "string",
+                "title": "Are you physically and mentally fit for the journey and not suffering from any infectious disease like TB, congestive cardiac, obstructive respiratory disease, coronary insufficiency, coronary thrombosis, mental illness, infectious leprosy, etc.?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouPhysically"
+            ]
+          }
+        ]
+      },
+      "areYouA": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouA": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "haveYou": {
+                "type": "string",
+                "title": "Have you taken the benefit of this scheme earlier?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYou"
+            ]
+          }
+        ]
+      },
+      "areYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYouA": {
+                "type": "string",
+                "title": "Are you a taxpayer?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouA"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouA": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouPhysically": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "doYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

@@ -1,0 +1,185 @@
+{
+  "_id": "63bd39b60d2bd718ff71e9ce",
+  "en": {
+    "documents_required": [
+      {
+        "type": "heading_five",
+        "children": [
+          {
+            "text": "At the Application Stage",
+            "bold": true,
+            "underline": true,
+            "italic": true
+          }
+        ]
+      },
+      {
+        "type": "ul_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Aadhaar Card (mandatory for individual or proprietor applications)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "PAN Card"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Darpan ID (only for NGO)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Registration Certificate (for institutions, NGOs, or charitable institutes)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Details of Department Who Has Allocated the Space along with Supporting Documents or Sanction Order (for Government-nominated Agencies)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Certificate of SC/ST or Divyang (if applying for special incentive)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Pharmacist Registration Certification"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "ITR for Last Two Years (if nominated operating agency is a private entity)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Bank Statement for Last Six Months"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Declaration for GST Registration Once Threshold Limit is Achieved"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Undertaking of Distance Policy as per Guideline"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Self-Undertaking of PMBJP Kendra for Availing One-Time Special Incentive (if applying under the category of woman entrepreneur, Divyang, SC, ST, ex-serviceman, aspirational district, Himalayan, island territories, or North-Eastern States)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading_five",
+        "children": [
+          {
+            "text": "At the Setup and Final Approval Stage",
+            "bold": true,
+            "underline": true,
+            "italic": true
+          }
+        ]
+      },
+      {
+        "type": "ul_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Proper Lease Agreement or Space Allotment Letter"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Proof of Securing a Pharmacist with Name and Registration with the State Council"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Drug License in the Name of Pradhan Mantri Bhartiya Janaushadhi Kendra"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Three Cheques Issued from Indian Nationalized Banks"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "One Cancelled Cheque Issued from an Indian Nationalized Bank"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": ""
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "##### ***At the Application Stage***\n\n- Aadhaar Card (mandatory for individual or proprietor applications)\n- PAN Card\n- Darpan ID (only for NGO)\n- Registration Certificate (for institutions, NGOs, or charitable institutes)\n- Details of Department Who Has Allocated the Space along with Supporting Documents or Sanction Order (for Government-nominated Agencies)\n- Certificate of SC/ST or Divyang (if applying for special incentive)\n- Pharmacist Registration Certification\n- ITR for Last Two Years (if nominated operating agency is a private entity)\n- Bank Statement for Last Six Months\n- Declaration for GST Registration Once Threshold Limit is Achieved\n- Undertaking of Distance Policy as per Guideline\n- Self-Undertaking of PMBJP Kendra for Availing One-Time Special Incentive (if applying under the category of woman entrepreneur, Divyang, SC, ST, ex-serviceman, aspirational district, Himalayan, island territories, or North-Eastern States)\n\n##### ***At the Setup and Final Approval Stage***\n\n- Proper Lease Agreement or Space Allotment Letter\n- Proof of Securing a Pharmacist with Name and Registration with the State Council\n- Drug License in the Name of Pradhan Mantri Bhartiya Janaushadhi Kendra\n- Three Cheques Issued from Indian Nationalized Banks\n- One Cancelled Cheque Issued from an Indian Nationalized Bank\n\n<br>\n\n"
+  },
+  "schemeId": "63bd2f5d35c11794025db0a7"
+}

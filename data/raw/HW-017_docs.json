@@ -1,0 +1,69 @@
+{
+  "_id": "641bc60a99ba0dc09d613a37",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Income certificate from the Village Administrative Officer/Revenue authorities"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Ration Card (both original and photocopy)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Self-declaration from the head of the family"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Proof of identity"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Address proof"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Aadhar card"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "PAN card (optional)"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "schemeId": "641bc580d88401653151a051"
+}

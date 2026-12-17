@@ -1,0 +1,90 @@
+{
+  "scheme_id": "ES-006",
+  "scheme_name": "National Scheme Of Incentive To Girls For Secondary Education",
+  "level": "Central",
+  "state": null,
+  "category": "Education & Scholarships",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Is the applicant a girl child?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Does the applicant belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Has the applicant passed Class 8th?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Has the applicant passed class 8th from Kasturba Gandhi Balika Vidyalayas?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Is the applicant unmarried?"
+    },
+    {
+      "field": "age",
+      "operator": "<",
+      "value": 16
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Is the applicant enrolled for class 9th in a State/UT Government, Government-aided, or local body school?"
+    }
+  ],
+  "eligibility_notes": "1.  The applicant should be a girl child.                                                   \n2.  The applicant should be from Scheduled Caste / Scheduled Tribe SC/ST \n3.  The applicant should have passed class 8th from Kasturba Gandhi Balika Vidhalayas (irrespective of whether they belong to Scheduled Castes or Tribes) \n4.  The applicant should have enrolled for class 9th in State/UT Government, Government-aided, or local body schools in the academic year 2008-09 onwards.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Is the applicant a girl child?\n- Does the applicant belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category?\n- Has the applicant passed Class 8th?\n- Has the applicant passed class 8th from Kasturba Gandhi Balika Vidyalayas?\n- Is the applicant unmarried?\n- Is the applicant below 16 years of age as on 31st March of the year in which she have taken admission in Class 9?\n- Is the applicant enrolled for class 9th in a State/UT Government, Government-aided, or local body school?",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹3000",
+    "disbursal": null,
+    "details": [
+      "- A sum of ₹3000/- would be deposited under term deposit/ fixed deposit in a public sector bank or in a post office in the name of every eligible girl child. \n- The term/ period of the deposit may be counted from the date of deposit to the date on which the girl child attains the age of 18 years. No premature withdrawal will be allowed."
+    ]
+  },
+  "documents_required": [
+    "1. Scanned copy of the applicant’s Aadhaar card",
+    "2. Domicile Certificate",
+    "3. Income certificate of the parents or the legal guardian (issued by the respective state government or UT administration authorities)",
+    "4. Class 10th scorecard of the applicant",
+    "5. Certificate from the school head or the principal mentioning two-year continuation after her enrolment to Class 9th",
+    "6. Fees receipts of the current class",
+    "7. Bank account proof of the applicant’s existing account or joint account with any one of her parents",
+    "8. Disability certificate (if applicable)"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/nsigse",
+    "https://scholarships.gov.in/public/schemeGuidelines/NSIGSEGuidelines.pdf",
+    "https://dsel.education.gov.in/nsigse"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "nsigse",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

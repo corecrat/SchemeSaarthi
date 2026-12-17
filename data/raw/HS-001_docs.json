@@ -1,0 +1,53 @@
+{
+  "_id": "62ac10a3144a74bd6d761aeb",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Aadhaar number and a self-attested copy of the Aadhaar Card (If the applicant is illiterate, then in such case a consent letter has to be obtained along with the thumbprint of the applicant)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Job Card (duly registered with MGNREGA)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Bank account details – both originals and duplicates."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Swachh Bharat Mission (SBM) number."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Affidavit stating the beneficiaries, or their family members do not own a pucca house."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "schemeId": "62ac1088144a74bd6d761ad7"
+}

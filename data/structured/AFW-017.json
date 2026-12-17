@@ -1,0 +1,60 @@
+{
+  "scheme_id": "AFW-017",
+  "scheme_name": "Pradhan Mantri Kisan Maandhan Yojana (PM-KMY)",
+  "level": "Central",
+  "state": null,
+  "category": "Agriculture & Farmer Welfare",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "occupation",
+      "operator": "equals",
+      "value": "farmer"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 18
+    },
+    {
+      "field": "land_ownership",
+      "operator": "equals",
+      "value": true
+    }
+  ],
+  "eligibility_notes": "Old age pension scheme for small and marginal farmers with cultivable land up to 2 hectares providing monthly pension upon reaching 60 years.\n\nEligibility Criteria:\n- occupation = farmer\n- age >= 18\n- land_ownership = True",
+  "benefits": {
+    "type": "pension",
+    "amount": "₹3,000",
+    "details": [
+      "Assured monthly pension of ₹3,000 upon reaching 60 years."
+    ]
+  },
+  "documents_required": [
+    "Aadhaar Card",
+    "Savings Bank Account / PM-KISAN ID",
+    "Land Record Document"
+  ],
+  "application": {
+    "mode": "both",
+    "portal": "https://maandhan.in/",
+    "steps": [
+      "Apply via official portal: https://maandhan.in/"
+    ]
+  },
+  "source_urls": [
+    "https://maandhan.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://maandhan.in/"
+    ]
+  }
+}

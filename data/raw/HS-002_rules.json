@@ -1,0 +1,67 @@
+{
+  "slug": "pmay-u",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "AnnualIncome",
+      "OwnAPuccaHouse",
+      "CityCovered",
+      "BenefitsAvailed"
+    ],
+    "properties": {
+      "AnnualIncome": {
+        "type": "boolean",
+        "title": "Is the annual income of your household less than or equal to ₹18,00,000?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "OwnAPuccaHouse": {
+        "type": "boolean",
+        "title": "Do you or your family member own a pucca-house in any part of the country?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "CityCovered": {
+        "type": "boolean",
+        "title": "Is {your town/city} covered under this scheme?",
+        "positive": "Yes",
+        "negative": "No",
+        "url": "https://pmay-urban.gov.in/uploads/progress-pdfs/63f4654db6995-City_wise_Physical%20&%20Financial%20Progress_13-02-23.pdf"
+      },
+      "BenefitsAvailed": {
+        "type": "boolean",
+        "title": "Has your family received the benefit(s) of any housing-related scheme(s) set up by the Government of India?",
+        "positive": "Yes",
+        "negative": "No"
+      }
+    }
+  },
+  "uiSchema": {
+    "AnnualIncome": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "OwnAPuccaHouse": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "CityCovered": {
+      "ui:widget": "infoButton",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "BenefitsAvailed": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

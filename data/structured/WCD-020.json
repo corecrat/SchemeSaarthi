@@ -1,0 +1,56 @@
+{
+  "scheme_id": "WCD-020",
+  "scheme_name": "Rajshree Yojana",
+  "level": "State",
+  "state": "Rajasthan",
+  "category": "Women & Child Development",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Rajasthan"
+    },
+    {
+      "field": "has_girl_child",
+      "operator": "equals",
+      "value": true
+    }
+  ],
+  "eligibility_notes": "Direct benefit incentive for birth and education of girl child across six milestone stages in Rajasthan.\n\nEligibility Criteria:\n- state = Rajasthan\n- has_girl_child = True",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹50,000",
+    "details": [
+      "Cumulative assistance of ₹50,000 from birth up to passing class 12th."
+    ]
+  },
+  "documents_required": [
+    "Institutional Birth Certificate",
+    "Mamta Card",
+    "Jan Aadhaar Card",
+    "School Enrollment Proof"
+  ],
+  "application": {
+    "mode": "both",
+    "portal": "https://wcd.rajasthan.gov.in/",
+    "steps": [
+      "Apply via official portal: https://wcd.rajasthan.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://wcd.rajasthan.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://wcd.rajasthan.gov.in/"
+    ]
+  }
+}

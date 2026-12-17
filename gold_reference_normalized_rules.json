@@ -1,0 +1,65 @@
+{
+  "_purpose": "Gold-reference examples showing eligibility_rules translated into computable predicates against the canonical profile schema (not myScheme's raw yes/no questions). Use these to validate rule_structurer.py's corrected output.",
+
+  "AFW-001": {
+    "scheme_name": "PM-KISAN",
+    "eligibility_rules": [
+      {"field": "citizenship", "operator": "equals", "value": true},
+      {"field": "occupation", "operator": "equals", "value": "farmer"},
+      {"field": "land_ownership", "operator": "equals", "value": true},
+      {"field": "is_institutional_landholder", "operator": "equals", "value": false},
+      {"field": "holds_constitutional_or_elected_post", "operator": "equals", "value": false},
+      {"field": "is_govt_employee_or_pensioner", "operator": "equals", "value": false},
+      {"field": "monthly_pension_amount", "operator": "<", "value": 10000},
+      {"field": "is_income_tax_payer", "operator": "equals", "value": false},
+      {"field": "is_registered_professional", "operator": "equals", "value": false},
+      {"field": "is_nri", "operator": "equals", "value": false}
+    ],
+    "note": "Original was already close to correct - mainly needed 'landholder_farmer_family' -> occupation=farmer and the pension clause split into a real numeric threshold instead of a flat boolean."
+  },
+
+  "SSP-003": {
+    "scheme_name": "National Family Benefit Scheme",
+    "eligibility_rules": [
+      {"field": "citizenship", "operator": "equals", "value": true},
+      {"field": "poverty_line_status", "operator": "equals", "value": "BPL"},
+      {"field": "family_deceased_breadwinner.occurred", "operator": "equals", "value": true},
+      {"field": "family_deceased_breadwinner.age_at_death", "operator": "between", "value": [18, 60]},
+      {"field": "applicant_relation", "operator": "equals", "value": "succeeding_primary_breadwinner"}
+    ],
+    "note": "Fixed: deceased_age boolean -> real age_at_death between 18-60. Added the 5th criterion that was dropped (succeeding breadwinner)."
+  },
+
+  "WCD-011": {
+    "scheme_name": "Beti Bachao Beti Padhao",
+    "eligibility_rules": [
+      {"field": "has_girl_child", "operator": "equals", "value": true},
+      {"field": "girl_child_age", "operator": "<", "value": 10}
+    ],
+    "note": "Fixed the broken 'does_your' field name. NOTE: source data for this scheme is too thin overall (no benefits/documents/application) - recommend flagging as informational/awareness scheme rather than a directly-applyable benefit, or deprioritizing in favor of Sukanya Samriddhi Yojana which has real mechanics."
+  },
+
+  "HW-016": {
+    "scheme_name": "Mukhyamantri Chiranjeevi Swasthya Bima Yojana",
+    "eligibility_rules": [
+      {"field": "state", "operator": "equals", "value": "Rajasthan"},
+      {"field": "income_category", "operator": "in", "value": ["NFSA_eligible", "SECC_2011_eligible", "govt_contract_worker", "small_marginal_farmer", "covid_exgratia_recipient_2021", "EWS"]},
+      {"field": "is_govt_employee_or_pensioner", "operator": "equals", "value": false, "note": "required only for the paying (non-free) tier; free-tier categories above are exempt from this check"},
+      {"field": "premium_tier", "operator": "in", "value": ["free", "subsidized_850_per_year"]}
+    ],
+    "benefits_type_fix": "insurance_coverage (was incorrectly 'cash_transfer')",
+    "note": "Original only captured 1 vague rule ('does_your'). Real structure has two eligibility tiers (free vs paying) gated on income/category, not a single yes/no."
+  },
+
+  "WCD-026": {
+    "scheme_name": "Lakshmir Bhandar",
+    "eligibility_rules": [
+      {"field": "state", "operator": "equals", "value": "West Bengal"},
+      {"field": "gender", "operator": "equals", "value": "female"},
+      {"field": "age", "operator": "between", "value": [25, 60]},
+      {"field": "enrolled_schemes", "operator": "contains", "value": "Swasthyasathi"},
+      {"field": "is_govt_employee_or_pensioner", "operator": "equals", "value": false}
+    ],
+    "note": "CRITICAL FIX: original wrongly mapped 'Are you a resident of West Bengal?' to field=citizenship, value=Indian. That's a national-citizenship check answering a state-residency question - a Delhi resident could have incorrectly passed this rule. Corrected to field=state. Also added gender, age, and cross-scheme dependency (Swasthyasathi enrollment) which existed in eligibility_notes but were never extracted at all."
+  }
+}

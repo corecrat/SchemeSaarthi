@@ -1,0 +1,54 @@
+{
+  "scheme_id": "ESD-007",
+  "scheme_name": "National Apprenticeship Promotion Scheme-2",
+  "level": "Central",
+  "state": null,
+  "category": "Employment & Skill Development",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "age",
+      "operator": ">",
+      "value": 14
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you enrolled in Aadhaar?"
+    }
+  ],
+  "eligibility_notes": "1. Minimum age for an apprentice is 14 years, and 18 years for designated trades related to hazardous industries, as per Section 3(a) of the Apprentices Act, 1961. \n   1. Apprenticeship training is primarily a transition from academia to workplace, and therefore, to avail partial stipend support by the Government, at the time of registration the upper age limit should be 35 years. \n   1. Candidates from skill development programmes such as Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDUGKY), National Urban Livelihoods Mission (NULM), Pradhan Mantri Kaushal Vikas Yojana (PMKVY), etc. will be encouraged to take up apprenticeship training to enhance their skills and employability. \n   1. Establishments will be able to issue a contract only to those candidates who have updated their Aadhaar numbers and completed e-KYC on the apprenticeship portal.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Is your Age above 14?\n- Are you enrolled in Aadhaar?",
+  "benefits": {
+    "type": "skill_training",
+    "amount": "₹ 1,500",
+    "disbursal": null,
+    "details": [
+      "Under the scheme, training will be imparted in Designated Trades (DT) and Optional Trades (OT).\nA. Designated Trades (DT)\n\n  - Designated Trade means any trade or occupation or any subject field in engineering or non-engineering or technology or any vocational course which the Central Government. \n  - Duration of apprenticeship training in DT for Industrial Training Institutes‟ (ITIs) pass-out candidates will ordinarily be one (1) year. \n  - Duration of apprenticeship training in DT for fresher "
+    ]
+  },
+  "documents_required": [
+    "1. Aadhaar Card",
+    "2. Documents required as per selected Trade"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/naps",
+    "https://naps-cdn.s3.ap-south-1.amazonaws.com/NAPS+2.0_Guidelines_25-08-2023.pdf",
+    "https://naps-prod.s3.ap-south-1.amazonaws.com/documents/naps/jVqKWKw7w1QJaZZrcXmMk94rZqcni6pNhKP3vfXLqUQ8mUicm8G7AxZ9lZKw.pdf"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "naps",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

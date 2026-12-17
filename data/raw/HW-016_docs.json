@@ -1,0 +1,30 @@
+{
+  "_id": "64908bff481f59106a6a9c13",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Jan Aadhar Card / Jan Aadhar Card Number / Jan Aadhar Card Registration Receipt Number"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": " It is necessary to have Aadhaar card number."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "\n1. Jan Aadhar Card / Jan Aadhar Card Number / Jan Aadhar Card Registration Receipt Number\n1.  It is necessary to have Aadhaar card number.\n\n"
+  },
+  "schemeId": "6490851c380f8e12354011b9"
+}

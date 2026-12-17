@@ -1,0 +1,452 @@
+{
+  "slug": "eps",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areYou"
+    ],
+    "properties": {
+      "areYou": {
+        "type": "string",
+        "title": "Are you a member of the Employees' Provident Fund Scheme, 1952, or an exempted establishment under Section 17 of the Act?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "haveYouRendered": {
+        "oneOf": []
+      },
+      "areYou58": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYou58": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "haveYouRendered": {
+                "type": "string",
+                "title": "Have you rendered at least 10 years of eligible service?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYouRendered"
+            ]
+          }
+        ]
+      },
+      "areYouOpting": {
+        "oneOf": []
+      },
+      "haveYouRenderedAt": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYouRenderedAt": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYouOpting": {
+                "type": "string",
+                "title": "Are you opting for early pension between the ages of 50 and 58 years?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouOpting"
+            ]
+          }
+        ]
+      },
+      "didThe": {
+        "oneOf": []
+      },
+      "canYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "canYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "didThe": {
+                "type": "string",
+                "title": "Did the deceased member contribute to the pension fund for at least one month?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "didThe"
+            ]
+          }
+        ]
+      },
+      "areYouThe": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouThe": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "canYou": {
+                "type": "string",
+                "title": "Can you provide proof of your relationship and the member's death?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "canYou"
+            ]
+          }
+        ]
+      },
+      "pleaseSelect": {
+        "oneOf": [
+          {
+            "properties": {
+              "pleaseSelect": {
+                "enum": [
+                  "Check Your Eligibility for \"Superannuation Pension\""
+                ]
+              },
+              "areYou58": {
+                "type": "string",
+                "title": "Are you 58 years or older?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYou58"
+            ]
+          },
+          {
+            "properties": {
+              "pleaseSelect": {
+                "enum": [
+                  "Check Your Eligibility for \"Early Pension\""
+                ]
+              },
+              "haveYouRenderedAt": {
+                "type": "string",
+                "title": "Have you rendered at least 10 years of eligible service?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYouRenderedAt"
+            ]
+          },
+          {
+            "properties": {
+              "pleaseSelect": {
+                "enum": [
+                  "Check Your Eligibility for \"Family Pension\""
+                ]
+              },
+              "areYouThe": {
+                "type": "string",
+                "title": "Are you the spouse or child of a deceased member who fulfilled the eligibility conditions?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouThe"
+            ]
+          }
+        ]
+      },
+      "haveYouContributed": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYouContributed": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "pleaseSelect": {
+                "type": "string",
+                "title": "Please Select Any One Option to Proceed",
+                "enum": [
+                  "Check Your Eligibility for \"Superannuation Pension\"",
+                  "Check Your Eligibility for \"Early Pension\"",
+                  "Check Your Eligibility for \"Family Pension\""
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "pleaseSelect"
+            ]
+          }
+        ]
+      },
+      "haveYouCompleted": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYouCompleted": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "haveYouContributed": {
+                "type": "string",
+                "title": "Have you contributed to the Employees' Pension Fund?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYouContributed"
+            ]
+          }
+        ]
+      },
+      "haveYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "haveYouCompleted": {
+                "type": "string",
+                "title": "Have you completed a minimum of 10 years of eligible service for pension?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYouCompleted"
+            ]
+          }
+        ]
+      },
+      "doesYour": {
+        "oneOf": [
+          {
+            "properties": {
+              "doesYour": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "haveYou": {
+                "type": "string",
+                "title": "Have you contributed an additional 1.16% above this limit, if your pay exceeds ₹15,000/- per month?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYou"
+            ]
+          },
+          {
+            "properties": {
+              "doesYour": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "haveYouCompleted": {
+                "type": "string",
+                "title": "Have you completed a minimum of 10 years of eligible service for pension?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYouCompleted"
+            ]
+          }
+        ]
+      },
+      "areYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "doesYour": {
+                "type": "string",
+                "title": "Does your pay exceed ₹15,000/- per month?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "doesYour"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "ui:order": [
+      "areYou",
+      "doesYour",
+      "haveYou",
+      "haveYouCompleted",
+      "haveYouContributed",
+      "pleaseSelect",
+      "areYou58",
+      "haveYouRendered",
+      "haveYouRenderedAt",
+      "areYouOpting",
+      "areYouThe",
+      "canYou",
+      "didThe",
+      "haveYouCompleted",
+      "haveYouContributed",
+      "pleaseSelect",
+      "areYou58",
+      "haveYouRendered",
+      "haveYouRenderedAt",
+      "areYouOpting",
+      "areYouThe",
+      "canYou",
+      "didThe"
+    ],
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "doesYour": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYouCompleted": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYouContributed": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "pleaseSelect": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYou58": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYouRendered": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYouRenderedAt": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouOpting": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "canYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "didThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

@@ -1,0 +1,98 @@
+{
+  "scheme_id": "ES-023",
+  "scheme_name": "Bihar Student Credit Card Scheme",
+  "level": "State",
+  "state": "Bihar",
+  "category": "Education & Scholarships",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Bihar"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you passed 12th class from Bihar State?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you older than 25?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you enrolled in any educational institution recognized by the concerned regulatory agency of Bihar and other state or central government?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Would you like to avail loan for higher education courses and various professional/technical courses like BA/BSc/Engineering/MBBS/Management/Law etc.?"
+    }
+  ],
+  "eligibility_notes": "1. The applicant must be a resident of Bihar state and should be at least 25 years.\n   1. The applicant must have passed the class 12th.\n   1. The applicant must get admission to a course in an authorized institute.\n   1. The applicant must complete the entire course.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you a resident of Bihar State?\n- Have you passed 12th class from Bihar State?\n- Are you older than 25?\n- Are you enrolled in any educational institution recognized by the concerned regulatory agency of Bihar and other state or central government?\n- Would you like to avail loan for higher education courses and various professional/technical courses like BA/BSc/Engineering/MBBS/Management/Law etc.?",
+  "benefits": {
+    "type": "loan",
+    "amount": "₹4 lakh",
+    "disbursal": null,
+    "details": [
+      "The eligible students will get the following benefits under this scheme:-\n\n   1. A maximum loan amount of ₹4 lakh.\n   1. Loan can be availed for polytechnic, technical and general courses.\n   1. This assistance may be utilized for purchasing of books and laptops or pay any kind of fees.\n   1. Repayment of the loan starts once the course has been completed and student have secured a job.\n   1. The interest rate of the loan is 1% for Divyang, transgender, and girl students.\n   1. The recovery proc"
+    ]
+  },
+  "documents_required": [
+    "1. Filled common application form",
+    "1. Aadhar card",
+    "1. Pan card",
+    "1. Xth and XIIth mark sheet and certificate",
+    "1. Copies of the letter conferring scholarship (If available)",
+    "1. Approved course structure",
+    "1. Proof of admission",
+    "1. Fee schedule",
+    "1. Photographs",
+    "1. Previous year’s income certificate",
+    "1. Previous two year’s income tax return",
+    "1. Previous six months’ bank statement",
+    "1. Proof of residence (Passport, ID, driving license, Voter ID)",
+    "1. Tax receipt",
+    "2. Aadhar card",
+    "3. Pan card",
+    "4. Xth and XIIth mark sheet and certificate",
+    "5. Copies of the letter conferring scholarship (If available)",
+    "6. Approved course structure",
+    "7. Proof of admission",
+    "8. Fee schedule",
+    "9. Photographs",
+    "10. Previous year’s income certificate",
+    "11. Previous two year’s income tax return",
+    "12. Previous six months’ bank statement",
+    "13. Proof of residence (Passport, ID, driving license, Voter ID)",
+    "14. Tax receipt"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/bsccs",
+    "https://www.7nishchay-yuvaupmission.bihar.gov.in/resources/Guideline.pdf",
+    "https://www.7nishchay-yuvaupmission.bihar.gov.in/resources/Process_Flow_for_BSCC.pdf",
+    "https://www.7nishchay-yuvaupmission.bihar.gov.in/faq"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "bsccs",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

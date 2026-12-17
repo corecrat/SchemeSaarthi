@@ -1,0 +1,104 @@
+{
+  "slug": "mcsby",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "doesYour"
+    ],
+    "properties": {
+      "doesYour": {
+        "type": "string",
+        "title": "Does your family fall under any of the following categories of free benefits?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": [
+          "Eligible under the Food Security Act",
+          "Listed under the Socio-Economic Census (SECC) 2011",
+          "Contract worker in state government departments/boards/corporations/government companies",
+          "Small or marginal farmers",
+          "Received COVID-19 ex-gratia assistance last year ",
+          "Classified as destitute and helpless families"
+        ]
+      }
+    },
+    "dependencies": {
+      "isYour": {
+        "oneOf": []
+      },
+      "isAnyone": {
+        "oneOf": [
+          {
+            "properties": {
+              "isAnyone": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "isYour": {
+                "type": "string",
+                "title": "Is your family receiving benefits under the Medical Attendance Rules?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isYour"
+            ]
+          }
+        ]
+      },
+      "doesYour": {
+        "oneOf": [
+          {
+            "properties": {
+              "doesYour": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "isAnyone": {
+                "type": "string",
+                "title": "Is anyone in your family a government employee or pensioner?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isAnyone"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "doesYour": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isAnyone": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isYour": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

@@ -1,0 +1,61 @@
+{
+  "scheme_id": "WCD-023",
+  "scheme_name": "Marriage Assistance Scheme for Poor Women",
+  "level": "State",
+  "state": "Tamil Nadu",
+  "category": "Women & Child Development",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Tamil Nadu"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 18
+    },
+    {
+      "field": "annual_income",
+      "operator": "<=",
+      "value": 72000
+    }
+  ],
+  "eligibility_notes": "Marriage grant and gold coin assistance for daughters of poor families and orphan girls in Tamil Nadu (Moovalur / Annai Teresa schemes).\n\nEligibility Criteria:\n- state = Tamil Nadu\n- age >= 18\n- annual_income <= 72000",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹25,000 - ₹50,000",
+    "details": [
+      "₹25,000 + 8g sovereign gold coin (10th pass), ₹50,000 + 8g gold coin (degree pass)."
+    ]
+  },
+  "documents_required": [
+    "Income Certificate (<₹72,000)",
+    "Educational Certificate",
+    "Marriage Invitation",
+    "Aadhaar Card"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": [
+      "Apply through designated local department office / counter."
+    ]
+  },
+  "source_urls": [
+    "https://www.tnsocialwelfare.tn.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://www.tnsocialwelfare.tn.gov.in/"
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "scheme_id": "ESD-008",
+  "scheme_name": "Prime Minister's Employment Generation Programme",
+  "level": "Central",
+  "state": null,
+  "category": "Employment & Skill Development",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "branch_field": "application_type",
+      "branches": {
+        "check eligibility for new enterprises (units)": [
+          {
+            "field": "age",
+            "operator": ">=",
+            "value": 18
+          },
+          {
+            "field": "unmapped",
+            "operator": null,
+            "value": null,
+            "raw_question": "Are you setting one of the following type of project?"
+          },
+          {
+            "field": "unmapped",
+            "operator": null,
+            "value": null,
+            "raw_question": "Have you passed 8th Standard?"
+          },
+          {
+            "field": "exclusion_criteria",
+            "operator": "none_of",
+            "value": [
+              "prime_minister_s_rozgar_yojana_pmry",
+              "rural_employment_generation_programme_regp",
+              "scheme_of_the_government_of_india",
+              "scheme_of_the_state_government"
+            ]
+          },
+          {
+            "field": "unmapped",
+            "operator": null,
+            "value": null,
+            "raw_question": "Have you already received Government Subsidy under one of the following schemes?"
+          },
+          {
+            "field": "unmapped",
+            "operator": null,
+            "value": null,
+            "raw_question": "Has any member of your family received financial assistance through this scheme?"
+          },
+          {
+            "field": "unmapped",
+            "operator": null,
+            "value": null,
+            "raw_question": "Is the unit engaged in any of the following activities?"
+          }
+        ],
+        "check eligibility for upgradation of existing pmegp/regp/mudra units": [
+          {
+            "field": "unmapped",
+            "operator": null,
+            "value": null,
+            "raw_question": "Has the claimed margin money (the subsidy) been successfully adjusted on the completion of the lock-in period of 3 years?"
+          },
+          {
+            "field": "unmapped",
+            "operator": null,
+            "value": null,
+            "raw_question": "Has the first loan been successfully repaid in the stipulated time?"
+          },
+          {
+            "field": "unmapped",
+            "operator": null,
+            "value": null,
+            "raw_question": "Is the unit profit-making with good turnover?"
+          },
+          {
+            "field": "unmapped",
+            "operator": null,
+            "value": null,
+            "raw_question": "Does the unit have potential for growth in turnover and profit with modernisation/upgrading of technology?"
+          }
+        ]
+      }
+    }
+  ],
+  "eligibility_notes": "> For PMEGP new enterprises (Units) \n\n1. Any individual, above 18 years of age. \n1. There will be no income ceiling for assistance in setting up projects under PMEGP. \n1. For setting up of project costing above Rs.10 lakh in the Manufacturing sector and above ₹ 5,00,000 in the Business /Service sector, the beneficiaries should possess at least VIII standard pass educational qualification. \n1. Assistance under the scheme is available only for new projects sanctioned specifically under the PMEGP. \n1. Existing Units (under PMRY, REGP, or any other scheme of the Government of India or State Government) and the units that have already availed of Government Subsidy under any other scheme of the Government of India or State Government are not eligible. \n\n> For up-gradation of existing PMEGP / REGP / MUDRA units\n\n1. Margin Money(subsidy)claimed under PMEGP has to be successfully adjusted on the completion of the lock-in period of 3 years. \n1. The first loan under PMEGP/REGP/MUDRA has to be successfully repaid in the stipulated time. \n1. The unit is profit-making with good turnover and has the potential for further growth in turnover and profit with modernization/upgrading of the technology. \n\nReservation / Preference / Priority\nPriority will be given to the persons affected by natural calamities/disasters in the areas which are declared as affected by \"disaster\" as defined under Section 2(d) of the Disaster Management Act, 2005 by the Ministry of Home Affairs.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Please Select Any One Option to Continue\n- Are you 18 years or above in age?\n- Has the claimed margin money (the subsidy) been successfully adjusted on the completion of the lock-in period of 3 years?\n- Are you setting one of the following type of project?\n- Has the first loan been successfully repaid in the stipulated time?\n- Have you passed 8th Standard?\n- Is the unit profit-making with good turnover?\n- Do you seek this financial assistance for an existing unit under one of the following schemes?\n- Does the unit have potential for growth in turnover and profit with modernisation/upgrading of technology?\n- Have you already received Government Subsidy under one of the following schemes?\n- Has any member of your family received financial assistance through this scheme?\n- Is the unit engaged in any of the following activities?",
+  "benefits": {
+    "type": "loan",
+    "amount": "₹ 100 Crore",
+    "disbursal": null,
+    "details": [
+      "> Funds under PMEGP Scheme will be available under two major heads:\n\n1.  Margin Money Subsidy \na) Funds will be allocated under annual Budget Estimates toward disbursement of Margin Money (subsidy) for setting up new micro-enterprises/units; and \nb) From the funds allocated under BE for the Margin Money subsidy, ₹ 100 Crores or as approved by the competent authority will be earmarked for each FY towards disbursement of Margin Money (subsidy) for the upgradation of existing PMEGP/REGP/MUDRA units"
+    ]
+  },
+  "documents_required": [
+    "1. Caste Certificate",
+    "1. Special Category Certificate, wherever required",
+    "1. Rural Area Certificate",
+    "1. Project Report",
+    "1. Education / EDP / Skill Development Training Certificate",
+    "1. Any other applicable document",
+    "2. Special Category Certificate, wherever required",
+    "3. Rural Area Certificate",
+    "4. Project Report",
+    "5. Education / EDP / Skill Development Training Certificate",
+    "6. Any other applicable document"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://web.umang.gov.in/dept/306",
+    "steps": [
+      "UMANG: https://web.umang.gov.in/dept/306"
+    ]
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/pmegp",
+    "https://msme.gov.in/sites/default/files/Revisedguidelines07.12.2023.pdf",
+    "https://www.kviconline.gov.in/pmegpeportal/dashboard/notification/PMEGP_Guidelines_Certified_2022_3.pdf",
+    "https://msme.gov.in/sites/default/files/final-guidlines-for-2nd-loan.pdf",
+    "https://www.kviconline.gov.in/pmegpeportal/dashboard/notification/Circular%20-%20issued.pdf",
+    "https://www.kviconline.gov.in/pmegpeportal/dashboard/notification/Drfat%20signed.pdf",
+    "https://www.kviconline.gov.in/pmegpeportal/dashboard/notification/SoP_Compendium_14_12_2023.pdf",
+    "https://www.kviconline.gov.in/pmegpeportal/dynamicdistrict/officeSearchForm.jsp",
+    "https://www.kviconline.gov.in/pmegpeportal/jsp/FAQ.jsp",
+    "https://msme.gov.in/1-prime-ministers-employment-generation-programme-pmegp"
+  ],
+  "last_verified": "2026-09-30",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "pmegp",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

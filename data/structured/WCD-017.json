@@ -1,0 +1,61 @@
+{
+  "scheme_id": "WCD-017",
+  "scheme_name": "Majhi Kanya Bhagyashree Yojana",
+  "level": "State",
+  "state": "Maharashtra",
+  "category": "Women & Child Development",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Maharashtra"
+    },
+    {
+      "field": "has_girl_child",
+      "operator": "equals",
+      "value": true
+    },
+    {
+      "field": "annual_income",
+      "operator": "<=",
+      "value": 750000
+    }
+  ],
+  "eligibility_notes": "Financial assistance invested in bank deposit for families with one or two girl children in Maharashtra after family planning.\n\nEligibility Criteria:\n- state = Maharashtra\n- has_girl_child = True\n- annual_income <= 750000",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹50,000",
+    "details": [
+      "₹50,000 fixed deposit for one girl child, ₹25,000 each for two girl children."
+    ]
+  },
+  "documents_required": [
+    "Birth Certificate of Girl Child",
+    "Sterilization Certificate",
+    "Income Certificate",
+    "Ration Card"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": [
+      "Apply through designated local department office / counter."
+    ]
+  },
+  "source_urls": [
+    "https://womenchild.maharashtra.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://womenchild.maharashtra.gov.in/"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "scheme_id": "HW-018",
+  "scheme_name": "Swasthya Sathi",
+  "level": "State",
+  "state": "West Bengal",
+  "category": "Health & Wellness",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "West Bengal"
+    }
+  ],
+  "eligibility_notes": "Universal health insurance scheme in West Bengal covering up to ₹5 lakh per family annually for secondary and tertiary healthcare.\n\nEligibility Criteria:\n- state = West Bengal",
+  "benefits": {
+    "type": "insurance_coverage",
+    "amount": "₹5,00,000",
+    "details": [
+      "Cashless health cover up to ₹5,00,000 per family per year, issued in the name of the female head of family."
+    ]
+  },
+  "documents_required": [
+    "Khadyasathi/Ration Card",
+    "Aadhaar Card of all family members"
+  ],
+  "application": {
+    "mode": "both",
+    "portal": "https://swasthyasathi.gov.in/",
+    "steps": [
+      "Apply via official portal: https://swasthyasathi.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://swasthyasathi.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://swasthyasathi.gov.in/"
+    ]
+  }
+}

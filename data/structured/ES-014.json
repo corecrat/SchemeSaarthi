@@ -1,0 +1,103 @@
+{
+  "scheme_id": "ES-014",
+  "scheme_name": "National Overseas Scholarship For Scheduled Caste Etc. Candidates",
+  "level": "Central",
+  "state": null,
+  "category": "Education & Scholarships",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do you belong to one of the following communities?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you been admitted to or received an unconditional offer of admission for pursuing Masters / PhD course from a foreign university?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Is the university accredited by the government/authorized body of that country?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you secured at least 60% marks (or equivalent grade) in the qualifying examination?"
+    },
+    {
+      "field": "annual_income",
+      "operator": "<=",
+      "value": 800000
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have two of your siblings already availed this scholarship?"
+    }
+  ],
+  "eligibility_notes": "1. The applicant must be a student belonging to a Scheduled Caste, Denotified Nomadic, Semi Nomadic Tribe, Landless Agricultural Labourer, or a Traditional Artisan.\n1. The applicant must have been admitted to or received an unconditional offer of admission for pursuing a master's / Ph.D. from an institute/university located abroad.\n1. The institute/university of the applicant must be accredited by the Government/authorized body of that country.\n1. The applicant must have secured at least 60% marks or equivalent grade in the qualifying examination (In the case of Ph.D. courses, the qualifying exam is a Master’s Degree; In the case of a Master’s Degree, the qualifying exam is a Bachelor's Degree)\n1. The total income of the family of the applicant (from all sources) is less than or equal to ₹ 8 lakh per annum.\n1. Two or more of the applicant's siblings must not be already availing of this scholarship.\n1. In case a student has completed a Bachelor of Engineering after completing a Diploma (Lateral Entry to 2nd year), the percentage of marks obtained in Bachelor's degree will be taken into account.\n1. 30% of the awards for each year shall be earmarked for women candidates. However, in case, adequate women candidates are not available as per the stipulations of the scheme, then the unutilized slots will be utilized by selecting suitable male candidates.\n1. There are 115 slots for Scheduled Castes, 6 slots for Denotified, Nomadic, and Semi-Nomadic Tribes, and 4 slots for Landless Agricultural Labourers and Traditional Artisans.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Do you belong to one of the following communities?\n- Have you been admitted to or received an unconditional offer of admission for pursuing Masters / PhD course from a foreign university?\n- Is the university accredited by the government/authorized body of that country?\n- Have you secured at least 60% marks (or equivalent grade) in the qualifying examination?\n- Is the total income of your family (from all sources) less than or equal to ₹ 8 lakh per annum?\n- Have two of your siblings already availed this scholarship?",
+  "benefits": {
+    "type": "ration",
+    "amount": "INR1",
+    "disbursal": null,
+    "details": [
+      "1. Annual Maintenance Allowance: For the United States of America (USA) & other countries except for the UK: 15400 US Dollars. For United Kingdom (UK): 9900 Great Britain Pounds1. Contingency Allowance: For the United States of America (USA) & other countries except for the UK: 1500 US Dollars. For United Kingdom (UK): 1100 Great Britain Pounds1. Tuition Fees: Actual as charged1. Visa Fees: Actual Visa Fees in INR1. Medical Insurance Premium: Actual as charged1. Incidental Journey Allowance & Eq"
+    ]
+  },
+  "documents_required": [
+    "During the Application Stage:",
+    "1.\t10th Board Certificate",
+    "2.\tCaste Certificate (Refer Source for Format)",
+    "3.\tPhoto",
+    "4.\tScanned Signature",
+    "5.\tCurrent Address proof/Permanent Address Proof (if from current address)",
+    "6.\tQualifying Degree/Provisional Certificate",
+    "7.\tMark sheet of qualifying examination",
+    "8.\tValid Document regarding admission in Foreign University (Application, Registration or Admission related document) (*)",
+    "9. Family Income Certificate (issued by the Revenue Authorities of the State Govt.) (Refer Source for Format)",
+    "10.Employer's NOC Certificate (if the applicant is employed)",
+    "11.Gap certificate (if there is gap of more than 6 months after completing qualifying Degree)",
+    "12.ITR acceptance document.",
+    "13.Aadhaar Number",
+    "In case of selection of the applicant, in order to receive the “Provisional Award Letter” under the scheme, the following documents need to be submitted:",
+    "1.\tAttestation form",
+    "2.\tSelf-Declaration / Undertaking regarding Total Annual Family Income (from all sources).",
+    "3.\tSelf-Declaration regarding any Pending Case / Non-Conviction of Offense.",
+    "4.\tCopy of Passport",
+    "Source:",
+    "Format for Income Certificate:",
+    "https://nosmsje.gov.in/docs/income_Certificate.pdf",
+    "Format for Certificate of being Landless Agricultural Labourer",
+    "https://nosmsje.gov.in/docs/Certificatefor%20beingLandlessAgriculturalLabourer.pdf",
+    "Format for Certificate of being Traditional Artisan",
+    "https://nosmsje.gov.in/docs/Certificatefor%20beingTraditional_Artisan.pdf",
+    "https://nosmsje.gov.in/docs/Certificate_for%20being_Landless_Agricultural_Labourer.pdf",
+    "https://nosmsje.gov.in/docs/Certificate_for%20being_Traditional_Artisan.pdf"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/nos-sc",
+    "https://nosmsje.gov.in/public/images/Scheme-guidelines-2025-26.pdf"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "nos-sc",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

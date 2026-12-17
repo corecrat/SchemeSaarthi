@@ -1,0 +1,79 @@
+{
+  "scheme_id": "AFW-010",
+  "scheme_name": "Paramparagat Krishi Vikas Yojana",
+  "level": "Central",
+  "state": null,
+  "category": "Agriculture & Farmer Welfare",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you an Indian?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you a farmer?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do you have a maximum land holding of 2 hectares?"
+    }
+  ],
+  "eligibility_notes": "- The applicant must be a farmer willing to adopt organic farming practices.\n- The applicant must be part of a cluster or Local Group formed under the Participatory Guarantee System (PGS)-India programme.\n- The applicant must be a member of a cluster covering approximately 20 hectares (50 acres) in a contiguous area.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you an Indian?\n- Are you a farmer?\n- Do you have a maximum land holding of 2 hectares?",
+  "benefits": {
+    "type": "ration",
+    "amount": "₹14,95,030",
+    "disbursal": null,
+    "details": [
+      "> Financial Assistance for Organic Farming Cluster:\n\n- Total assistance of ₹14,95,030/- per cluster of 20 hectares (50 acres) for 3 years.\n- Maximum assistance of ₹10,00,000/- per cluster for farmer members.\n- Maximum assistance of ₹50,000/- per farmer per hectare, limited to 1 hectare per farmer.\n\n> Participatory Guarantee System (PGS) Certification:\n\n- Assistance for mobilization of farmers and formation of Local Groups.\n- Support for PGS certification and quality control activities.\n- Assista"
+    ]
+  },
+  "documents_required": [
+    "1. Application Form For Entry Into PGS Local Group",
+    "1. Application Form For Registration Of Local Group With Regional Council",
+    "1. PGS Farmer Pledge",
+    "1. Farmers History Sheet",
+    "1. Land Details / Land Records",
+    "1. Aadhaar Card",
+    "1. Bank Account Details For Direct Benefit Transfer",
+    "1. Soil Sample And Testing Records (During Certification Process)",
+    "1. Inspection Reports (During Certification Process)",
+    "1. Summary Worksheet For Certification",
+    "1. Any Other Documents Prescribed Under PGS-India Certification Guidelines",
+    "2. Application Form For Registration Of Local Group With Regional Council",
+    "3. PGS Farmer Pledge",
+    "4. Farmers History Sheet",
+    "5. Land Details / Land Records",
+    "6. Aadhaar Card",
+    "7. Bank Account Details For Direct Benefit Transfer",
+    "8. Soil Sample And Testing Records (During Certification Process)",
+    "9. Inspection Reports (During Certification Process)",
+    "10. Summary Worksheet For Certification",
+    "11. Any Other Documents Prescribed Under PGS-India Certification Guidelines"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/pkvy",
+    "https://darpg.gov.in/sites/default/files/Paramparagat%20Krishi%20Vikas%20Yojana.pdf"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "pkvy",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

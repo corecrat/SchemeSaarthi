@@ -1,0 +1,73 @@
+{
+  "scheme_id": "SSP-005",
+  "scheme_name": "Indira Gandhi National Disability Pension Scheme",
+  "level": "Central",
+  "state": null,
+  "category": "Social Security & Pension",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you a Divyangjan?"
+    },
+    {
+      "field": "disability_percentage",
+      "operator": ">=",
+      "value": 80
+    },
+    {
+      "field": "age",
+      "operator": "between",
+      "value": [
+        18,
+        79
+      ]
+    },
+    {
+      "field": "poverty_line_status",
+      "operator": "equals",
+      "value": "BPL"
+    }
+  ],
+  "eligibility_notes": "1. The age of the applicant should be 18 years and above.\n1. The applicant should be a resident of India.\n1. The applicant should be a physically or mentally disabled person.\n1. The applicant’s disability should be more than 80%.\n1. Dwarfs are also eligible for this scheme.\n1. The applicant should belong to the below poverty line.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you a Divyangjan?\n- Is your disability % 80 or more?\n- Is your age between 18 - 79?\n- Do you belong to Below Poverty Line (BPL) category?",
+  "benefits": {
+    "type": "pension",
+    "amount": "₹300",
+    "disbursal": null,
+    "details": [
+      "- A pension of ₹300/- per month is provided to Divyangjan between 18-79 years. \n- A pension of ₹500/- per month will be provided to Divyangjan aged 80 years and above."
+    ]
+  },
+  "documents_required": [
+    "BPL Card",
+    "Aadhaar card",
+    "Age Proof - For age, the birth certificate or school certificate may be relied on. In their absence ration card and EPIC may be considered. If there is no valid document, any Medical Officer of any government hospital may be authorized to issue the age certificate.",
+    "Disability certificate:- Disability certificate (80% and More) issued from Chief Medical Officer, Community Health Centre or Primary Health Centre will be accepted.",
+    "Passport Size Photographs."
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://web.umang.gov.in/web_new/department?url=dept%2F353&dept_id=353&dept_name=National%20Social%20Assistance%20Programme%20(NSAP)",
+    "steps": [
+      "UMANG: https://web.umang.gov.in/web_new/department?url=dept%2F353&dept_id=353&dept_name=National%20Social%20Assistance%20Programme%20(NSAP)"
+    ]
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/igndps",
+    "https://nsap.dord.gov.in/Guidelines/dps.pdf",
+    "https://nsap.dord.gov.in/Guidelines/social_audit_guidelines.pdf",
+    "https://nsap.dord.gov.in/"
+  ],
+  "last_verified": "2026-09-30",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "igndps",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

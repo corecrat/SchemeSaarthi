@@ -1,0 +1,264 @@
+{
+  "slug": "mysy",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areYou"
+    ],
+    "properties": {
+      "areYou": {
+        "type": "string",
+        "title": "Are you a resident of Gujarat?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "isYour": {
+        "oneOf": []
+      },
+      "haveYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isYour": {
+                "type": "string",
+                "title": "Is your parents' annual income less than ₹6,00,000/-?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isYour"
+            ]
+          }
+        ]
+      },
+      "haveYouPassed": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYouPassed": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isYour": {
+                "type": "string",
+                "title": "Is your parents' annual income less than ₹6,00,000/-?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isYour"
+            ]
+          }
+        ]
+      },
+      "haveYouObtained": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYouObtained": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isYour": {
+                "type": "string",
+                "title": "Is your parents' annual income less than ₹6,00,000/-?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isYour"
+            ]
+          }
+        ]
+      },
+      "pleaseSelect": {
+        "oneOf": [
+          {
+            "properties": {
+              "pleaseSelect": {
+                "enum": [
+                  "Pursuing a Diploma"
+                ]
+              },
+              "haveYou": {
+                "type": "string",
+                "title": "Have you passed the X Standard from a recognized board in Gujarat with a minimum of 80% in the board examination?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYou"
+            ]
+          },
+          {
+            "properties": {
+              "pleaseSelect": {
+                "enum": [
+                  "Pursuing a Bachelor's degree"
+                ]
+              },
+              "haveYouPassed": {
+                "type": "string",
+                "title": "Have you passed the XII Standard (Science/General stream) from a recognized board in Gujarat with a minimum of 80% in the board examination?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYouPassed"
+            ]
+          },
+          {
+            "properties": {
+              "pleaseSelect": {
+                "enum": [
+                  "Transitioning from a Diploma to a Degree"
+                ]
+              },
+              "haveYouObtained": {
+                "type": "string",
+                "title": "Have you obtained at least 65% marks in your Diploma level examination from a recognized university in Gujarat?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYouObtained"
+            ]
+          }
+        ]
+      },
+      "areYouCurrently": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouCurrently": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "pleaseSelect": {
+                "type": "string",
+                "title": "Please select your course:",
+                "enum": [
+                  "Pursuing a Diploma",
+                  "Pursuing a Bachelor's degree",
+                  "Transitioning from a Diploma to a Degree"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "pleaseSelect"
+            ]
+          }
+        ]
+      },
+      "areYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYouCurrently": {
+                "type": "string",
+                "title": "Are you currently a student?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouCurrently"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouCurrently": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "pleaseSelect": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isYour": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYouPassed": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYouObtained": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

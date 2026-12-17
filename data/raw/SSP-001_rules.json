@@ -1,0 +1,132 @@
+{
+  "slug": "apy",
+  "extraErrors": {
+    "age": {
+      "__errors": [
+        "should be less than 110"
+      ]
+    }
+  },
+  "schema": {
+    "type": "object",
+    "required": [
+      "CitizenOfIndia",
+      "DoYouHaveAnAadharCard",
+      "Age",
+      "EnrolledInAnyScheme",
+      "AadharLinked",
+      "ITPayer",
+      "ExistingAccount",
+      "MobileNumber"
+    ],
+    "properties": {
+      "CitizenOfIndia": {
+        "type": "boolean",
+        "title": "Are you a citizen of India?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "DoYouHaveAnAadharCard": {
+        "type": "boolean",
+        "title": "Do you have your Aadhaar Card?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "Age": {
+        "type": "boolean",
+        "title": "Is your age between 18 and 40 years?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "EnrolledInAnyScheme": {
+        "type": "boolean",
+        "title": "Are you already enrolled in any $%statutory social security scheme%$?",
+        "hoverData": [
+          "Employees’ Provident Fund and Miscellaneous Provision Act, 1952",
+          "The Coal Mines Provident Fund and Miscellaneous Provision Act, 1948",
+          "Assam Tea Plantation Provident Fund and Miscellaneous Provision, 1955",
+          "Seamens’ Provident Fund Act, 1966",
+          "Jammu Kashmir Employees’ Provident Fund and Miscellaneous Provision Act, 1961",
+          "Any other statutory social security scheme"
+        ],
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "AadharLinked": {
+        "type": "boolean",
+        "title": "Do you have a savings bank account/ post office savings bank account?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "ITPayer": {
+        "type": "boolean",
+        "title": "Are you an income-tax payer?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "ExistingAccount": {
+        "type": "boolean",
+        "title": "Do you have an existing 'Atal Pension Yojana' account?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "MobileNumber": {
+        "type": "boolean",
+        "title": "Do you have an active mobile number?",
+        "positive": "Yes",
+        "negative": "No"
+      }
+    }
+  },
+  "uiSchema": {
+    "CitizenOfIndia": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Age": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "EnrolledInAnyScheme": {
+      "ui:widget": "infoButton",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "DoYouHaveAnAadharCard": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "AadharLinked": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "ITPayer": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "ExistingAccount": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "MobileNumber": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

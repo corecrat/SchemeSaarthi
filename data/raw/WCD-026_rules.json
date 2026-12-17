@@ -1,0 +1,159 @@
+{
+  "slug": "lbs-wb",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areYou"
+    ],
+    "properties": {
+      "areYou": {
+        "type": "string",
+        "title": "Are you a resident of West Bengal?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "areYouAWorkingretired": {
+        "oneOf": []
+      },
+      "isYourHousehold": {
+        "oneOf": [
+          {
+            "properties": {
+              "isYourHousehold": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYouAWorkingretired": {
+                "type": "string",
+                "title": "Are you a working/retired government employee?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouAWorkingretired"
+            ]
+          }
+        ]
+      },
+      "isYour": {
+        "oneOf": [
+          {
+            "properties": {
+              "isYour": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isYourHousehold": {
+                "type": "string",
+                "title": "Is your household enrolled under the \"Swasthyasathi\" scheme?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isYourHousehold"
+            ]
+          }
+        ]
+      },
+      "areYouA": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouA": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isYour": {
+                "type": "string",
+                "title": "Is your age between 25 and 60 years?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isYour"
+            ]
+          }
+        ]
+      },
+      "areYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYouA": {
+                "type": "string",
+                "title": "Are you a woman?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouA"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouA": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isYour": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isYourHousehold": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouAWorkingretired": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

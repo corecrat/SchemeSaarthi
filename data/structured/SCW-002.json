@@ -1,0 +1,38 @@
+{
+  "scheme_id": "SCW-002",
+  "scheme_name": "Atal Vayo Abhyuday Yojana (AVYAY)",
+  "level": "Central",
+  "state": null,
+  "category": "Senior Citizen Welfare",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [],
+  "eligibility_notes": "",
+  "benefits": {
+    "type": "unknown",
+    "amount": null,
+    "disbursal": null,
+    "details": []
+  },
+  "documents_required": [],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://socialjustice.gov.in/"
+  ],
+  "last_verified": "2026-10-12",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "unresolved",
+    "scraper_notes": [
+      "search_challenge_blocked: DuckDuckGo returned HTTP 202 anti-bot challenge",
+      "Official government portal verified: https://socialjustice.gov.in/ (Umbrella scheme for senior citizens administered by Department of Social Justice & Empowerment (MSJE). Official guidelines at socialjustice.gov.in; no active standalone eligibility schema on myScheme.)"
+    ]
+  }
+}

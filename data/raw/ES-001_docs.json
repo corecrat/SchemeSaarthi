@@ -1,0 +1,78 @@
+{
+  "_id": "62effec7d8244826f9587b02",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Aadhaar Card"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Educational Certificates/ marksheet"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Caste Certificate"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Income Certificate of Parents"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Disability Certificate, if applicable"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Domicile Certificate"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Any other supporting documents as required"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": ""
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "\n1. Aadhaar Card\n1. Educational Certificates/ marksheet\n1. Caste Certificate\n1. Income Certificate of Parents\n1. Disability Certificate, if applicable\n1. Domicile Certificate\n1. Any other supporting documents as required\n\n<br>\n\n"
+  },
+  "schemeId": "62efef426259253a27b73843"
+}

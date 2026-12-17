@@ -1,0 +1,227 @@
+{
+  "slug": "nmmss",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areYou"
+    ],
+    "properties": {
+      "areYou": {
+        "type": "string",
+        "title": "Are you studying in 9th Standard?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "haveYou": {
+        "oneOf": []
+      },
+      "haveYouObtained": {
+        "oneOf": []
+      },
+      "pleaseSelect": {
+        "oneOf": [
+          {
+            "properties": {
+              "pleaseSelect": {
+                "enum": [
+                  "Scheduled Caste (SC)/Scheduled Tribe (ST)"
+                ]
+              },
+              "haveYou": {
+                "type": "string",
+                "title": "Have you obtained atleast 50% marks (or an equivalent grade) in Class 7th?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYou"
+            ]
+          },
+          {
+            "properties": {
+              "pleaseSelect": {
+                "enum": [
+                  "Other than SC/ST"
+                ]
+              },
+              "haveYouObtained": {
+                "type": "string",
+                "title": "Have you obtained atleast 55% marks (or an equivalent grade) in Class 7th?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYouObtained"
+            ]
+          }
+        ]
+      },
+      "isThe": {
+        "oneOf": [
+          {
+            "properties": {
+              "isThe": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "pleaseSelect": {
+                "type": "string",
+                "title": "Please select your Social Category",
+                "enum": [
+                  "Scheduled Caste (SC)/Scheduled Tribe (ST)",
+                  "Other than SC/ST"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "pleaseSelect"
+            ]
+          }
+        ]
+      },
+      "areYouStudying": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouStudying": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "isThe": {
+                "type": "string",
+                "title": "Is the income of your parents, from all sources, less than or equal to ₹3,50,000 per annum?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isThe"
+            ]
+          }
+        ]
+      },
+      "isYour": {
+        "oneOf": [
+          {
+            "properties": {
+              "isYour": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYouStudying": {
+                "type": "string",
+                "title": "Are you studying in one of these Schools?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": [
+                  "Kendriya Vidyalayas and Jawahar Navodaya Vidyalayas",
+                  "Residential School run by the Centre/State Government"
+                ]
+              }
+            },
+            "required": [
+              "areYouStudying"
+            ]
+          }
+        ]
+      },
+      "areYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isYour": {
+                "type": "string",
+                "title": "Is your school one of the following?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": [
+                  "Government School",
+                  "Government-aided School",
+                  "Local Body School"
+                ]
+              }
+            },
+            "required": [
+              "isYour"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isYour": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouStudying": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "pleaseSelect": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYouObtained": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

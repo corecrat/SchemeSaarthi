@@ -1,0 +1,53 @@
+{
+  "scheme_id": "WCD-022",
+  "scheme_name": "Free Bus Travel Scheme for Women (TN)",
+  "level": "State",
+  "state": "Tamil Nadu",
+  "category": "Women & Child Development",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Tamil Nadu"
+    },
+    {
+      "field": "gender",
+      "operator": "equals",
+      "value": "female"
+    }
+  ],
+  "eligibility_notes": "Fare-free bus travel for all women and transgender persons across ordinary town and city state buses in Tamil Nadu.\n\nEligibility Criteria:\n- state = Tamil Nadu\n- gender = female",
+  "benefits": {
+    "type": "subsidy",
+    "amount": null,
+    "details": [
+      "100% fare waiver on government city/town passenger buses."
+    ]
+  },
+  "documents_required": [
+    "No prior registration required; zero-fare ticket issued on boarding"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": [
+      "Apply through designated local department office / counter."
+    ]
+  },
+  "source_urls": [
+    "https://www.tn.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://www.tn.gov.in/"
+    ]
+  }
+}

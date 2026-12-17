@@ -1,0 +1,56 @@
+{
+  "scheme_id": "ES-028",
+  "scheme_name": "Anuprati Yojana",
+  "level": "State",
+  "state": "Rajasthan",
+  "category": "Education & Scholarships",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Rajasthan"
+    },
+    {
+      "field": "annual_income",
+      "operator": "<=",
+      "value": 800000
+    }
+  ],
+  "eligibility_notes": "Mukhyamantri Anuprati Coaching Scheme providing free professional competitive exam coaching and accommodation support in Rajasthan.\n\nEligibility Criteria:\n- state = Rajasthan\n- annual_income <= 800000",
+  "benefits": {
+    "type": "scholarship",
+    "amount": "₹40,000",
+    "details": [
+      "Free coaching fees plus ₹40,000 annual accommodation stipend for students staying away from home."
+    ]
+  },
+  "documents_required": [
+    "10th/12th/Graduation Marksheet",
+    "Income Certificate (<₹8 lakh)",
+    "Caste/EWS Certificate",
+    "Jan Aadhaar Card"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://sje.rajasthan.gov.in/",
+    "steps": [
+      "Apply via official portal: https://sje.rajasthan.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://sje.rajasthan.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://sje.rajasthan.gov.in/"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "scheme_id": "WCD-012",
+  "scheme_name": "Sukanya Samriddhi Yojana",
+  "level": "Central",
+  "state": null,
+  "category": "Women & Child Development",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "has_girl_child",
+      "operator": "equals",
+      "value": true
+    },
+    {
+      "field": "applicant_relation",
+      "operator": "equals",
+      "value": "parent_or_guardian"
+    },
+    {
+      "field": "girl_child_age",
+      "operator": "<",
+      "value": 10
+    },
+    {
+      "field": "has_existing_scheme_account",
+      "operator": "equals",
+      "value": false
+    },
+    {
+      "field": "girl_child_account_count",
+      "operator": "<",
+      "value": 2
+    }
+  ],
+  "eligibility_notes": "[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you the guardian of a girl child?\n- Is the girl child less than ten years in age?\n- Is an account already open in her name under this scheme?\n- Do two girl children of your family already have accounts under this scheme?",
+  "benefits": {
+    "type": "unknown",
+    "amount": null,
+    "disbursal": null,
+    "details": []
+  },
+  "documents_required": [],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/ssy"
+  ],
+  "last_verified": "2026-09-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "ssy",
+    "fetch_outcome": "partial",
+    "scraper_notes": [
+      "Only rules.myscheme.gov.in data available (no API data) for slug=ssy"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "scheme_id": "SSP-008",
+  "scheme_name": "Pradhan Mantri Suraksha Bima Yojana",
+  "level": "Central",
+  "state": null,
+  "category": "Social Security & Pension",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Does your age lies between 18-70?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do you have an Aadhaar linked Bank/Post office savings account?"
+    }
+  ],
+  "eligibility_notes": "Individual bank account holders of participating banks aged between 18 years (completed) and 70 years (age nearer birthday) who give their consent to join / enable auto-debit, will be enrolled into the scheme.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Does your age lies between 18-70?\n- Do you have an Aadhaar linked Bank/Post office savings account?",
+  "benefits": {
+    "type": "insurance_coverage",
+    "amount": "Rs. 2 Lakh",
+    "disbursal": null,
+    "details": [
+      "1. On Death- the Nominee shall get Rs. 2 Lakhs.\n1. Total and irrecoverable loss of both eyes or loss of use of both hands or feet or loss of sight of one eye and loss of use of hand or foot-  Subscriber shall get Rs. 2 Lakhs.\n1. Total and irrecoverable loss of sight of one eye or loss of use of one hand or foot –subscriber shall get Rs. 1 Lakh."
+    ]
+  },
+  "documents_required": [],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/pmsby",
+    "https://jansuraksha.gov.in/Files/PMSBY/English/Rules.pdf"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "pmsby",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

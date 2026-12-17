@@ -1,0 +1,83 @@
+{
+  "scheme_id": "SSP-003",
+  "scheme_name": "National Family Benefit Scheme",
+  "level": "Central",
+  "state": null,
+  "category": "Social Security & Pension",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "citizenship",
+      "operator": "equals",
+      "value": true
+    },
+    {
+      "field": "poverty_line_status",
+      "operator": "equals",
+      "value": "BPL"
+    },
+    {
+      "field": "family_deceased_breadwinner.occurred",
+      "operator": "equals",
+      "value": true
+    },
+    {
+      "field": "family_deceased_breadwinner.age_at_death",
+      "operator": "between",
+      "value": [
+        18,
+        60
+      ]
+    },
+    {
+      "field": "applicant_relation",
+      "operator": "equals",
+      "value": "succeeding_primary_breadwinner"
+    }
+  ],
+  "eligibility_notes": "1. The applicant must be a citizen of India.\n1. The family of the applicant must be living Below Poverty Line (BPL).\n1. The primary breadwinner of the applicant&39;s family must have been deceased.\n1. The age of the deceased breadwinner must have been more than 18 years and less than 60 years.\n1. The applicant must be the succeeding primary breadwinner of the family.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you Indian citizen?\n- Do you come under Below Poverty Line (BPL)?\n- Has the main breadwinner of you family passed away?\n- Was age of the deceased breadwinner between 18 years and 60 years?",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹ 20000",
+    "disbursal": null,
+    "details": [
+      "₹ 20000/ - will be given as a lump sum assistance to such surviving member of the household of the deceased poor, who after local inquiry, is found to be the head of the household.\nThe assistance would be given to every case of death of breadwinner in a family."
+    ]
+  },
+  "documents_required": [
+    "Documents related to the Deceased Breadwinner -",
+    "1. Death Certificate.",
+    "2. Proof of Identity.",
+    "3. Proof of Address.",
+    "4. BPL Card / Ration Card of the Family.",
+    "5. Family ID / Member ID.",
+    "Documents related to the Family Member to be provided Assistance -",
+    "1. Proof of Identity.",
+    "2. Proof of Address.",
+    "3. Proof of Age.",
+    "4. Family ID / Member ID.",
+    "5. Details of the AADHAAR Seeded Bank Account / Post Office Account.",
+    "6. Passport Size Photo"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://web.umang.gov.in/web_new/department?url=dept%2F353&dept_id=353&dept_name=National%20Social%20Assistance%20Programme%20(NSAP)",
+    "steps": [
+      "UMANG: https://web.umang.gov.in/web_new/department?url=dept%2F353&dept_id=353&dept_name=National%20Social%20Assistance%20Programme%20(NSAP)"
+    ]
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/nfbs",
+    "https://nsap.nic.in/Guidelines/nsap_guidelines_oct2014.pdf"
+  ],
+  "last_verified": "2026-09-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "nfbs",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

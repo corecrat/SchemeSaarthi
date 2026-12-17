@@ -1,0 +1,46 @@
+{
+  "slug": "pmsby",
+  "extraErrors": {
+    "age": {
+      "__errors": [
+        "should be less than 110"
+      ]
+    }
+  },
+  "schema": {
+    "type": "object",
+    "required": [
+      "Age",
+      "AadharLinkedSavingsAccount"
+    ],
+    "properties": {
+      "Age": {
+        "type": "boolean",
+        "title": "Does your age lies between 18-70?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "AadharLinkedSavingsAccount": {
+        "type": "boolean",
+        "title": "Do you have an Aadhaar linked Bank/Post office savings account?",
+        "positive": "Yes",
+        "negative": "No"
+      }
+    }
+  },
+  "uiSchema": {
+    "Age": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "AadharLinkedSavingsAccount": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

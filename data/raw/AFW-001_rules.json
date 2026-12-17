@@ -1,0 +1,159 @@
+{
+  "slug": "pm-kisan",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "IndianCitizen",
+      "LandHolder",
+      "CultivableLand",
+      "InstitutionalLand",
+      "FormerMinister",
+      "Officer",
+      "Pensioner",
+      "TaxPayer",
+      "Professional",
+      "IsNri"
+    ],
+    "properties": {
+      "IndianCitizen": {
+        "type": "boolean",
+        "title": "Are you an Indian Citizen?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "LandHolder": {
+        "type": "boolean",
+        "title": "Are you a family member of a $%landholder farmers' family%$?",
+        "positive": "Yes",
+        "negative": "No",
+        "hoverData": "A family comprising of husband, wife and minor children who owns cultivable land as per land records of the concerned State/UT"
+      },
+      "CultivableLand": {
+        "type": "boolean",
+        "title": "Does your family holds a cultivable land in India?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "InstitutionalLand": {
+        "type": "boolean",
+        "title": "Does one of your family member holds an institutional land in India?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "FormerMinister": {
+        "type": "boolean",
+        "title": "Is one of your family member a Former or Present Minister / State Minister / Member of Lok Sabha / Rajya Sabha / State Legislative Assembly / State Legislative Council / Mayor of Municipal Corporation / Chairperson of District Panchayat / Holder of a constitutional post?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "Officer": {
+        "type": "boolean",
+        "title": "Is one of your family member a Serving or Retired Officer / Employee of Central / State Govt. Ministry / Office / Dept. and their field unit, Central or State PSE and Attached Office / Autonomous Institution under Govt. or regular employee of the Local Body (Excluding Multi Tasking Staff / Class IV / Group D employees)?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "Pensioner": {
+        "type": "boolean",
+        "title": "Is one of your family member a Superannuated / Retired Pensioners with monthly pension of ₹10,000/- or more (Excluding Multi Tasking Staff / Class IV / Group D employees)?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "TaxPayer": {
+        "type": "boolean",
+        "title": "Is one of your family member a person who paid Income Tax in the last assessment year?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "Professional": {
+        "type": "boolean",
+        "title": "Is one of your family member a professional like Doctor, Engineer, Lawyer, Chartered Accountant, and Architect registered with professional bodies and carrying out profession by undertaking practices?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "IsNri": {
+        "title": "Is one of your family member a Non-resident Indian (in terms of the provisions of the Income Tax Act, 1961)?",
+        "braceData": "(Refer the {Income Tax Act 1961}, Page 471/871, Clause 115C (e))",
+        "braceUrl": "https://legislative.gov.in/sites/default/files/A1961-43.pdf#page=471",
+        "type": "boolean",
+        "positive": "Yes",
+        "negative": "No"
+      }
+    }
+  },
+  "uiSchema": {
+    "IndianCitizen": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "LandHolder": {
+      "ui:widget": "infoButton",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "CultivableLand": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "InstitutionalLand": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "FormerMinister": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Officer": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Pensioner": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "TaxPayer": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "IsNri": {
+      "ui:widget": "infoButton",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Professional": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "FormerMinisterHindi": {
+      "ui:widget": "infoButton",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "OfficerHindi": {
+      "ui:widget": "infoButton",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

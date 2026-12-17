@@ -1,0 +1,89 @@
+{
+  "_id": "63dc6232daa889e218bcb16d",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Aadhaar Card"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "PAN Card"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Bank Account Details:"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Business Registration Certificate"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Project Report"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Land Documents: Documents such as land lease agreements, land ownership documents, or NOC from the landowner are required if the project requires land."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Partnership Deed or Memorandum of Association (MOA)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": ""
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Note: ",
+            "bold": true
+          },
+          {
+            "text": "The exact list of documents required may vary based on the nature and type of the project. It is advisable to check with the concerned authorities or the official PMMSY website for the complete list of documents required for the specific type of project and application process."
+          }
+        ]
+      }
+    ]
+  },
+  "schemeId": "63dc61e147011f38d286cbd6"
+}

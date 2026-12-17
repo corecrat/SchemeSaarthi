@@ -1,0 +1,121 @@
+{
+  "scheme_id": "SSP-006",
+  "scheme_name": "Employees' Pension Scheme",
+  "level": "Central",
+  "state": null,
+  "category": "Social Security & Pension",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you a member of the Employees' Provident Fund Scheme, 1952, or an exempted establishment under Section 17 of the Act?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Does your pay exceed ₹15,000/- per month?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you contributed an additional 1.16% above this limit, if your pay exceeds ₹15,000/- per month?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you completed a minimum of 10 years of eligible service for pension?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you contributed to the Employees' Pension Fund?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Please Select Any One Option to Proceed"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you 58 years or older?"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 10
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you the spouse or child of a deceased member who fulfilled the eligibility conditions?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you opting for early pension between the ages of 50 and 58 years?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Can you provide proof of your relationship and the member's death?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Did the deceased member contribute to the pension fund for at least one month?"
+    }
+  ],
+  "eligibility_notes": "- The applicant must be a member of the Employees' Provident Fund Scheme, 1952, or an exempted establishment under Section 17 of the Act.\n- The applicant's pay must not exceed ₹15,000/month (unless contributing additional 1.16% above this limit).\n\n- The applicant must have a minimum of 10 years of eligible service for pension.\n- The applicant must have contributed to the Employees' Pension Fund.\n\n> For Superannuation Pension\n\n- The applicant must be 58 years or above in age.\n- The applicant must have rendered at least 10 years of eligible service.\n\n> For Early Pension\n\n- The applicant must have rendered at least 10 years of eligible service.\n- The applicant must opt for early pension between 50 and 58 years of age.\n\n> For Family Pension\n\n- The applicant must be the spouse or child of a deceased member who met the eligibility criteria.\n- The applicant must provide proof of the relationship and the member's death.\n- The deceased member must have contributed for at least one month.\n\n> Post-Selection Conditions\n\n- The applicant must submit the required documents for verification.\n- The applicant must comply with EPFO guidelines for pension disbursement.\n\n*International workers are eligible under specific social security agreements.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you a member of the Employees' Provident Fund Scheme, 1952, or an exempted establishment under Section 17 of the Act?\n- Does your pay exceed ₹15,000/- per month?\n- Have you contributed an additional 1.16% above this limit, if your pay exceeds ₹15,000/- per month?\n- Have you completed a minimum of 10 years of eligible service for pension?\n- Have you contributed to the Employees' Pension Fund?\n- Please Select Any One Option to Proceed\n- Are you 58 years or older?\n- Have you rendered at least 10 years of eligible service?\n- Are you the spouse or child of a deceased member who fulfilled the eligibility conditions?\n- Have you rendered at least 10 years of eligible service?\n- Are you opting for early pension between the ages of 50 and 58 years?\n- Can you provide proof of your relationship and the member's death?\n- Did the deceased member contribute to the pension fund for at least one month?",
+  "benefits": {
+    "type": "pension",
+    "amount": "rs,",
+    "disbursal": null,
+    "details": [
+      "- Superannuation Pension: Payable to members who retire at 58 years with at least 10 years of eligible service. Calculated as (Pensionable Salary × Pensionable Service) / 70.- Early Pension: Reduced pension for members retiring between 50-58 years, with a 4% reduction per year below 58. Payable if the member has rendered eligible service of 10 years or more.- Monthly Member's Pension: Calculated as (Pensionable Salary × Pensionable Service) / 70.- Minimum Pension: ₹1,000 per month, subject to de"
+    ]
+  },
+  "documents_required": [
+    "Identity Proof (Aadhaar/Passport/Voter ID)",
+    "Bank Account Details (Cancelled cheque/passbook copy)",
+    "Proof of Date of Birth (Birth certificate/School leaving certificate)",
+    "Death Certificate (for family pension)",
+    "relationship proof (for family pension)",
+    "Disability Certificate, from EPFO-approved doctors (for disablement pension)",
+    "Service Proof (EPF passbook/employment records)"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/eps",
+    "https://www.epfindia.gov.in/site_docs/PDFs/Downloads_PDFs/EPS95_update102008.pdf",
+    "https://unifiedportal-epfo.epfindia.gov.in",
+    "https://www.epfindia.gov.in/site_docs/PDFs/Downloads_PDFs/Form10D.pdf",
+    "https://epfigms.gov.in"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "eps",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

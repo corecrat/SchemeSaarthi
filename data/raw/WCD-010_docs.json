@@ -1,0 +1,17 @@
+{
+  "_id": "62a9d425f038bd8499a75a7f",
+  "en": {
+    "documents_required": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "No documents are required for availing the benefits of this scheme."
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "No documents are required for availing the benefits of this scheme.\n"
+  },
+  "schemeId": "62a9d415f038bd8499a75a68"
+}

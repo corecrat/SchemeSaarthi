@@ -1,0 +1,190 @@
+{
+  "slug": "pmfby",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areYou"
+    ],
+    "properties": {
+      "areYou": {
+        "type": "string",
+        "title": "Are you a cultivator or sharecropper on the insured land?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "areYouGrowing": {
+        "oneOf": []
+      },
+      "doYouHave": {
+        "oneOf": [
+          {
+            "properties": {
+              "doYouHave": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYouGrowing": {
+                "type": "string",
+                "title": "Are you growing notified crops in a notified area during the season and have an insurable interest in the crop?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouGrowing"
+            ]
+          }
+        ]
+      },
+      "haveYouReceived": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYouReceived": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "doYouHave": {
+                "type": "string",
+                "title": "Do you have a valid bank account and can you provide the details of your bank account along with a valid identity proof at the time of enrollment?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "doYouHave"
+            ]
+          }
+        ]
+      },
+      "haveYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "haveYouReceived": {
+                "type": "string",
+                "title": "Have you received any compensation for the same crop loss from any other source?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYouReceived"
+            ]
+          }
+        ]
+      },
+      "doYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "doYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "haveYou": {
+                "type": "string",
+                "title": "Have you applied for insurance coverage within the prescribed time frame, which is generally within 2 weeks of the start of the sowing season?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYou"
+            ]
+          }
+        ]
+      },
+      "areYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "doYou": {
+                "type": "string",
+                "title": "Do you have a valid and authenticated land ownership certificate or a valid land tenancy agreement?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "doYou"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "doYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYouReceived": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "doYouHave": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouGrowing": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

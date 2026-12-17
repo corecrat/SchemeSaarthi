@@ -1,0 +1,61 @@
+{
+  "scheme_id": "ESD-019",
+  "scheme_name": "Mukhyamantri Yuva Sambal Yojana",
+  "level": "State",
+  "state": "Rajasthan",
+  "category": "Employment & Skill Development",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Rajasthan"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 21
+    },
+    {
+      "field": "annual_income",
+      "operator": "<=",
+      "value": 200000
+    }
+  ],
+  "eligibility_notes": "Unemployment allowance for unemployed graduate youth undertaking daily internship and skill training in Rajasthan.\n\nEligibility Criteria:\n- state = Rajasthan\n- age >= 21\n- annual_income <= 200000",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹4,000 - ₹4,500",
+    "details": [
+      "₹4,000/month for male youth, ₹4,500/month for female and transgender youth."
+    ]
+  },
+  "documents_required": [
+    "Graduation Degree",
+    "Jan Aadhaar Card",
+    "Income Certificate (<₹2 lakh)",
+    "Domicile Certificate"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://employment.livelihoods.rajasthan.gov.in/",
+    "steps": [
+      "Apply via official portal: https://employment.livelihoods.rajasthan.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://employment.livelihoods.rajasthan.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://employment.livelihoods.rajasthan.gov.in/"
+    ]
+  }
+}

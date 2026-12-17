@@ -1,0 +1,335 @@
+{
+  "slug": "mmvy",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "isThe"
+    ],
+    "properties": {
+      "isThe": {
+        "type": "string",
+        "title": "Is the annual income of  your family/guardian ₹ 6,00,000/- or less? ",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "haveYouTaken": {
+        "oneOf": []
+      },
+      "haveYouPassed": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYouPassed": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "haveYouTaken": {
+                "type": "string",
+                "title": "Have you taken admission in the medical institutions conducting MBBS/BDS courses of the Central Government on the basis of other entrance examinations?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYouTaken"
+            ]
+          }
+        ]
+      },
+      "haveYouSecured": {
+        "oneOf": []
+      },
+      "haveYouTakenAdmission": {
+        "oneOf": []
+      },
+      "haveYouPassedThe": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYouPassedThe": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "haveYouTakenAdmission": {
+                "type": "string",
+                "title": "Have you taken admission to a law course at the National Law Institute, New Delhi, or the University of Delhi on the basis of their own entrance examination?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYouTakenAdmission"
+            ]
+          }
+        ]
+      },
+      "forWhich": {
+        "oneOf": [
+          {
+            "properties": {
+              "forWhich": {
+                "enum": [
+                  "MBBS/BDS course"
+                ]
+              },
+              "haveYouPassed": {
+                "type": "string",
+                "title": "Have you passed the National Eligibility and Entrance Test (NEET) ? ",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYouPassed"
+            ]
+          },
+          {
+            "properties": {
+              "forWhich": {
+                "enum": [
+                  "BE/B.Tech course."
+                ]
+              },
+              "haveYouSecured": {
+                "type": "string",
+                "title": "Have you secured your rank under 1 lakh 50 thousand in the entrance exam ? ",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYouSecured"
+            ]
+          },
+          {
+            "properties": {
+              "forWhich": {
+                "enum": [
+                  "Law course"
+                ]
+              },
+              "haveYouPassedThe": {
+                "type": "string",
+                "title": "Have you passed the Common Law Admission Test (CLAT)?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYouPassedThe"
+            ]
+          }
+        ]
+      },
+      "haveYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "forWhich": {
+                "type": "string",
+                "title": "For which level of education are you seeking financial assistance?",
+                "enum": [
+                  "BE/B.Tech course.",
+                  "MBBS/BDS course",
+                  "Law course"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "forWhich"
+            ]
+          }
+        ]
+      },
+      "haveYouSecuredThe": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYouSecuredThe": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "forWhich": {
+                "type": "string",
+                "title": "For which level of education are you seeking financial assistance?",
+                "enum": [
+                  "BE/B.Tech course.",
+                  "MBBS/BDS course",
+                  "Law course"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "forWhich"
+            ]
+          }
+        ]
+      },
+      "fromWhich": {
+        "oneOf": [
+          {
+            "properties": {
+              "fromWhich": {
+                "enum": [
+                  "Board of Secondary education "
+                ]
+              },
+              "haveYou": {
+                "type": "string",
+                "title": "Have you secured the minimum 70% of marks in your 12th examination? ",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYou"
+            ]
+          },
+          {
+            "properties": {
+              "fromWhich": {
+                "enum": [
+                  "CBSE/ICSE"
+                ]
+              },
+              "haveYouSecuredThe": {
+                "type": "string",
+                "title": "Have you secured the minimum 85% of marks in your 12th examination? ",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYouSecuredThe"
+            ]
+          }
+        ]
+      },
+      "isThe": {
+        "oneOf": [
+          {
+            "properties": {
+              "isThe": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "fromWhich": {
+                "type": "string",
+                "title": "From which board you have passed the 12th class examination ? ",
+                "enum": [
+                  "Board of Secondary education ",
+                  "CBSE/ICSE"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "fromWhich"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "isThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "fromWhich": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "forWhich": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYouPassed": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYouTaken": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYouSecured": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYouPassedThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYouTakenAdmission": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYouSecuredThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

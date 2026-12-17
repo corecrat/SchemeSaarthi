@@ -1,0 +1,124 @@
+{
+  "scheme_id": "BE-001",
+  "scheme_name": "Pradhan Mantri Mudra Yojana",
+  "level": "Central",
+  "state": null,
+  "category": "Business & Entrepreneurship",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "citizenship",
+      "operator": "equals",
+      "value": true
+    },
+    {
+      "field": "business_activity",
+      "operator": "in_any",
+      "value": [
+        "business_loans_traders_shopkeepers_service",
+        "working_capital_loan_mudra_cards",
+        "equipment_finance_for_micro_units",
+        "transport_vehicle_loans_commercial",
+        "agri_allied_non_farm_income_activities",
+        "tractors_tillers_commercial_two_wheelers",
+        "community_social_personal_service",
+        "food_products_sector",
+        "textile_products_sector"
+      ]
+    },
+    {
+      "field": "requested_loan_amount",
+      "operator": "<",
+      "value": 1000000
+    },
+    {
+      "field": "is_bank_defaulter",
+      "operator": "equals",
+      "value": false
+    }
+  ],
+  "eligibility_notes": "Eligible borrowers\n\n- Individuals\n- Proprietary concern.\n- Partnership Firm.\n- Private Ltd. Company.\n- Public Company.\n- Any other legal forms.\n\nNote 01:The applicant should not be a defaulter to any bank or financial institution and should have a satisfactory credit track record.\nNote 02: The individual borrowers may be required to possess the necessary skills/experience/ knowledge to undertake the proposed activity.\nNote 03: The need for educational qualification, if any, is assessed based on the nature of the proposed activity and its requirement.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you an Indian Citizen?\n- Do you seek loan for one of the following purposes?\n- Is the credit needed less than ₹10,00,000?\n- Are you under default to a Bank or to a Financial Institution?\n- Is the activity one of the following?",
+  "benefits": {
+    "type": "loan",
+    "amount": "Rs.50,000",
+    "disbursal": null,
+    "details": [
+      "The scheme has been classified under four categories as 'SHISHU', 'KISHORE' , 'TARUN' and 'TARUN PLUS' to signify the stage of growth / development and funding needs of the beneficiary micro unit/ entrepreneur.\n- Shishu: Covering loans upto Rs.50,000/-.\n- Kishore: Covering loans above Rs.50,000/- and upto Rs. 5 lakhs.\n- Tarun: Covering loans above Rs. 5 lakhs and upto Rs. 10 lakhs.\n- Tarun Plus : Loans up to Rs. 20 lakh for enterpreneurs who have successfully repaid previous loans under the 'Tar"
+    ],
+    "amount_tiers": [
+      {
+        "label": "Shishu",
+        "amount": "Covering loans upto Rs.50,000/-.",
+        "max": 50000
+      },
+      {
+        "label": "Kishore",
+        "amount": "Covering loans above Rs.50,000/- and upto Rs. 5 lakhs.",
+        "max": 500000,
+        "min": 50000
+      },
+      {
+        "label": "Tarun",
+        "amount": "Covering loans above Rs. 5 lakhs and upto Rs. 10 lakhs.",
+        "max": 1000000,
+        "min": 500000
+      },
+      {
+        "label": "Tarun Plus",
+        "amount": "Loans up to Rs. 20 lakh for enterpreneurs who have successfully repaid previous loans under the 'Tarun' category.",
+        "max": 2000000
+      }
+    ]
+  },
+  "documents_required": [
+    "For Shishu Loan",
+    "Proof of Identity – Self- attested copy of Voter’s ID Card / Driving Licence / PAN Card / Aadhaar Card / Passport / Photo IDs issued by Govt. authority etc.",
+    "Proof of Residence: Recent telephone bill / electricity bill / property tax receipt (not older than 2 months) / Voter’s ID Card / Aadhar Card / Passport of Individual / Proprietor / Partners Bank passbook or latest account statement duly attested by Bank Officials / Domicile Certificate / Certificate issued by Govt. Authority / Local Panchayat / Municipality etc.",
+    "Applicant’s recent coloured Photograph (2 copies) not older than 6 months.",
+    "Quotation of Machinery / other items to be purchased.",
+    "Name of supplier / details of machinery / price of machinery and / or items to be purchased.",
+    "Proof of Identity / Address of the Business Enterprise – Copies of relevant Licences / Registration Certificates / Other Documents pertaining to the ownership, identity of address of business unit, if any.",
+    "For Kishore, Tarun and Tarun Plus Loan",
+    "Proof of Identity - Self attested copy of Voter’s ID card / Driving License / PAN Card / Aadhar Card/Passport.",
+    "Proof of Residence - Recent telephone bill, electricity bill, property tax receipt (not older than 2 months), Voter’s ID card, Aadhar Card &amp; Passport of Proprietor/Partners/Directors.",
+    "Proof of Identity/Address of the Business Enterprise -Copies of relevant licenses/registration certificates/other documents pertaining to the ownership, identity and address of business unit.",
+    "Applicant should not be defaulter in any Bank/Financial institution.",
+    "Statement of accounts (for the last six months), from the existing banker, if any.",
+    "Last two years balance sheets of the units along with income tax/sales tax return etc. (Applicable for all cases from Rs.2 Lacs and above).",
+    "Projected balance sheets for one year in case of working capital limits and for the period of the loan in case of term loan (Applicable for all cases from Rs.2 Lacs and above).",
+    "1. Sales achieved during the current financial year up to the date of submission of application.",
+    "1. Project report (for the proposed project) containing details of technical & economic viability.",
+    "1. Memorandum and Articles of Association of the company/Partnership Deed of Partners etc.",
+    "1. In absence of third party guarantee, Asset & Liability statement from the borrower including Directors & Partners may be sought to know the net-worth.",
+    "## For Shishu Loan",
+    "1. Proof of Identity – Self- attested copy of Voter’s ID Card / Driving Licence / PAN Card / Aadhaar Card / Passport / Photo IDs issued by Govt. authority etc.",
+    "2. Proof of Residence: Recent telephone bill / electricity bill / property tax receipt (not older than 2 months) / Voter’s ID Card / Aadhar Card / Passport of Individual / Proprietor / Partners Bank passbook or latest account statement duly attested by Bank Officials / Domicile Certificate / Certificate issued by Govt. Authority / Local Panchayat / Municipality etc. Applicant’s recent coloured Photograph (2 copies) not older than 6 months. Quotation of Machinery / other items to be purchased. Name of supplier / details of machinery / price of machinery and / or items to be purchased. Proof of Identity / Address of the Business Enterprise – Copies of relevant Licences / Registration Certificates / Other Documents pertaining to the ownership, identity of address of business unit, if any.",
+    "## For Kishore, Tarun and Tarun Plus Loan",
+    "1. Proof of Identity - Self attested copy of Voter’s ID card / Driving License / PAN Card / Aadhar Card/Passport. Proof of Residence - Recent telephone bill, electricity bill, property tax receipt (not older than 2 months), Voter’s ID card, Aadhar Card & Passport of Proprietor/Partners/Directors. Applicant’s recent coloured Photograph (2 copies) not older than 6 months. Proof of Identity/Address of the Business Enterprise -Copies of relevant licenses/registration certificates/other documents pertaining to the ownership, identity and address of business unit. Applicant should not be defaulter in any Bank/Financial institution.",
+    "2. Statement of accounts (for the last six months), from the existing banker, if any. Last two years balance sheets of the units along with income tax/sales tax return etc. (Applicable for all cases from Rs.2 Lacs and above). Projected balance sheets for one year in case of working capital limits and for the period of the loan in case of term loan (Applicable for all cases from Rs.2 Lacs and above).",
+    "3. Sales achieved during the current financial year up to the date of submission of application.",
+    "4. Project report (for the proposed project) containing details of technical & economic viability.",
+    "5. Memorandum and Articles of Association of the company/Partnership Deed of Partners etc.",
+    "6. In absence of third party guarantee, Asset & Liability statement from the borrower including Directors & Partners may be sought to know the net-worth."
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/pmmy",
+    "https://www.mudra.org.in/Default/DownloadFile/MudraLoan-SalientFeatures-English.pdf",
+    "https://www.mudra.org.in/FAQ"
+  ],
+  "last_verified": "2026-09-30",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "pmmy",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

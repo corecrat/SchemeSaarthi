@@ -1,0 +1,102 @@
+{
+  "slug": "nos-sc",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "Community",
+      "ForeignOffer",
+      "AuthorizedUni",
+      "MinPercentage",
+      "AnnualIncome",
+      "OtherSibling"
+    ],
+    "properties": {
+      "Community": {
+        "type": "boolean",
+        "title": "Do you belong to one of the following communities?",
+        "positive": "Yes",
+        "negative": "No",
+        "points": [
+          "Scheduled Caste",
+          "Denotified Nomadic and Semi Nomadic Tribe",
+          "Landless Agricultural Labourer",
+          "Traditional Artisan"
+        ]
+      },
+      "ForeignOffer": {
+        "type": "boolean",
+        "title": "Have you been admitted to or received an unconditional offer of admission for pursuing Masters / PhD course from a foreign university?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "AuthorizedUni": {
+        "type": "boolean",
+        "title": "Is the university accredited by the government/authorized body of that country?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "MinPercentage": {
+        "type": "boolean",
+        "title": "Have you secured at least 60% marks (or equivalent grade) in the qualifying examination?",
+        "positive": "Yes",
+        "negative": "No",
+        "points": [
+          "In case of PhD courses, the qualifying examination is Master’s Degree",
+          "In case of Master’s Degree, the qualifying examination is Bachelor's Degree"
+        ]
+      },
+      "AnnualIncome": {
+        "type": "boolean",
+        "title": "Is the total income of your family (from all sources) less than or equal to ₹ 8 lakh per annum?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "OtherSibling": {
+        "type": "boolean",
+        "title": "Have two of your siblings already availed this scholarship?",
+        "positive": "Yes",
+        "negative": "No"
+      }
+    }
+  },
+  "uiSchema": {
+    "Community": {
+      "ui:widget": "infoButton",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "ForeignOffer": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "AuthorizedUni": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "MinPercentage": {
+      "ui:widget": "infoButton",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "AnnualIncome": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "OtherSibling": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

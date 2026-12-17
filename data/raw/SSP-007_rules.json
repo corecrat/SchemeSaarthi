@@ -1,0 +1,72 @@
+{
+  "slug": "pmjjby",
+  "extraErrors": {
+    "age": {
+      "__errors": [
+        "should be less than 110"
+      ]
+    }
+  },
+  "schema": {
+    "type": "object",
+    "required": [
+      "IndianCitizen",
+      "Age",
+      "BankOrPostOfficeAccount",
+      "KYCDone"
+    ],
+    "properties": {
+      "IndianCitizen": {
+        "type": "boolean",
+        "title": "Are you a citizen of India?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "Age": {
+        "type": "boolean",
+        "title": "Are you in the age group of 18 years (completed) and 50 years (age nearer birthday)?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "BankOrPostOfficeAccount": {
+        "type": "boolean",
+        "title": "Do you hold an individual account in a participating bank / post office?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "KYCDone": {
+        "type": "boolean",
+        "title": "Has Aadhaar based KYC been done for the concerned bank account / post office account?",
+        "positive": "Yes",
+        "negative": "No"
+      }
+    }
+  },
+  "uiSchema": {
+    "IndianCitizen": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "BankOrPostOfficeAccount": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Age": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "KYCDone": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

@@ -1,0 +1,110 @@
+{
+  "_id": "6477b3a4380f8e12353c0d2d",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Aadhaar card"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Basic address proof"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Caste certificate"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "BPL ration card"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Date of birth of the girl"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Income certificate"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Bank account number"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Mobile number"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Passport-size photo"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Birth certificate or age certificate of the boy and the girl"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Self-attested declaration of non-payment of dowry"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": ""
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "\n1. Aadhaar card\n1. Basic address proof\n1. Caste certificate\n1. BPL ration card\n1. Date of birth of the girl\n1. Income certificate\n1. Bank account number\n1. Mobile number\n1. Passport-size photo\n1. Birth certificate or age certificate of the boy and the girl\n1. Self-attested declaration of non-payment of dowry\n\n<br>\n\n"
+  },
+  "schemeId": "6477a760481f59106a6694d9"
+}

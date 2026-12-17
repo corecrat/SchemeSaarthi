@@ -1,0 +1,157 @@
+{
+  "AFW-001": [
+    "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "pm-kisan",
+    "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)"
+  ],
+  "AFW-002": [
+    "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "pmfby",
+    "Pradhan Mantri Fasal Bima Yojna (PMFBY)"
+  ],
+  "ES-002": [
+    "Post-Matric Scholarship for SC Students",
+    "psss",
+    "Panchayat Secretariat Strengthening Scheme"
+  ],
+  "ES-003": [
+    "Post-Matric Scholarship for ST Students",
+    "psss",
+    "Panchayat Secretariat Strengthening Scheme"
+  ],
+  "ES-004": [
+    "Post-Matric Scholarship for OBC Students",
+    null,
+    ""
+  ],
+  "ES-019": [
+    "National Scholarship Portal (Umbrella)",
+    null,
+    ""
+  ],
+  "HW-001": [
+    "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (PM-JAY)",
+    null,
+    ""
+  ],
+  "ESD-001": [
+    "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+    null,
+    ""
+  ],
+  "ESD-008": [
+    "Prime Minister's Employment Generation Programme (PMEGP)",
+    "pmegp",
+    "Prime Minister's Employment Generation Programme"
+  ],
+  "BE-001": [
+    "Pradhan Mantri MUDRA Yojana (PMMY)",
+    "pmmy",
+    "Pradhan Mantri Mudra Yojana"
+  ],
+  "BE-015": [
+    "Stand-Up India Scheme",
+    null,
+    ""
+  ],
+  "HS-001": [
+    "Pradhan Mantri Awas Yojana - Gramin (PMAY-G)",
+    "pmay-g",
+    "Pradhan Mantri Awaas Yojana - Gramin"
+  ],
+  "HS-002": [
+    "Pradhan Mantri Awas Yojana - Urban 2.0 (PMAY-U)",
+    "pmay-u",
+    "Pradhan Mantri Awas Yojana - Urban"
+  ],
+  "WCD-010": [
+    "Integrated Child Development Services (ICDS)",
+    null,
+    ""
+  ],
+  "WCD-011": [
+    "Beti Bachao Beti Padhao",
+    null,
+    ""
+  ],
+  "WCD-012": [
+    "Sukanya Samriddhi Yojana",
+    null,
+    ""
+  ],
+  "SSP-001": [
+    "Atal Pension Yojana (APY)",
+    "apy",
+    "Atal Pension Yojana"
+  ],
+  "SSP-003": [
+    "National Social Assistance Programme (NSAP)",
+    null,
+    ""
+  ],
+  "SSP-007": [
+    "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+    "pmjjby",
+    "Pradhan Mantri Jeevan Jyoti Bima Yojana"
+  ],
+  "MW-002": [
+    "Post-Matric Scholarship for Minorities",
+    null,
+    ""
+  ],
+  "DW-006": [
+    "Unique Disability ID (UDID) Scheme",
+    "udid",
+    "Unique Disability Identity - DNH & DD"
+  ],
+  "FII-001": [
+    "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+    "pmjdy",
+    "Pradhan Mantri Jan Dhan Yojana"
+  ],
+  "SCW-004": [
+    "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+    null,
+    ""
+  ],
+  "WCD-014": [
+    "Mukhyamantri Kanya Utthan Yojana",
+    null,
+    ""
+  ],
+  "WCD-015": [
+    "UP Kanya Sumangala Yojana",
+    null,
+    ""
+  ],
+  "HW-015": [
+    "Mahatma Jyotirao Phule Jan Arogya Yojana",
+    null,
+    ""
+  ],
+  "WCD-018": [
+    "Mukhyamantri Majhi Ladki Bahin Yojana",
+    null,
+    ""
+  ],
+  "HW-016": [
+    "Mukhyamantri Chiranjeevi Swasthya Bima Yojana",
+    null,
+    ""
+  ],
+  "HW-017": [
+    "Tamil Nadu Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)",
+    "cmchis",
+    "Chief Minister's Comprehensive Health Insurance Scheme"
+  ],
+  "WCD-026": [
+    "Lakshmir Bhandar",
+    null,
+    ""
+  ],
+  "WCD-027": [
+    "Ladli Laxmi Yojana",
+    null,
+    ""
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "scheme_id": "HW-017",
+  "scheme_name": "Chief Minister's Comprehensive Health Insurance Scheme",
+  "level": "State",
+  "state": "Tamil Nadu",
+  "category": "Health & Wellness",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Tamil Nadu"
+    },
+    {
+      "field": "household_annual_income",
+      "operator": "<",
+      "value": 120000
+    },
+    {
+      "field": "individual_annual_income",
+      "operator": "<=",
+      "value": 72000
+    },
+    {
+      "field": "exclusion_criteria",
+      "operator": "none_of",
+      "value": [
+        "family_card",
+        "aadhar_card",
+        "income_certificate_issued_by_the_village_administrative_officer_vao_revenue",
+        "self-declaration_from_the_head_of_the_family"
+      ]
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you and your family members listed in the ration card?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you one of the following?"
+    }
+  ],
+  "eligibility_notes": "The Chief Minister’s Comprehensive Health Insurance Scheme is intended for the residents of Tamil Nadu who meet the specified eligibility criteria. To qualify for benefits under the scheme, the applicant's name must be present in the family card, and their family's annual income should be less than Rs.1,20,000/- per annum. This eligibility can be confirmed by producing necessary documents, such as the family card, Aadhar card, and income certificate issued by the VAO/Revenue Authorities, along with a self-declaration from the head of the family.\n\nUnder this scheme, the definition of family includes the eligible member, their legal spouse, their children, and their dependent parents. By ensuring that these individuals meet the necessary criteria, they can access the benefits of the scheme and receive quality healthcare services without financial burden.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you a resident of Tamil Nadu?\n- Is your family's annual income less than ₹1,20,000 per annum?\n- Is your individual income less than or equal to ₹72,000 per annum?\n- Do you possess the following documents?\n- Are you and your family members listed in the ration card?\n- Are you one of the following?",
+  "benefits": {
+    "type": "insurance_coverage",
+    "amount": "Rs. 5 lahk",
+    "disbursal": null,
+    "details": [
+      "1. Extensive Coverage for Medical Emergencies: The Chief Minister Comprehensive Health Insurance Scheme is designed to provide financial support to families who are not financially equipped to handle medical emergencies due to the high costs of healthcare treatments in India. The scheme offers access to high-end medical treatments without the worry of incurring a significant financial burdens.\n2. Large Network of Hospitals: One of the significant advantages of the Chief Minister Comprehensive He"
+    ]
+  },
+  "documents_required": [
+    "1. Income certificate from the Village Administrative Officer/Revenue authorities",
+    "2. Ration Card (both original and photocopy)",
+    "3. Self-declaration from the head of the family",
+    "4. Proof of identity",
+    "5. Address proof",
+    "6. Aadhar card",
+    "7. PAN card (optional)"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/cmchis"
+  ],
+  "last_verified": "2026-09-30",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "cmchis",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

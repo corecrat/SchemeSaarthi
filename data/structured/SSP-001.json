@@ -1,0 +1,91 @@
+{
+  "scheme_id": "SSP-001",
+  "scheme_name": "Atal Pension Yojana",
+  "level": "Central",
+  "state": null,
+  "category": "Social Security & Pension",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "citizenship",
+      "operator": "equals",
+      "value": true
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do you have your Aadhaar Card?"
+    },
+    {
+      "field": "age",
+      "operator": "between",
+      "value": [
+        18,
+        40
+      ]
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you already enrolled in any statutory social security scheme?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do you have a savings bank account/ post office savings bank account?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you an income-tax payer?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do you have an existing 'Atal Pension Yojana' account?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do you have an active mobile number?"
+    }
+  ],
+  "eligibility_notes": "Age of joining and contribution period\n\n1. The minimum age of joining APY is 18 years and maximum is 40 years.\n1. The age of exit and start of pension is 60 years.\n1. Subscriber contribution to APY shall be made through the facility of ‘auto-debit’ of the prescribed contribution amount from the savings bank account of the subscriber on monthly, quarterly or half-yearly basis.\n1. The subscribers are required to contribute the prescribed contribution amount from the age of joining APY till the age of  60 years.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you a citizen of India?\n- Do you have your Aadhaar Card?\n- Is your age between 18 and 40 years?\n- Are you already enrolled in any statutory social security scheme?\n- Do you have a savings bank account/ post office savings bank account?\n- Are you an income-tax payer?\n- Do you have an existing 'Atal Pension Yojana' account?\n- Do you have an active mobile number?",
+  "benefits": {
+    "type": "pension",
+    "amount": "Rs. 1000",
+    "disbursal": null,
+    "details": [
+      "Upon exit on attaining 60 years\nThe subscriber shall receive the following three benefits on attaining the age of 60:\n(i) Guaranteed minimum pension amount: Each subscriber under APY shall receive a  guaranteed minimum pension of Rs. 1000/- per month or Rs. 2000/- per month or Rs. 3000/- per month or Rs. 4000/- per month or Rs. 5000/- per month, after the age of 60 years until death.\n(ii) Guaranteed minimum pension amount to the spouse: After the subscriber’s demise, the spouse of the subscriber"
+    ]
+  },
+  "documents_required": [
+    "KYC details are fetched from active Bank/Post Office Savings account."
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/apy",
+    "https://jansuraksha.gov.in/Files/APY/ENGLISH/APY.pdf",
+    "https://www.npscra.nsdl.co.in/nsdl/scheme-details/APY_Subscribers_Contribution_Chart_1.pdf"
+  ],
+  "last_verified": "2026-10-03",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "apy",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

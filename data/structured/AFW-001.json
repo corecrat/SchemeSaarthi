@@ -1,0 +1,100 @@
+{
+  "scheme_id": "AFW-001",
+  "scheme_name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+  "level": "Central",
+  "state": null,
+  "category": "Agriculture & Farmer Welfare",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "citizenship",
+      "operator": "equals",
+      "value": true
+    },
+    {
+      "field": "occupation",
+      "operator": "equals",
+      "value": "farmer"
+    },
+    {
+      "field": "land_ownership",
+      "operator": "equals",
+      "value": true
+    },
+    {
+      "field": "is_institutional_landholder",
+      "operator": "equals",
+      "value": false
+    },
+    {
+      "field": "holds_constitutional_or_elected_post",
+      "operator": "equals",
+      "value": false
+    },
+    {
+      "field": "is_govt_employee_or_pensioner",
+      "operator": "equals",
+      "value": false
+    },
+    {
+      "field": "monthly_pension_amount",
+      "operator": "<",
+      "value": 10000
+    },
+    {
+      "field": "is_income_tax_payer",
+      "operator": "equals",
+      "value": false
+    },
+    {
+      "field": "is_registered_professional",
+      "operator": "equals",
+      "value": false
+    },
+    {
+      "field": "is_nri",
+      "operator": "equals",
+      "value": false
+    }
+  ],
+  "eligibility_notes": "- All landholding farmers&39; families, which have cultivable land holding in their names are eligible to get benefit under the scheme.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you an Indian Citizen?\n- Are you a family member of a landholder farmers' family?\n- Does your family holds a cultivable land in India?\n- Does one of your family member holds an institutional land in India?\n- Is one of your family member a Former or Present Minister / State Minister / Member of Lok Sabha / Rajya Sabha / State Legislative Assembly / State Legislative Council / Mayor of Municipal Corporation / Chairperson of District Panchayat / Holder of a constitutional post?\n- Is one of your family member a Serving or Retired Officer / Employee of Central / State Govt. Ministry / Office / Dept. and their field unit, Central or State PSE and Attached Office / Autonomous Institution under Govt. or regular employee of the Local Body (Excluding Multi Tasking Staff / Class IV / Group D employees)?\n- Is one of your family member a Superannuated / Retired Pensioners with monthly pension of ₹10,000/- or more (Excluding Multi Tasking Staff / Class IV / Group D employees)?\n- Is one of your family member a person who paid Income Tax in the last assessment year?\n- Is one of your family member a professional like Doctor, Engineer, Lawyer, Chartered Accountant, and Architect registered with professional bodies and carrying out profession by undertaking practices?\n- Is one of your family member a Non-resident Indian (in terms of the provisions of the Income Tax Act, 1961)?",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹6,000",
+    "disbursal": null,
+    "details": [
+      "- Financial Assistance: An amount of ₹6,000/- per year in 3 equal installments of ₹2,000/- every four months is provided to each eligible family."
+    ]
+  },
+  "documents_required": [
+    "1. Aadhaar Card.",
+    "1. Landholding papers.",
+    "1. Savings Bank Account.",
+    "2. Landholding papers.",
+    "3. Savings Bank Account."
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://web.umang.gov.in/web_new/department?url=kisansuvidha_new&dept_id=196&dept_name=Kisan%20Suvidha",
+    "steps": [
+      "UMANG: https://web.umang.gov.in/web_new/department?url=kisansuvidha_new&dept_id=196&dept_name=Kisan%20Suvidha"
+    ]
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/pm-kisan",
+    "https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines(English).pdf",
+    "https://pmkisan.gov.in/Documents/Note-on-Modes-and-processes-of-ekyc-13th-Nov-English.pdf",
+    "https://pmkisan.gov.in/RegistrationFormupdated.aspx",
+    "https://www.pmkisan.gov.in/KnowYour_Registration.aspx"
+  ],
+  "last_verified": "2026-09-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "pm-kisan",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

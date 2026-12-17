@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SchemeSaarthi AI — Jan Seva Mode | Find Your Welfare Schemes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Public+Sans:wght@500;600;700;800&family=Noto+Sans+Devanagari:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="bg-sage min-h-screen text-navy antialiased jan-seva-mode">
+
+  <!-- Top Navigation Bar (minimal: brand + language only) -->
+  <header class="header-nav">
+    <div class="nav-container">
+      <div class="nav-left">
+        <div class="brand-logo">
+          <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+            <path d="M2 12h20"></path>
+          </svg>
+          <div class="brand-text">
+            <div class="brand-title">SchemeSaarthi <span class="badge-ai">AI</span></div>
+            <div class="brand-sub">Government Scheme Discovery &amp; Rule Engine</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-right">
+        <span id="jan-seva-badge" class="jan-seva-badge" title="Citizen Simple Mode">🙏 Citizen Simple Mode</span>
+        <!-- Multi-Language Selector Dropdown -->
+        <div class="lang-selector-wrapper">
+          <svg class="lang-globe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+          <select id="global-lang-select" class="lang-select" aria-label="Select Interface Language">
+            <option value="en" selected>English</option>
+            <option value="hi">हिंदी</option>
+            <option value="hinglish">Hinglish</option>
+            <option value="ta">தமிழ்</option>
+            <option value="bn">বাংলা</option>
+            <option value="te">తెలుగు</option>
+            <option value="mr">मराठी</option>
+            <option value="gu">ગુજરાતી</option>
+            <option value="pa">ਪੰਜਾਬੀ</option>
+            <option value="kn">ಕನ್ನಡ</option>
+            <option value="ml">മലയാളം</option>
+            <option value="or">ଓଡ଼ିଆ</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-body">
+
+    <!-- Hero Section (welcoming, no technical counters) -->
+    <section class="hero-section hero-simple">
+      <div class="hero-content">
+        <div class="hero-tagline">
+          <span class="civic-emblem">🤝</span> Independent Public Welfare Project
+        </div>
+        <h1 class="hero-heading">Find the support you're entitled to.</h1>
+        <p class="hero-subheadline">First-ever AI-native system to address all Indian government schemes baseline for your real life.</p>
+
+        <!-- Simple 3-step helper strip -->
+        <ol class="sahayak-steps" aria-label="How it works">
+          <li><span class="sahayak-step-icon">🗣️</span><span id="sahayak-step-1">Tell us about yourself</span></li>
+          <li><span class="sahayak-step-icon">📋</span><span id="sahayak-step-2">See schemes you qualify for</span></li>
+          <li><span class="sahayak-step-icon">🚀</span><span id="sahayak-step-3">Apply on the official portal</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Section 1: Conversational Intake -->
+    <section class="section-container" id="profile-section">
+      <div class="section-header-block">
+        <span class="section-step" id="step-1-badge">Step 1</span>
+        <h2 class="section-title">Your story, in your words.</h2>
+        <p class="section-desc">Speak or type in any Indian language. The engine extracts your age, state, income, land, and occupation instantly.</p>
+      </div>
+
+      <!-- Quick Persona Pills -->
+      <div class="persona-pills-bar">
+        <span class="persona-prompt-label">Try sample citizens:</span>
+        <div class="persona-pills-group">
+          <button type="button" class="persona-pill" data-persona="farmer">
+            <span class="persona-icon">🌾</span>
+            <span class="persona-title">UP Small Farmer</span>
+            <span class="persona-meta">(35y, ₹90k, 2 acres)</span>
+          </button>
+          <button type="button" class="persona-pill" data-persona="student">
+            <span class="persona-icon">🎓</span>
+            <span class="persona-title">TN Student</span>
+            <span class="persona-meta">(20y, ₹80k, female college student)</span>
+          </button>
+          <button type="button" class="persona-pill" data-persona="artisan">
+            <span class="persona-icon">🧵</span>
+            <span class="persona-title">Bengal Artisan</span>
+            <span class="persona-meta">(42y, ₹60k)</span>
+          </button>
+          <button type="button" class="persona-pill" data-persona="rural_woman">
+            <span class="persona-icon">👩</span>
+            <span class="persona-title">Maharashtra Rural Woman</span>
+            <span class="persona-meta">(28y, ₹45k)</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="chat-card chat-card-wide">
+        <div id="chat-thread-container" class="chat-thread-container">
+          <div class="chat-bubble bot-bubble" id="initial-bot-bubble">
+            <div class="bot-avatar">🏛️</div>
+            <div class="bubble-content">
+              <strong id="bot-greeting-title">Namaste, I can help you find the right schemes.</strong>
+              <p id="bot-greeting-sub">Tell me a little about yourself: your age, the state you live in, what you do for work or studies, and your household income.</p>
+            </div>
+          </div>
+
+          <div id="user-chat-bubble" class="chat-bubble user-bubble hidden">
+            <div class="bubble-content" id="user-bubble-text"></div>
+            <div class="user-avatar">👤</div>
+          </div>
+        </div>
+
+        <!-- Friendly "what we understood" summary (replaces raw JSON inspector) -->
+        <div id="profile-summary-box" class="profile-summary hidden" aria-live="polite">
+          <div class="profile-summary-title" id="profile-summary-title">✔️ What we understood:</div>
+          <div id="profile-summary-chips" class="profile-summary-chips"></div>
+        </div>
+
+        <!-- Clarification Questions Box (Rendered dynamically when missing fields detected) -->
+        <div id="clarification-box" class="clarification-card hidden">
+          <div class="clarification-title">💡 Complete your profile for 100% rule accuracy:</div>
+          <div id="clarification-chips" class="clarification-chips"></div>
+        </div>
+
+        <div class="input-form-container">
+          <div class="input-wrapper">
+            <textarea id="citizen-story-input" class="story-textarea" placeholder="Type or click the microphone to describe yourself in English, Hindi, Hinglish, Tamil, etc..." rows="3"></textarea>
+
+            <div class="input-actions-bar">
+              <!-- Web Speech API Mic Button -->
+              <button type="button" id="mic-toggle-btn" class="mic-btn" title="Click to speak (Web Speech API)">
+                <svg class="mic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="22"></line></svg>
+                <span id="mic-label">Voice</span>
+              </button>
+            </div>
+          </div>
+          <div id="voice-recording-status" class="voice-status hidden">
+            <span class="pulse-red"></span> <span id="voice-status-text">Listening... Speak naturally in your language. Click mic again when finished.</span>
+          </div>
+        </div>
+
+        <!-- Primary 1-click action -->
+        <button type="button" id="know-schemes-btn" class="btn btn-know-schemes">
+          <span class="btn-know-icon">🔍</span>
+          <span class="btn-know-text" id="know-schemes-label">Know Your Schemes</span>
+        </button>
+        <div id="intake-progress" class="intake-progress hidden" aria-live="polite">
+          <span class="spinner spinner-sm"></span>
+          <span id="intake-progress-text">Understanding your details...</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Eligible Scheme Cards (revealed automatically after 1-click flow) -->
+    <section class="section-container hidden" id="recommendations-section">
+      <div class="section-header-block">
+        <span class="section-step" id="step-2-badge">Step 2</span>
+        <h2 class="section-title">Built around your life.</h2>
+        <p class="section-desc">Hybrid deterministic rule engine + semantic ranking surfaces the exact schemes you qualify for with granular explainability.</p>
+      </div>
+
+      <!-- Category Filters & Sorting Row -->
+      <div class="recs-controls-row">
+        <div class="category-filters-bar" id="category-filter-container">
+          <button type="button" class="cat-pill active" data-category="all">All Schemes</button>
+          <button type="button" class="cat-pill" data-category="Agriculture">Agriculture &amp; Rural</button>
+          <button type="button" class="cat-pill" data-category="Education">Education &amp; Learning</button>
+          <button type="button" class="cat-pill" data-category="Social Security">Social Security &amp; Pension</button>
+          <button type="button" class="cat-pill" data-category="Financial">Financial &amp; Insurance</button>
+          <button type="button" class="cat-pill" data-category="Health">Health &amp; Wellness</button>
+          <button type="button" class="cat-pill" data-category="Women">Women &amp; Child</button>
+          <button type="button" class="cat-pill" data-category="Employment">Employment &amp; Skills</button>
+        </div>
+
+        <div class="sorting-wrapper">
+          <label for="recs-sort-select" class="sort-label">Sort by:</label>
+          <select id="recs-sort-select" class="sort-select" aria-label="Sort Recommendations">
+            <option value="score-desc" selected>Highest Match %</option>
+            <option value="passed-desc">Most Passed Rules</option>
+            <option value="name-asc">Scheme Name (A–Z)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Empty State Placeholder -->
+      <div id="recs-empty-state" class="empty-state-box hidden">
+        <div class="empty-icon">📋</div>
+        <h3 class="empty-title">No recommendations yet</h3>
+        <p class="empty-desc">Type a short description or pick a persona to see live results evaluated against 381 active rules.</p>
+        <button type="button" class="btn btn-outline" onclick="document.getElementById('profile-section').scrollIntoView({behavior: 'smooth'})">
+          Go to Step 1 &amp; Pick a Persona
+        </button>
+      </div>
+
+      <!-- Loading State -->
+      <div id="recs-loading-state" class="loading-state-box hidden">
+        <div class="spinner"></div>
+        <p class="loading-text" id="recs-loading-text">Evaluating 381 eligibility rules and scoring semantic relevance...</p>
+      </div>
+
+      <!-- Dynamic Recommendations Grid -->
+      <div id="recs-grid" class="cards-grid jan-cards-grid hidden"></div>
+
+      <!-- Optional: schemes the citizen likely does not qualify for -->
+      <div id="ineligible-toggle-row" class="ineligible-toggle-row hidden">
+        <button type="button" id="ineligible-toggle-btn" class="btn btn-outline btn-sm"></button>
+      </div>
+    </section>
+
+    <!-- Section 3: Scheme Comparison Matrix (revealed from the floating compare bar) -->
+    <section class="section-container hidden" id="compare-section">
+      <div class="section-header-block section-header-with-close">
+        <div>
+          <span class="section-step" id="step-3-badge">Step 3</span>
+          <h2 class="section-title">Scheme Comparison Matrix</h2>
+          <p class="section-desc">Compare up to 5 schemes side-by-side on eligibility rules, benefits, documentation, and application process.</p>
+        </div>
+        <button type="button" id="close-compare-btn" class="icon-close-btn" aria-label="Close comparison">×</button>
+      </div>
+
+      <div class="compare-toolbar">
+        <div class="compare-actions-bar">
+          <button type="button" id="export-csv-btn" class="btn btn-secondary" disabled>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            <span>Export CSV</span>
+          </button>
+          <button type="button" id="print-compare-btn" class="btn btn-secondary" disabled>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+            <span>Print</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="compare-loading" class="loading-state-box hidden">
+        <div class="spinner"></div>
+        <p class="loading-text" id="compare-loading-text">Preparing comparison...</p>
+      </div>
+
+      <!-- Comparison Output Container -->
+      <div id="compare-table-wrapper" class="table-responsive hidden">
+        <table id="compare-table" class="comparison-table">
+          <thead id="compare-thead"></thead>
+          <tbody id="compare-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Floating / Sticky Comparison Bar -->
+  <div id="compare-float-bar" class="compare-float-bar hidden" role="region" aria-label="Selected schemes for comparison">
+    <div class="compare-float-inner">
+      <div class="compare-float-left">
+        <span class="compare-float-count"><strong id="compare-count">0</strong>/5 <span id="compare-selected-label">selected</span></span>
+        <div id="chips-list" class="chips-container"></div>
+      </div>
+      <div class="compare-float-actions">
+        <button type="button" id="clear-compare-btn" class="btn btn-text-danger">Clear</button>
+        <button type="button" id="execute-compare-btn" class="btn btn-teal btn-compare-launch" disabled>
+          <span>⚖️ <span id="compare-launch-label">Compare Selected Schemes</span></span>
+        </button>
+      </div>
+    </div>
+    <div id="compare-float-hint" class="compare-float-hint">Select at least 2 schemes</div>
+  </div>
+
+  <!-- In-App Scheme Detail Modal ("Know More") -->
+  <div id="scheme-modal" class="scheme-modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-scheme-title">
+    <div class="scheme-modal-backdrop" data-close-modal></div>
+    <div class="scheme-modal-panel" role="document">
+      <div class="scheme-modal-header">
+        <div class="modal-header-text">
+          <div class="modal-badges">
+            <span class="badge-id" id="modal-scheme-id">[ID]</span>
+            <span class="badge-cat" id="modal-scheme-category">Category</span>
+          </div>
+          <h2 id="modal-scheme-title" class="modal-scheme-title">Scheme Name</h2>
+          <div class="modal-authority" id="modal-scheme-authority">Central Government</div>
+        </div>
+        <button type="button" class="icon-close-btn" data-close-modal aria-label="Close details">×</button>
+      </div>
+
+      <div class="scheme-modal-body" id="scheme-modal-body">
+        <!-- Eligibility status banner -->
+        <div id="modal-status-banner" class="modal-status-banner"></div>
+
+        <!-- Benefits -->
+        <section class="modal-section">
+          <h3 class="modal-section-title" id="modal-benefits-heading">💰 Benefits</h3>
+          <div class="modal-benefit-hero">
+            <div class="modal-benefit-amount" id="modal-benefit-amount">—</div>
+            <div class="modal-benefit-type" id="modal-benefit-type"></div>
+          </div>
+          <ul id="modal-benefit-details" class="modal-list"></ul>
+        </section>
+
+        <!-- Eligibility audit -->
+        <section class="modal-section">
+          <h3 class="modal-section-title" id="modal-elig-heading">✅ Eligibility Check</h3>
+          <p class="modal-section-sub" id="modal-eligibility-summary"></p>
+          <div id="modal-eligibility-table" class="modal-eligibility-table">
+            <div class="modal-loading-line">Checking eligibility...</div>
+          </div>
+        </section>
+
+        <!-- Documents -->
+        <section class="modal-section">
+          <h3 class="modal-section-title" id="modal-docs-heading">📄 Documents Required</h3>
+          <ul id="modal-documents" class="doc-checklist"></ul>
+        </section>
+
+        <!-- How to apply -->
+        <section class="modal-section">
+          <h3 class="modal-section-title" id="modal-how-heading">📝 How to Apply</h3>
+          <div class="modal-app-mode" id="modal-app-mode"></div>
+          <ol id="modal-app-steps" class="modal-steps"></ol>
+        </section>
+
+        <!-- Embedded Document Q&A -->
+        <section class="modal-section modal-qa-section" id="qa-section">
+          <h3 class="modal-section-title" id="modal-qa-heading">💬 Ask about this scheme</h3>
+          <div class="quick-questions-row">
+            <span class="quick-questions-label">Quick Questions:</span>
+            <div class="quick-questions-pills">
+              <button type="button" class="qq-pill" data-question="What is the benefit amount?">What is the benefit amount?</button>
+              <button type="button" class="qq-pill" data-question="What documents are required?">What documents are required?</button>
+              <button type="button" class="qq-pill" data-question="How to apply?">How to apply?</button>
+            </div>
+          </div>
+
+          <div class="qa-input-row">
+            <input type="text" id="qa-question-input" class="qa-input" placeholder="Type any specific question about this scheme's eligibility, funds, or process..." />
+            <button type="button" id="qa-submit-btn" class="btn btn-teal">
+              <span>Ask Document</span>
+            </button>
+          </div>
+
+          <div id="qa-result-box" class="qa-result-wrapper hidden" aria-live="polite">
+            <div id="qa-guardrail-banner" class="guardrail-alert hidden">
+              <div class="alert-icon">🛡️</div>
+              <div class="alert-content">
+                <strong class="alert-heading" id="qa-guardrail-heading">Not found in official documents</strong>
+                <p id="qa-guardrail-text" class="alert-text"></p>
+              </div>
+            </div>
+            <div class="qa-answer-card">
+              <div class="qa-answer-body">
+                <div class="answer-label">Official Answer:</div>
+                <div id="qa-answer-text" class="answer-prose"></div>
+              </div>
+              <div class="qa-citations-section">
+                <div class="citations-header" id="citations-toggle-btn" role="button" tabindex="0">
+                  <span><span id="citations-header-label">Official sources</span> (<span id="citations-count">0</span>)</span>
+                  <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </div>
+                <div id="citations-list" class="citations-content hidden"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Sticky Apply Now footer -->
+      <div class="scheme-modal-footer">
+        <button type="button" id="modal-apply-btn" class="btn btn-apply-now">
+          🚀 <span id="modal-apply-label">Apply Now</span>
+        </button>
+        <p class="apply-disclaimer" id="modal-apply-disclaimer">
+          This will redirect you to the official government portal
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- First-Visit Welcome & Language Selection Popup -->
+  <div id="first-visit-lang-modal" class="lang-welcome-modal hidden" role="dialog" aria-modal="true" aria-labelledby="welcome-modal-heading">
+    <div class="lang-welcome-backdrop"></div>
+    <div class="lang-welcome-panel" role="document">
+      <div class="lang-welcome-header">
+        <div class="lang-welcome-badge">🇮🇳 SchemeSaarthi AI</div>
+        <h2 id="welcome-modal-heading" class="lang-welcome-title">🙏 Welcome to SchemeSaarthi AI / SchemeSaarthi AI में आपका स्वागत है</h2>
+        <p class="lang-welcome-sub-en">Find the government welfare support you are entitled to. Please select your preferred language to begin.</p>
+        <p class="lang-welcome-sub-hi">सरकार की योजनाओं को अपनी भाषा में आसानी से खोजें। कृपया अपनी भाषा चुनें।</p>
+      </div>
+
+      <div class="lang-welcome-grid" role="group" aria-label="Choose your preferred language">
+        <button type="button" class="lang-option-btn" data-lang="en">
+          <span class="lang-native">English</span>
+        </button>
+        <button type="button" class="lang-option-btn" data-lang="hi">
+          <span class="lang-native">हिंदी</span>
+        </button>
+        <button type="button" class="lang-option-btn" data-lang="ta">
+          <span class="lang-native">தமிழ்</span>
+        </button>
+        <button type="button" class="lang-option-btn" data-lang="bn">
+          <span class="lang-native">বাংলা</span>
+        </button>
+        <button type="button" class="lang-option-btn" data-lang="te">
+          <span class="lang-native">తెలుగు</span>
+        </button>
+        <button type="button" class="lang-option-btn" data-lang="mr">
+          <span class="lang-native">मराठी</span>
+        </button>
+        <button type="button" class="lang-option-btn" data-lang="gu">
+          <span class="lang-native">ગુજરાતી</span>
+        </button>
+        <button type="button" class="lang-option-btn" data-lang="pa">
+          <span class="lang-native">ਪੰਜਾਬੀ</span>
+        </button>
+        <button type="button" class="lang-option-btn" data-lang="kn">
+          <span class="lang-native">ಕನ್ನಡ</span>
+        </button>
+        <button type="button" class="lang-option-btn" data-lang="ml">
+          <span class="lang-native">മലയാളം</span>
+        </button>
+        <button type="button" class="lang-option-btn" data-lang="or">
+          <span class="lang-native">ଓଡ଼ିଆ</span>
+        </button>
+        <button type="button" class="lang-option-btn" data-lang="hinglish">
+          <span class="lang-native">Hinglish</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal footer with tucked-away technical telemetry -->
+  <footer class="footer-nav">
+    <div class="footer-container">
+      <div class="footer-left">
+        <strong id="footer-brand-line">SchemeSaarthi AI — Independent Civic Welfare Discovery Project</strong>
+        <div class="footer-disclaimer" id="footer-disclaimer">
+          Disclaimer: This is an open-source citizen assistance tool and not an official government portal. Please cross-verify details with official ministry websites.
+        </div>
+      </div>
+      <details class="footer-tech">
+        <summary>
+          <span id="live-status-pill" class="status-pill status-loading"><span class="status-dot"></span><span id="live-status-text">CONNECTING...</span></span>
+          <span id="footer-tech-summary">Technical details</span>
+        </summary>
+        <div class="footer-tech-body">
+          <span><strong id="telemetry-schemes">114</strong> Schemes</span>
+          <span><strong id="telemetry-rules">381</strong> Rules</span>
+          <span><strong id="hero-chunks-val">342</strong> Vector Chunks</span>
+          <span id="endpoint-ping-msg" class="footer-tech-ping">Probing /health...</span>
+          <span class="footer-tech-stack">Deterministic Rule Engine • FAISS Semantic Search • Multi-Lingual Extraction</span>
+        </div>
+      </details>
+    </div>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

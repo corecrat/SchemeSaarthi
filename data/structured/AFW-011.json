@@ -1,0 +1,69 @@
+{
+  "scheme_id": "AFW-011",
+  "scheme_name": "Sub-mission On Agriculture Mechanization",
+  "level": "Central",
+  "state": null,
+  "category": "Agriculture & Farmer Welfare",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you a native of India?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you considered financially weak?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you received any subsidy benefits from other central schemes earlier?"
+    }
+  ],
+  "eligibility_notes": "- All landholding farmers' families, Self Help Groups (SHGs), User Groups, Cooperative Societies, Farmer Producer Organizations (FPOs) and Entrepreneurs\n- The farmer must be a native of India.\n- Women farmers can also take advantage of this scheme. They will be given priority in this scheme.\n- The benefit of this scheme will be given by the central government to those farmers who are financially weak.\n- The benefit of this scheme will be given to those farmers who have not taken the benefit of subsidy from any other central scheme earlier.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you a native of India?\n- Are you considered financially weak?\n- Have you received any subsidy benefits from other central schemes earlier?",
+  "benefits": {
+    "type": "subsidy",
+    "amount": null,
+    "disbursal": null,
+    "details": [
+      "The stated objectives of the SMAM scheme are as follows.\n\n- The main objective of this scheme is to provide agricultural machinery to poor and economically weak farmers and this subsidy is given by the government.\n\n- Enhancing the reach of farm mechanization to small & marginal farmers and to the regions where farm power availability is low.\n- Promoting ‘Custom Hiring Centres’ to mitigate the adverse economies of scale caused due to small landholding and the high cost of individual ownership.\n- "
+    ]
+  },
+  "documents_required": [
+    "For farmers",
+    "1. Aadhar card - To identify the beneficiary.",
+    "2. Passport size photo of Farmer.",
+    "3. Record of Right(RoR) of land to upload while adding land details.",
+    "4. Copy of first page of the bank pass book on which the details of the beneficiary are given.",
+    "5. Copy of any ID Proof(Aadhar Card / Driving Lisence / VoterID Card / PAN Card / Passport).",
+    "6. Copy of Caste Category Certificate in case of SC / ST / OBC.",
+    "7. Do not fill the wrong information. On filing false information the benefits may be denied.",
+    "Note",
+    "Farmer while registering in DBT portal has to select correct District, Sub-District, Block, and Village from the drop down list. The name of farmer should be as per Aadhaar card. The farmer category (SC/ST/General), farmer type (Small/Marginal/Large) and Gender (Male/Female) should be correctly furnished otherwise the application will be debarred at the time of physical verification. This is the responsibility of farmer to furnish the correct details for availing subsidy."
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/smam",
+    "https://agrimachinery.nic.in/Files/Guidelines/SMAMGiudeline2020-21.pdf",
+    "https://agrimachinery.nic.in/"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "smam",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

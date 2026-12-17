@@ -1,0 +1,227 @@
+{
+  "slug": "mmlby",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areYou"
+    ],
+    "properties": {
+      "areYou": {
+        "type": "string",
+        "title": "Are you a female?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "doYouBelong": {
+        "oneOf": []
+      },
+      "areYouAn": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouAn": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "doYouBelong": {
+                "type": "string",
+                "title": "Do you belong to the following category",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": [
+                  "Married Woman",
+                  "Widowed ",
+                  "Divorced Woman ",
+                  "Abandoned and Destitute Woman ",
+                  "One Unmarried Woman in the family "
+                ]
+              }
+            },
+            "required": [
+              "doYouBelong"
+            ]
+          }
+        ]
+      },
+      "isYour": {
+        "oneOf": [
+          {
+            "properties": {
+              "isYour": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "areYouAn": {
+                "type": "string",
+                "title": "Are you an outsourced employee, voluntary worker, or contract worker with income up to ₹2,50,000/-?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouAn"
+            ]
+          }
+        ]
+      },
+      "doYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "doYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isYour": {
+                "type": "string",
+                "title": "Is your family's annual income more than ₹2,50,000/-?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isYour"
+            ]
+          }
+        ]
+      },
+      "areYouBetween": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouBetween": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "doYou": {
+                "type": "string",
+                "title": "Do you have a bank account linked to Aadhaar?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "doYou"
+            ]
+          }
+        ]
+      },
+      "areYouA": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouA": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYouBetween": {
+                "type": "string",
+                "title": "Are you between 21 and 65 years of age?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouBetween"
+            ]
+          }
+        ]
+      },
+      "areYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYouA": {
+                "type": "string",
+                "title": "Are you a resident of Maharashtra state?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouA"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouA": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouBetween": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "doYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isYour": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouAn": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "doYouBelong": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

@@ -1,0 +1,160 @@
+{
+  "_id": "644b9c8d2ebf43a9a315912a",
+  "en": {
+    "documents_required": [
+      {
+        "type": "align_justify",
+        "children": [
+          {
+            "type": "block_quote",
+            "children": [
+              {
+                "text": "General Documents:",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "type": "ol_list",
+            "children": [
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Ration Card"
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Extract from Birth Register."
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Extract from School Certificate."
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Voter’s List."
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Identity card issued by reputed employer/Government Department."
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Unique Identification Card( Aadhar Card)."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "block_quote",
+        "children": [
+          {
+            "text": "For Death Claim:",
+            "bold": true
+          }
+        ]
+      },
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Original death certificate along with a copy duly attested."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "block_quote",
+        "children": [
+          {
+            "text": "Fo Accident Claim:",
+            "bold": true
+          }
+        ]
+      },
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Copy of FIR"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Post Mortem Report"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Police Inquest Report"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Police Conclusion Report / Final Report of Police."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": ""
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": ""
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "&gt; **General Documents:**\n\n\n   1. Ration Card\n   1. Extract from Birth Register.\n   1. Extract from School Certificate.\n   1. Voter’s List.\n   1. Identity card issued by reputed employer/Government Department.\n   1. Unique Identification Card( Aadhar Card).\n\n> **For Death Claim:**\n\n\n1. Original death certificate along with a copy duly attested.\n\n> **Fo Accident Claim:**\n\n\n1. Copy of FIR\n1. Post Mortem Report\n1. Police Inquest Report\n1. Police Conclusion Report / Final Report of Police.\n\n<br>\n\n<br>\n\n"
+  },
+  "schemeId": "644b9a556862564dfd910da2"
+}

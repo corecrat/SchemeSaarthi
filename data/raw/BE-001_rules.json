@@ -1,0 +1,105 @@
+{
+  "slug": "pmmy",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "IndianCitizen",
+      "LoanPurpose",
+      "CreditNeed",
+      "Default",
+      "Activity"
+    ],
+    "properties": {
+      "IndianCitizen": {
+        "type": "boolean",
+        "title": "Are you an Indian Citizen?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "LoanPurpose": {
+        "type": "boolean",
+        "title": "Do you seek loan for one of the following purposes?",
+        "positive": "Yes",
+        "negative": "No",
+        "points": [
+          "Business loan for Vendors, Traders, Shopkeepers and other Service Sector activities",
+          "Working capital loan through MUDRA Cards",
+          "Equipment Finance for Micro Units",
+          "Transport Vehicle loans – for commercial use only",
+          "Loans for agri-allied non-farm income generating activities, e.g. pisciculture. bee keeping, poultry farming, etc.",
+          "Tractors, tillers as well as two wheelers used for commercial purposes only"
+        ]
+      },
+      "CreditNeed": {
+        "type": "boolean",
+        "title": "Is the credit needed less than ₹10,00,000?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "Default": {
+        "type": "boolean",
+        "title": "Are you under default to a Bank or to a Financial Institution?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "Activity": {
+        "type": "boolean",
+        "title": "Is the activity one of the following?",
+        "positive": "Yes",
+        "negative": "No",
+        "points": [
+          "$%Transport Vehicle%$",
+          "$%Community, Social & Personal Service Activities%$",
+          "$%Food Products Sector%$",
+          "$%Textile Products Sector / Activity%$",
+          "$%Business loans for Traders and Shopkeepers%$",
+          "$%Equipment Finance Scheme for Micro Units%$",
+          "$%Activities allied to agriculture%$"
+        ],
+        "pointHoverData": [
+          "Purchase of transport vehicles for transportation of goods and passengers such as auto rickshaws, small goods transport vehicles, 3 wheelers, e-rickshaws, taxis, etc. Tractors/Tractor Trolleys/Power Tillers used only for commercial purposes are also eligible for assistance under PMMY. Two Wheelers used for commercial purposes are also eligible for coverage under PMMY",
+          "Salons, beauty parlours, gymnasium, boutiques, tailoring shops, dry cleaning, cycle and motorcycle repair shops, DTP and Photocopying Facilities, Medicine Shops, Courier Agents, etc.",
+          "Activities such as papad making, achaar making, jam/jelly making, agricultural produce preservation at rural level, sweet shops, small service food stalls and day to day catering / canteen services, cold chain vehicles, cold storages, ice making units, ice cream making units, biscuit, bread and bun making, etc.",
+          "Handloom, powerloom, khadi activity, chikan work, zari and zardozi work, traditional embroidery and hand work, traditional dyeing and printing, apparel design, knitting, cotton ginning, computerized embroidery, stitching and other textile non garment products such as bags, vehicle accessories, furnishing accessories, etc.",
+          "Financial support for on lending to individuals for running their shops / trading & business activities / service enterprises and non-farm income generating activities with beneficiary loan size of up to  10 lakh per enterprise / borrower",
+          "Setting up micro enterprises by purchasing necessary machinery / equipments with per beneficiary loan size of upto  10 lakh",
+          "Activities allied to agriculture, e.g. pisciculture, bee keeping, poultry, livestock-rearing, grading, sorting, aggregation agro industries, diary, fishery, agri-clinics and agribusiness centres, food & agro-processing, etc.(excluding crop loans, land improvement such as canal, irrigation and wells) and services supporting these, which promote livelihood or are income generating"
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "IndianCitizen": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "LoanPurpose": {
+      "ui:widget": "infoButton",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "CreditNeed": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Default": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Activity": {
+      "ui:widget": "infoButton",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

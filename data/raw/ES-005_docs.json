@@ -1,0 +1,77 @@
+{
+  "_id": "6388768e2299309630188205",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Aadhaar Number"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Caste Certificate"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Parent’s Annual Income Certificate (issued by the competent authority)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Passport-size Photograph and Signature"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Mark-sheet of Masters Degree"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Declaration/Certificate from Head of Department/Institution or University/College"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Proof of Physical Disability (if required)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Bank Details"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "schemeId": "638865ee199bd78d6f47ce36"
+}

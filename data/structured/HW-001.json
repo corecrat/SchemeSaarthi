@@ -1,0 +1,117 @@
+{
+  "scheme_id": "HW-001",
+  "scheme_name": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana",
+  "level": "Central",
+  "state": null,
+  "category": "Health & Wellness",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "branch_field": "area_of_residence",
+      "branches": {
+        "rural": [
+          {
+            "field": "auto_inclusion_criteria",
+            "operator": "in_any",
+            "value": [
+              "households_without_shelter",
+              "destitute_living_on_alms",
+              "manual_scavenger_families",
+              "primitive_tribal_groups",
+              "legally_released_bonded_labour"
+            ]
+          },
+          {
+            "field": "deprivation_criteria",
+            "operator": "in_any",
+            "value": [
+              "one_room_kucha_walls_roof",
+              "no_adult_member_16_to_59",
+              "no_adult_male_member_16_to_59",
+              "disabled_member_no_able_bodied_adult",
+              "sc_st_households",
+              "landless_manual_casual_labour"
+            ]
+          }
+        ],
+        "urban": [
+          {
+            "field": "occupation",
+            "operator": "in_any",
+            "value": [
+              "ragpicker",
+              "beggar",
+              "domestic_worker",
+              "street_vendor_cobbler_hawker",
+              "construction_worker_plumber_mason",
+              "sweeper_sanitation_worker_mali",
+              "home_based_worker_artisan_tailor",
+              "transport_worker_driver_conductor",
+              "shop_worker_assistant_peon",
+              "electrician_mechanic_assembler",
+              "washerman_chowkidar"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "field": "exclusion_criteria",
+      "operator": "none_of",
+      "value": [
+        "owns_motorized_vehicle_or_fishing_boat",
+        "owns_mechanized_farming_equipment",
+        "kisan_credit_card_limit_above_50k",
+        "employed_by_government",
+        "govt_managed_non_agricultural_enterprise_employee",
+        "monthly_income_above_10000",
+        "owns_refrigerator_or_landline",
+        "pucca_house_or_solidly_built",
+        "owns_5_acres_or_more_agricultural_land"
+      ]
+    }
+  ],
+  "eligibility_notes": "> Rural Beneficiaries\n\nOut of the total seven deprivation criteria for rural areas, PM-JAY covered all such families who fall into at least one of the following six deprivation criteria and automatic inclusion(Destitute/ living on alms, manual scavenger households, primitive tribal group, legally released bonded labour) criteria:\n\n1. Only one room with kucha walls and kucha roof\n1. No adult member between ages 16 to 59\n1. Households with no adult male member between ages 16 to 59\n1. Disabled member and no able-bodied adult member\n1. SC/ST households\n1. Landless households deriving a major part of their income from manual casual labour\n\n- Automatically includedHouseholds without shelter\n\n1. Destitute/ living on alms,\n1. Manual scavenger families,\n1. Primitive tribal groups,\n1. Legally released bonded labour.\n\n> Urban Beneficiaries\n\nFor urban areas, the following 11 occupational categories of workers are eligible for the scheme:\n\n1. Ragpicker\n1. Beggar\n1. Domestic worker\n1. Street vendor/ Cobbler/hawker / other service provider working on streets\n1. Construction worker/ Plumber/ Mason/ Labour/ Painter/ Welder/ Security guard/ Coolie and other head-load worker\n1. Sweeper/ Sanitation worker/ Mali\n1. Home-based worker/ Artisan/ Handicrafts worker/ Tailor\n1. Transport worker/ Driver/ Conductor/ Helper to drivers and conductors/ Cart puller/ Rickshaw puller\n1. Shop worker/ Assistant/ Peon in small establishment/ Helper/Delivery assistant / Attendant/ Waiter\n1. Electrician/ Mechanic/ Assembler/ Repair worker\n1. Washer-man/ Chowkidar\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Please Select Your Area of Residence\n- Does Your Household Qualify for at Least One of the Following Five Parameters?\n- Is Your Occupation One of the Following?\n- Do you meet any one of the following criteria?\n- Does Your Household Qualify for at Least One of the Following Parameters?",
+  "benefits": {
+    "type": "insurance_coverage",
+    "amount": "₹5,00,000",
+    "disbursal": null,
+    "details": [
+      "> Financial Health Insurance Cover:\n\n- Annual Hospitalization Coverage: Cashless coverage up to ₹5,00,000/- per family per year.- Comprehensive Treatment Costs: Covers consultation, medicines, diagnostics, surgery, ICU, implants, accommodation, and food.- Pre and Post Hospitalization Support: Covers 3 days pre-hospitalization and 15 days post-hospitalization expenses.- Treatment Complication Coverage: Covers complications arising during treatment.\n> Coverage Features:\n\n- Pre-Existing Disease Cov"
+    ]
+  },
+  "documents_required": [
+    "1.\tAge & Identity Proof (Aadhaar Card / PAN Card).",
+    "2.\tProof of Address.",
+    "3.\tContact details (Mobile, e-mail).",
+    "4.\tCaste Certificate.",
+    "5.\tIncome Certificate.",
+    "6.\tDocument Proof of the Current Status of the Family (Joint or Nuclear).",
+    "7. Aadhaar Card."
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://web.umang.gov.in/web_new/department?url=ndhm%2Fservice%2F401287&dept_id=386&dept_name=Create%20ABHA%20Number&fromService=true",
+    "steps": [
+      "UMANG: https://web.umang.gov.in/web_new/department?url=ndhm%2Fservice%2F401287&dept_id=386&dept_name=Create%20ABHA%20Number&fromService=true"
+    ]
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/ab-pmjay",
+    "https://www.pmjay.gov.in/about/pmjay",
+    "https://sha.uk.gov.in//ScannedDocs/WebSite/Uploads/BIS/beneficiary-identification-guidelineson-6-5-19.pdf",
+    "https://pmjay.gov.in/sites/default/files/2020-05/NHA-Guidelines-for-Special-Cases-vFinal_0.pdf",
+    "https://www.pmjay.gov.in/sites/default/files/2018-07/GuidelinesonClaimSettlement_0.pdf",
+    "https://web.umang.gov.in/landing/department/pradhan-mantri-jan-arogya-yojana.html"
+  ],
+  "last_verified": "2026-09-30",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "ab-pmjay",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

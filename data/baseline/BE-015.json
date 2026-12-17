@@ -1,0 +1,105 @@
+{
+  "scheme_id": "BE-015",
+  "scheme_name": "Stand-Up India",
+  "level": "Central",
+  "state": null,
+  "category": "Business & Entrepreneurship",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "citizenship",
+      "operator": "equals",
+      "value": true
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 18
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you an SC/ST and/or Woman Entrepreneur?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Is your project a greenfield project?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "(In case of non-individual enterprises) Do you hold at least 51% of the shareholding and controlling stake?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you in default to any bank/financial institution?"
+    }
+  ],
+  "eligibility_notes": "- Finance is  provided for Greenfield Enterprises.\n- If the applicant is a male, he must be from SC / ST category.\n- The age of the applicant must be at least 18 years.\n- The applicant must not be in default to any bank/financial institution.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you an Indian Citizen?\n- Are you above 18 years in age?\n- Are you an SC/ST and/or Woman Entrepreneur?\n- Is your project a greenfield project?\n- (In case of non-individual enterprises) Do you hold at least 51% of the shareholding and controlling stake?\n- Are you in default to any bank/financial institution?",
+  "benefits": {
+    "type": "loan",
+    "amount": "₹10 Lakh",
+    "disbursal": null,
+    "details": [
+      "1. Facilitation of composite loan (inclusive of term loan and working capital) between ₹10 Lakhs and ₹100 Lakhs. Rupay debit card to be issued for convenience of the borrower.\n1. The web portal by SIDBI provides hand-holding support through a network of agencies engaged in training, skill development, mentoring, project report preparation, application filling, work shed / utility support services, subsidy schemes etc."
+    ]
+  },
+  "documents_required": [
+    "1. Proof of Identity: Voter’s ID Card / Passport / Driving License / PAN Card / Signature identification from present bankers of proprietor, partner of director ( if a company)",
+    "1. Proof of Residence: Recent telephone bills, electricity bill, property tax receipt /Passport / voter’s ID Card of Proprietor, partner of Director (if a company)",
+    "1. Proof of Business Address",
+    "1. Proof that the applicant is not a defaulter in any Bank / Financial Institution",
+    "1. Memorandum and articles of association of the Company / Partnership Deed of partners etc.",
+    "1. Assets and liabilities statement of promoters and guarantors along with latest income tax returns.",
+    "1. Rent Agreement (if business premises on rent) and clearance from pollution control board if applicable.",
+    "1. SSI / MSME registration (if applicable)",
+    "1. Projected balance sheets for the next two years in case of working capital limits and for the period of the loan in case of term loan.",
+    "1. Photocopies of lease deeds/ title deeds of all the properties being offered as primary and collateral securities.",
+    "1. Documents to establish whether the applicant belongs to SC/ST Category, wherever applicable.",
+    "1. Certificate of incorporation from ROC to establish whether majority stake holding in the company is in the hands of a person who belongs to SC/ST/Woman category.",
+    "For cases with exposure above ₹ 25 Lakhs:",
+    "1. Profile of the unit (includes names of promoters, other directors in the company, the activity being undertaken addresses of all offices and plants, shareholding pattern etc.",
+    "1. Last three years balance sheets of the Associate / Group Companies (if any).",
+    "1. Project report (for the proposed project if term funding is required) containing details of the machinery to be acquired, from whom to be acquired, price, names of suppliers, financial details like capacity of machines, capacity of utilization assumed, production, sales, projected profit and loss and balance sheets for the tenor of the loan, the details of labour, staff to be hired, basis of assumption of such financial details etc.",
+    "1. Manufacturing process if applicable, major profile of executives in the company, any tie-ups, details about raw material used and their suppliers, details about the buyers, details about major-competitors and the company’s strength and weaknesses as compared to their competitors etc.",
+    "2. Proof of Residence: Recent telephone bills, electricity bill, property tax receipt /Passport / voter’s ID Card of Proprietor, partner of Director (if a company)",
+    "3. Proof of Business Address",
+    "4. Proof that the applicant is not a defaulter in any Bank / Financial Institution",
+    "5. Memorandum and articles of association of the Company / Partnership Deed of partners etc.",
+    "6. Assets and liabilities statement of promoters and guarantors along with latest income tax returns.",
+    "7. Rent Agreement (if business premises on rent) and clearance from pollution control board if applicable.",
+    "8. SSI / MSME registration (if applicable)",
+    "9. Projected balance sheets for the next two years in case of working capital limits and for the period of the loan in case of term loan.",
+    "10. Photocopies of lease deeds/ title deeds of all the properties being offered as primary and collateral securities.",
+    "11. Documents to establish whether the applicant belongs to SC/ST Category, wherever applicable.",
+    "12. Certificate of incorporation from ROC to establish whether majority stake holding in the company is in the hands of a person who belongs to SC/ST/Woman category.",
+    "2. Last three years balance sheets of the Associate / Group Companies (if any).",
+    "3. Project report (for the proposed project if term funding is required) containing details of the machinery to be acquired, from whom to be acquired, price, names of suppliers, financial details like capacity of machines, capacity of utilization assumed, production, sales, projected profit and loss and balance sheets for the tenor of the loan, the details of labour, staff to be hired, basis of assumption of such financial details etc.",
+    "4. Manufacturing process if applicable, major profile of executives in the company, any tie-ups, details about raw material used and their suppliers, details about the buyers, details about major-competitors and the company’s strength and weaknesses as compared to their competitors etc."
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/sui",
+    "https://www.udyami.org.in/storage/schemes/file/t4CQkv4D2TsdhI3MK8KqFSnYPw6RTBBsmh7p449D.pdf"
+  ],
+  "last_verified": "2026-10-03",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "sui",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

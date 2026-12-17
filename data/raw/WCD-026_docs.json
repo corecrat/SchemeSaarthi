@@ -1,0 +1,86 @@
+{
+  "_id": "63ff4550a7e500b531791bfe",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Swasthyasathi Card"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Aadhaar Card"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "SC/ST Certificate, if applicable"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Bank Account Details: Self-attested photocopy of the page of the bank book which provides details of the account holder's name, account no., bank address, IFS Code and MICR No. The bank account should be a single bank account in name of the eligible adult female member only."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Colored passport-size photograph of the applicant."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Self-declaration duly signed by the applicant to the effect:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "          a)  That she is a resident of West Bengal"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "          b)  That she does not earn any monthly remuneration/pension from any regular job of State Government, Statutory Bodies, Government Undertakings, Panchayats, Municipal Corporations/ Municipalities, Local Bodies, Government aided Educational Institutions, etc."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "          c)  Information furnished by her in the application form is true"
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "\n1. Swasthyasathi Card\n1. Aadhaar Card\n1. SC/ST Certificate, if applicable\n1. Bank Account Details: Self-attested photocopy of the page of the bank book which provides details of the account holder&#39;s name, account no., bank address, IFS Code and MICR No. The bank account should be a single bank account in name of the eligible adult female member only.\n1. Colored passport-size photograph of the applicant.\n1. Self-declaration duly signed by the applicant to the effect:\n\n          a)  That she is a resident of West Bengal\n          b)  That she does not earn any monthly remuneration/pension from any regular job of State Government, Statutory Bodies, Government Undertakings, Panchayats, Municipal Corporations/ Municipalities, Local Bodies, Government aided Educational Institutions, etc.\n          c)  Information furnished by her in the application form is true\n"
+  },
+  "schemeId": "63ff44d0ab7525d0161aa2f3"
+}

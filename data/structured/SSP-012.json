@@ -1,0 +1,54 @@
+{
+  "scheme_id": "SSP-012",
+  "scheme_name": "Saat Nischay Yojana (Umbrella)",
+  "level": "State",
+  "state": "Bihar",
+  "category": "Social Security & Pension",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Bihar"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 18
+    }
+  ],
+  "eligibility_notes": "Comprehensive multi-sectoral governance and welfare initiative across Bihar for youth skill, women empowerment, and rural development.\n\nEligibility Criteria:\n- state = Bihar\n- age >= 18",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": null,
+    "details": [
+      "Includes student credit card, skill training, rural piped water, and electricity."
+    ]
+  },
+  "documents_required": [
+    "Aadhaar Card",
+    "Residence Certificate"
+  ],
+  "application": {
+    "mode": "both",
+    "portal": "https://state.bihar.gov.in/",
+    "steps": [
+      "Apply via official portal: https://state.bihar.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://state.bihar.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://state.bihar.gov.in/"
+    ]
+  }
+}

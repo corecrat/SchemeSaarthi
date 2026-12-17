@@ -1,0 +1,59 @@
+{
+  "slug": "ignoaps",
+  "extraErrors": {
+    "age": {
+      "__errors": [
+        "should be less than 110"
+      ]
+    }
+  },
+  "schema": {
+    "type": "object",
+    "required": [
+      "Gender",
+      "Age",
+      "BPL"
+    ],
+    "properties": {
+      "Gender": {
+        "type": "boolean",
+        "title": "Are you one of the following- ‘Male’ or ‘Female’",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "Age": {
+        "type": "boolean",
+        "title": "Is your age 60  or Above?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "BPL": {
+        "type": "boolean",
+        "title": "Do you belong to BPL family?",
+        "positive": "Yes",
+        "negative": "No"
+      }
+    }
+  },
+  "uiSchema": {
+    "Gender": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Age": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "BPL": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

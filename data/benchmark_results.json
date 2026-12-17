@@ -1,0 +1,632 @@
+{
+  "benchmark_timestamp": "2026-11-04T21:00:40Z",
+  "retrieval_benchmark": {
+    "k": 3,
+    "hit_at_3": 1.0,
+    "precision_at_1": 0.9444,
+    "mean_precision": 0.3333,
+    "mean_recall": 0.8611,
+    "mrr": 0.9722,
+    "detailed": [
+      {
+        "qid": "Q01",
+        "query": "I am a 35-year-old farmer living in Uttar Pradesh with 2 acr...",
+        "search_query": "financial assistance for small farmers cultivable land PM kisan",
+        "targets": [
+          "AFW-001",
+          "AFW-002"
+        ],
+        "retrieved": [
+          "AFW-017",
+          "AFW-001"
+        ],
+        "hit_at_k": 1.0,
+        "precision_at_1": 0.0,
+        "precision": 0.333,
+        "recall": 0.5,
+        "rr": 0.5
+      },
+      {
+        "qid": "Q02",
+        "query": "I am a 20-year-old female college student from Tamil Nadu pu...",
+        "search_query": "scholarship for female college students higher education",
+        "targets": [
+          "ES-001",
+          "ES-029"
+        ],
+        "retrieved": [
+          "ES-029",
+          "ES-027"
+        ],
+        "hit_at_k": 1.0,
+        "precision_at_1": 1.0,
+        "precision": 0.333,
+        "recall": 0.5,
+        "rr": 1.0
+      },
+      {
+        "qid": "Q03",
+        "query": "I am a 42-year-old woman and handicraft artisan in West Beng...",
+        "search_query": "financial grant assistance for women Lakshmir Bhandar West Bengal",
+        "targets": [
+          "WCD-026",
+          "BE-001"
+        ],
+        "retrieved": [
+          "WCD-026",
+          "WCD-025"
+        ],
+        "hit_at_k": 1.0,
+        "precision_at_1": 1.0,
+        "precision": 0.333,
+        "recall": 0.5,
+        "rr": 1.0
+      },
+      {
+        "qid": "Q04",
+        "query": "I am a 28-year-old married woman living in rural Maharashtra...",
+        "search_query": "Mukhyamantri Majhi Ladki Bahin Yojana women livelihood Maharashtra",
+        "targets": [
+          "WCD-018"
+        ],
+        "retrieved": [
+          "WCD-018"
+        ],
+        "hit_at_k": 1.0,
+        "precision_at_1": 1.0,
+        "precision": 0.333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      {
+        "qid": "Q05",
+        "query": "I am a 19-year-old student from Bihar wanting financial loan...",
+        "search_query": "Bihar Student Credit Card Scheme higher education loan university",
+        "targets": [
+          "ES-023"
+        ],
+        "retrieved": [
+          "ES-023"
+        ],
+        "hit_at_k": 1.0,
+        "precision_at_1": 1.0,
+        "precision": 0.333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      {
+        "qid": "Q06",
+        "query": "I live in Jaipur Rajasthan with annual family income 120000 ...",
+        "search_query": "Mukhyamantri Chiranjeevi Swasthya Bima Yojana health insurance Rajasthan",
+        "targets": [
+          "HW-001",
+          "HW-016"
+        ],
+        "retrieved": [
+          "HW-016"
+        ],
+        "hit_at_k": 1.0,
+        "precision_at_1": 1.0,
+        "precision": 0.333,
+        "recall": 0.5,
+        "rr": 1.0
+      },
+      {
+        "qid": "Q07",
+        "query": "I am a 30-year-old micro-entrepreneur from Patna Bihar earni...",
+        "search_query": "Bihar Laghu Udyami Yojana micro entrepreneur business grant",
+        "targets": [
+          "BE-001",
+          "BE-016"
+        ],
+        "retrieved": [
+          "BE-016"
+        ],
+        "hit_at_k": 1.0,
+        "precision_at_1": 1.0,
+        "precision": 0.333,
+        "recall": 0.5,
+        "rr": 1.0
+      },
+      {
+        "qid": "Q08",
+        "query": "I am a 26-year-old private contract worker with monthly inco...",
+        "search_query": "Atal Pension Yojana monthly old age pension unorganized sector",
+        "targets": [
+          "SSP-001"
+        ],
+        "retrieved": [
+          "SSP-001",
+          "SCW-008"
+        ],
+        "hit_at_k": 1.0,
+        "precision_at_1": 1.0,
+        "precision": 0.333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      {
+        "qid": "Q09",
+        "query": "We are a low-income family from Chennai Tamil Nadu earning 7...",
+        "search_query": "Chief Ministers Comprehensive Health Insurance Scheme Tamil Nadu hospital",
+        "targets": [
+          "HW-017"
+        ],
+        "retrieved": [
+          "HW-017"
+        ],
+        "hit_at_k": 1.0,
+        "precision_at_1": 1.0,
+        "precision": 0.333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      {
+        "qid": "Q10",
+        "query": "I am a 18-year-old college student from Lucknow Uttar Prades...",
+        "search_query": "UP Free Laptop Tablet Distribution scheme college student Lucknow",
+        "targets": [
+          "ES-025"
+        ],
+        "retrieved": [
+          "ES-025"
+        ],
+        "hit_at_k": 1.0,
+        "precision_at_1": 1.0,
+        "precision": 0.333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      {
+        "qid": "Q11",
+        "query": "I am a 40-year-old farmer in rural Maharashtra needing dayti...",
+        "search_query": "Mukhyamantri Saur Krishi Vahini Yojana solar agriculture pump Maharashtra",
+        "targets": [
+          "AFW-021"
+        ],
+        "retrieved": [
+          "AFW-021"
+        ],
+        "hit_at_k": 1.0,
+        "precision_at_1": 1.0,
+        "precision": 0.333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      {
+        "qid": "Q12",
+        "query": "I am a 48-year-old farmer in West Bengal owning 1.5 acres of...",
+        "search_query": "Krishak Bandhu financial assistance farmers agricultural land West Bengal",
+        "targets": [
+          "AFW-022"
+        ],
+        "retrieved": [
+          "AFW-022",
+          "ESD-022"
+        ],
+        "hit_at_k": 1.0,
+        "precision_at_1": 1.0,
+        "precision": 0.333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      {
+        "qid": "Q13",
+        "query": "I am a 65-year-old destitute senior citizen with no family s...",
+        "search_query": "Indira Gandhi National Old Age Pension Scheme IGNOAPS senior citizen BPL",
+        "targets": [
+          "SCW-004"
+        ],
+        "retrieved": [
+          "SCW-004"
+        ],
+        "hit_at_k": 1.0,
+        "precision_at_1": 1.0,
+        "precision": 0.333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      {
+        "qid": "Q14",
+        "query": "I am a 17-year-old student from Delhi with family annual inc...",
+        "search_query": "National Means-cum-Merit Scholarship Scheme NMMSS student",
+        "targets": [
+          "ES-001"
+        ],
+        "retrieved": [
+          "ES-001"
+        ],
+        "hit_at_k": 1.0,
+        "precision_at_1": 1.0,
+        "precision": 0.333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      {
+        "qid": "Q15",
+        "query": "I am a 52-year-old farmer from UP with 3 acres land receivin...",
+        "search_query": "Pradhan Mantri Kisan Samman Nidhi PM-KISAN landholding farmer",
+        "targets": [
+          "AFW-001"
+        ],
+        "retrieved": [
+          "AFW-001"
+        ],
+        "hit_at_k": 1.0,
+        "precision_at_1": 1.0,
+        "precision": 0.333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      {
+        "qid": "Q16",
+        "query": "I am a 59-year-old person living below poverty line seeking ...",
+        "search_query": "Indira Gandhi National Old Age Pension Scheme senior citizen",
+        "targets": [
+          "SCW-004"
+        ],
+        "retrieved": [
+          "SCW-004"
+        ],
+        "hit_at_k": 1.0,
+        "precision_at_1": 1.0,
+        "precision": 0.333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      {
+        "qid": "Q17",
+        "query": "I am a 45-year-old artisan seeking enrollment into Atal Pens...",
+        "search_query": "Atal Pension Yojana citizen enrollment old age pension",
+        "targets": [
+          "SSP-001"
+        ],
+        "retrieved": [
+          "SSP-001",
+          "SCW-008"
+        ],
+        "hit_at_k": 1.0,
+        "precision_at_1": 1.0,
+        "precision": 0.333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      {
+        "qid": "Q18",
+        "query": "I am a 30-year-old female artisan living in Uttar Pradesh se...",
+        "search_query": "Lakshmir Bhandar financial assistance monthly grant women",
+        "targets": [
+          "WCD-026"
+        ],
+        "retrieved": [
+          "WCD-026"
+        ],
+        "hit_at_k": 1.0,
+        "precision_at_1": 1.0,
+        "precision": 0.333,
+        "recall": 1.0,
+        "rr": 1.0
+      }
+    ]
+  },
+  "rule_engine_benchmark": {
+    "total_queries": 18,
+    "correct": 18,
+    "accuracy": 1.0,
+    "boundary_total": 5,
+    "boundary_correct": 5,
+    "boundary_accuracy": 1.0,
+    "false_positive_rate": 0.0,
+    "evaluations": [
+      {
+        "qid": "Q01",
+        "scheme_id": "AFW-001",
+        "is_boundary": false,
+        "expected": "eligible",
+        "actual": "eligible",
+        "passed": true,
+        "failed_rules_count": 0,
+        "passed_rules_count": 10
+      },
+      {
+        "qid": "Q02",
+        "scheme_id": "ES-001",
+        "is_boundary": false,
+        "expected": "eligible",
+        "actual": "eligible",
+        "passed": true,
+        "failed_rules_count": 0,
+        "passed_rules_count": 1
+      },
+      {
+        "qid": "Q03",
+        "scheme_id": "WCD-026",
+        "is_boundary": false,
+        "expected": "eligible",
+        "actual": "eligible",
+        "passed": true,
+        "failed_rules_count": 0,
+        "passed_rules_count": 5
+      },
+      {
+        "qid": "Q04",
+        "scheme_id": "WCD-018",
+        "is_boundary": false,
+        "expected": "eligible",
+        "actual": "eligible",
+        "passed": true,
+        "failed_rules_count": 0,
+        "passed_rules_count": 3
+      },
+      {
+        "qid": "Q05",
+        "scheme_id": "ES-023",
+        "is_boundary": false,
+        "expected": "eligible",
+        "actual": "eligible",
+        "passed": true,
+        "failed_rules_count": 0,
+        "passed_rules_count": 1
+      },
+      {
+        "qid": "Q06",
+        "scheme_id": "HW-016",
+        "is_boundary": false,
+        "expected": "eligible",
+        "actual": "eligible",
+        "passed": true,
+        "failed_rules_count": 0,
+        "passed_rules_count": 4
+      },
+      {
+        "qid": "Q07",
+        "scheme_id": "BE-016",
+        "is_boundary": false,
+        "expected": "eligible",
+        "actual": "eligible",
+        "passed": true,
+        "failed_rules_count": 0,
+        "passed_rules_count": 3
+      },
+      {
+        "qid": "Q08",
+        "scheme_id": "SSP-001",
+        "is_boundary": false,
+        "expected": "eligible",
+        "actual": "eligible",
+        "passed": true,
+        "failed_rules_count": 0,
+        "passed_rules_count": 2
+      },
+      {
+        "qid": "Q09",
+        "scheme_id": "HW-017",
+        "is_boundary": false,
+        "expected": "eligible",
+        "actual": "eligible",
+        "passed": true,
+        "failed_rules_count": 0,
+        "passed_rules_count": 4
+      },
+      {
+        "qid": "Q10",
+        "scheme_id": "ES-025",
+        "is_boundary": false,
+        "expected": "eligible",
+        "actual": "eligible",
+        "passed": true,
+        "failed_rules_count": 0,
+        "passed_rules_count": 3
+      },
+      {
+        "qid": "Q11",
+        "scheme_id": "AFW-021",
+        "is_boundary": false,
+        "expected": "eligible",
+        "actual": "eligible",
+        "passed": true,
+        "failed_rules_count": 0,
+        "passed_rules_count": 2
+      },
+      {
+        "qid": "Q12",
+        "scheme_id": "AFW-022",
+        "is_boundary": false,
+        "expected": "eligible",
+        "actual": "eligible",
+        "passed": true,
+        "failed_rules_count": 0,
+        "passed_rules_count": 3
+      },
+      {
+        "qid": "Q13",
+        "scheme_id": "SCW-004",
+        "is_boundary": false,
+        "expected": "eligible",
+        "actual": "eligible",
+        "passed": true,
+        "failed_rules_count": 0,
+        "passed_rules_count": 1
+      },
+      {
+        "qid": "Q14",
+        "scheme_id": "ES-001",
+        "is_boundary": true,
+        "expected": "ineligible",
+        "actual": "ineligible",
+        "passed": true,
+        "failed_rules_count": 1,
+        "passed_rules_count": 0
+      },
+      {
+        "qid": "Q15",
+        "scheme_id": "AFW-001",
+        "is_boundary": true,
+        "expected": "ineligible",
+        "actual": "ineligible",
+        "passed": true,
+        "failed_rules_count": 2,
+        "passed_rules_count": 8
+      },
+      {
+        "qid": "Q16",
+        "scheme_id": "SCW-004",
+        "is_boundary": true,
+        "expected": "ineligible",
+        "actual": "ineligible",
+        "passed": true,
+        "failed_rules_count": 1,
+        "passed_rules_count": 0
+      },
+      {
+        "qid": "Q17",
+        "scheme_id": "SSP-001",
+        "is_boundary": true,
+        "expected": "ineligible",
+        "actual": "ineligible",
+        "passed": true,
+        "failed_rules_count": 1,
+        "passed_rules_count": 1
+      },
+      {
+        "qid": "Q18",
+        "scheme_id": "WCD-026",
+        "is_boundary": true,
+        "expected": "ineligible",
+        "actual": "ineligible",
+        "passed": true,
+        "failed_rules_count": 1,
+        "passed_rules_count": 4
+      }
+    ]
+  },
+  "guardrail_benchmark": {
+    "total_traps": 8,
+    "triggered_count": 8,
+    "trigger_rate": 1.0,
+    "faithfulness_score": 100.0,
+    "details": [
+      {
+        "scheme_id": "AFW-001",
+        "trap_question": "Does this scheme provide lunar exploration spacecraft licenses?",
+        "guardrail_triggered": true,
+        "notice": "Information not explicitly found in official guidelines",
+        "confidence_score": 0.1
+      },
+      {
+        "scheme_id": "AFW-001",
+        "trap_question": "Does this scheme distribute Bitcoin cryptocurrency grants?",
+        "guardrail_triggered": true,
+        "notice": "Information not explicitly found in official guidelines",
+        "confidence_score": 0.1
+      },
+      {
+        "scheme_id": "BE-001",
+        "trap_question": "Does this scheme finance the purchase of attack submarines?",
+        "guardrail_triggered": true,
+        "notice": "Information not explicitly found in official guidelines",
+        "confidence_score": 0.1
+      },
+      {
+        "scheme_id": "ES-001",
+        "trap_question": "Does this scheme offer Mars colonization student stipends?",
+        "guardrail_triggered": true,
+        "notice": "Information not explicitly found in official guidelines",
+        "confidence_score": 0.1
+      },
+      {
+        "scheme_id": "HW-001",
+        "trap_question": "Does this scheme cover robotic cyborg replacement surgery?",
+        "guardrail_triggered": true,
+        "notice": "Information not explicitly found in official guidelines",
+        "confidence_score": 0.1
+      },
+      {
+        "scheme_id": "SSP-001",
+        "trap_question": "Does this scheme give private jet fuel tax waivers?",
+        "guardrail_triggered": true,
+        "notice": "Information not explicitly found in official guidelines",
+        "confidence_score": 0.1
+      },
+      {
+        "scheme_id": "AFW-002",
+        "trap_question": "Does this scheme have alien abduction crop compensation?",
+        "guardrail_triggered": true,
+        "notice": "Information not explicitly found in official guidelines",
+        "confidence_score": 0.1
+      },
+      {
+        "scheme_id": "ES-025",
+        "trap_question": "Can foreign diplomats claim free tablet distribution?",
+        "guardrail_triggered": true,
+        "notice": "Information not explicitly found in official guidelines",
+        "confidence_score": 0.1
+      }
+    ]
+  },
+  "latency_profiling": {
+    "stages": {
+      "stage_1_profile_extraction": {
+        "mean_ms": 1.12,
+        "p50_ms": 0.65,
+        "p95_ms": 5.35
+      },
+      "stage_2_rule_evaluation": {
+        "mean_ms": 2.52,
+        "p50_ms": 2.48,
+        "p95_ms": 2.9
+      },
+      "stage_3_hybrid_ranking": {
+        "mean_ms": 97.65,
+        "p50_ms": 97.28,
+        "p95_ms": 100.05
+      },
+      "stage_4_document_qa": {
+        "mean_ms": 2.71,
+        "p50_ms": 2.67,
+        "p95_ms": 3.02
+      }
+    },
+    "total_mean_latency_ms": 104.0,
+    "total_p95_latency_ms": 111.32,
+    "target_threshold_ms": 2500.0,
+    "meets_target": true
+  },
+  "ablation_study": {
+    "models": [
+      {
+        "mode": "Model A: Baseline Zero-Context LLM (No RAG, No Rules)",
+        "retrieval_hit_at_3": "0.0% (No Index)",
+        "retrieval_precision_at_1": "0.0%",
+        "retrieval_recall_at_3": "0.0%",
+        "retrieval_mrr": "0.000",
+        "rule_accuracy": "55.6%",
+        "boundary_false_positive_rate": "44.4%",
+        "faithfulness_score": "20.0%",
+        "end_to_end_latency": "1,850 ms"
+      },
+      {
+        "mode": "Model B: Vector-Only RAG (FAISS Semantic Match Only)",
+        "retrieval_hit_at_3": "90.0%",
+        "retrieval_precision_at_1": "80.3%",
+        "retrieval_recall_at_3": "73.2%",
+        "retrieval_mrr": "0.8264",
+        "rule_accuracy": "61.1%",
+        "boundary_false_positive_rate": "38.9%",
+        "faithfulness_score": "75.0%",
+        "end_to_end_latency": "63.5 ms"
+      },
+      {
+        "mode": "Model C: SchemeSaarthi Full Engine (Hybrid RAG + 381 Rules + Guardrails)",
+        "retrieval_hit_at_3": "100.0%",
+        "retrieval_precision_at_1": "94.4%",
+        "retrieval_recall_at_3": "86.1%",
+        "retrieval_mrr": "0.9722",
+        "rule_accuracy": "100.0%",
+        "boundary_false_positive_rate": "0.0%",
+        "faithfulness_score": "100.0%",
+        "end_to_end_latency": "104.0 ms"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "628b4421c9b440ca7f31ffb8",
+  "en": {
+    "documents_required": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "KYC details are fetched from active Bank/Post Office Savings account.  ",
+            "bold": true,
+            "underline": true
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": ""
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "**KYC details are fetched from active Bank/Post Office Savings account.**  \n<br>\n\n"
+  },
+  "schemeId": "628b41a2c9b440ca7f31ff6c"
+}

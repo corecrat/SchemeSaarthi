@@ -1,0 +1,72 @@
+{
+  "slug": "ignwps",
+  "extraErrors": {
+    "age": {
+      "__errors": [
+        "should be less than 110"
+      ]
+    }
+  },
+  "schema": {
+    "type": "object",
+    "required": [
+      "AreYouAFemale",
+      "AreYouAWidow",
+      "age",
+      "DoYouBelongToBplFamily"
+    ],
+    "properties": {
+      "AreYouAFemale": {
+        "type": "boolean",
+        "title": "Do you identify as female?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "AreYouAWidow": {
+        "type": "boolean",
+        "title": "Are you a widow?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "age": {
+        "type": "boolean",
+        "title": "Is your age 40 or Above?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "DoYouBelongToBplFamily": {
+        "type": "boolean",
+        "title": "Do you belong to Below Poverty Line (BPL) category?",
+        "positive": "Yes",
+        "negative": "No"
+      }
+    }
+  },
+  "uiSchema": {
+    "AreYouAFemale": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "AreYouAWidow": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "age": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "DoYouBelongToBplFamily": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

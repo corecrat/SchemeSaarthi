@@ -1,0 +1,61 @@
+{
+  "scheme_id": "WCD-025",
+  "scheme_name": "Rupashree Prakalpa",
+  "level": "State",
+  "state": "West Bengal",
+  "category": "Women & Child Development",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "West Bengal"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 18
+    },
+    {
+      "field": "annual_income",
+      "operator": "<=",
+      "value": 150000
+    }
+  ],
+  "eligibility_notes": "One-time financial grant for marriage of adult daughters belonging to economically weaker families in West Bengal.\n\nEligibility Criteria:\n- state = West Bengal\n- age >= 18\n- annual_income <= 150000",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹25,000",
+    "details": [
+      "One-time grant of ₹25,000 directly deposited prior to the marriage ceremony."
+    ]
+  },
+  "documents_required": [
+    "Age Proof of Bride (18+) and Groom (21+)",
+    "Income Certificate (<₹1.5 lakh)",
+    "Marriage Invitation Card",
+    "Bank Passbook"
+  ],
+  "application": {
+    "mode": "both",
+    "portal": "https://wbrupashree.gov.in/",
+    "steps": [
+      "Apply via official portal: https://wbrupashree.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://wbrupashree.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://wbrupashree.gov.in/"
+    ]
+  }
+}

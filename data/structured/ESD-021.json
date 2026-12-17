@@ -1,0 +1,54 @@
+{
+  "scheme_id": "ESD-021",
+  "scheme_name": "Naan Mudhalvan Scheme",
+  "level": "State",
+  "state": "Tamil Nadu",
+  "category": "Employment & Skill Development",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Tamil Nadu"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 17
+    }
+  ],
+  "eligibility_notes": "Comprehensive skill development and career mentorship initiative for college and technical students across Tamil Nadu.\n\nEligibility Criteria:\n- state = Tamil Nadu\n- age >= 17",
+  "benefits": {
+    "type": "skill_training",
+    "amount": null,
+    "details": [
+      "Industry-curated IT, engineering, and vocational courses free of charge."
+    ]
+  },
+  "documents_required": [
+    "College Student ID",
+    "Aadhaar Card"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://www.naanmudhalvan.tn.gov.in/",
+    "steps": [
+      "Apply via official portal: https://www.naanmudhalvan.tn.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://www.naanmudhalvan.tn.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://www.naanmudhalvan.tn.gov.in/"
+    ]
+  }
+}

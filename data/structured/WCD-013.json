@@ -1,0 +1,85 @@
+{
+  "scheme_id": "WCD-013",
+  "scheme_name": "Pradhan Mantri Ujjwala Yojana",
+  "level": "Central",
+  "state": null,
+  "category": "Women & Child Development",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Is there an  LPG connection in the Households?"
+    },
+    {
+      "field": "gender",
+      "operator": "equals",
+      "value": "female"
+    },
+    {
+      "field": "age",
+      "operator": ">",
+      "value": 18
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do you belong to BPL family ?"
+    },
+    {
+      "field": "income_category",
+      "operator": "in_any",
+      "value": [
+        "SECC_2011_eligible"
+      ]
+    },
+    {
+      "field": "premium_tier",
+      "operator": "in",
+      "value": [
+        "free",
+        "subsidized_850_per_year"
+      ]
+    }
+  ],
+  "eligibility_notes": "An adult woman belonging to a poor household and not having an LPG connection in her household will be eligible under UJJWALA 2.0. The beneficiaries should belong to any of the following categories:\n\n1. Eligible as per SECC 2011 list\n1. Belongs to SC/ST households, be a beneficiary of Pradhan Mantri Awas Yojana (PMAY), Antyodaya Anna Yojana (AAY), Forest dwellers, Most Backward Classes (MBC), Tea and Ex-Tea Garden Tribes, People residing in river islands (Beneficiary will submit supporting document)\n1. If she is not falling in the above 2 categories, then she can stake her claim to be a beneficiary under Poor household by submitting 14-point declaration (as per prescribed format)\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Is there an  LPG connection in the Households?\n- Are you Female?\n- Are you more than 18 years in age?\n- Do you belong to BPL family ?\n- Are you a belonging to any of the following categories?",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "Rs. 1600",
+    "disbursal": null,
+    "details": [
+      "1. Rs. 1600 for a connection 14.2kg cylinder or Rs. 1150 for a 5 kg cylinder. \n1. Additionally, All PMUY beneficiaries will be provided with first LPG refill and Stove (hot plate) both free of cost along with their deposit free connection.\n\nNote: \nPriority would be given to the states which have lower LPG coverage (Compared to the national average) as on 1st Jan 2016."
+    ]
+  },
+  "documents_required": [
+    "1. Valid Photo ID",
+    "2. Ration Card issued by the State from which application is being made/ other State Govt. document certifying family composition/ Self-Declaration as per Annexure I (for migrant applicants)",
+    "3. Proof of Address - Aadhaar will be taken as Proof of Identity and Proof of Address if the connection is required in the same address. In that case only Aadhaar is sufficient.",
+    "4. Bank Account Number and IFSC.",
+    "5. Aadhaar (not mandatory for Assam and Meghalaya)",
+    "6. Passport size photograph"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/pmuy",
+    "http://nadia.gov.in/DISHA/DISHASchemeGuidelines/Pradhan%20Mantri%20UJJWALA%20Yojna%20Guideline.pdf",
+    "https://www.pmuy.gov.in/index.aspx",
+    "https://mopng.gov.in/en/marketing/pmuy"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "pmuy",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

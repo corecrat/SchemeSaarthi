@@ -1,0 +1,81 @@
+{
+  "_id": "65925011a733b1d73271d378",
+  "en": {
+    "documents_required": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "1.\tAadhaar card"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "2.\tBank passbook/cancelled cheque leaf (Account number, IFSC code, Branch name)"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "3.\tInsurance detail"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "4.\tAddress proof "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "5.\tEmployer detail"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "6.\tAn affidavit"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "7.\tSalary Slip for last two months"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "8.\tAttendance sheet of the applicant"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "9.\tAny other relevant documents, if required"
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "1.\tAadhaar card\n2.\tBank passbook/cancelled cheque leaf (Account number, IFSC code, Branch name)\n3.\tInsurance detail\n4.\tAddress proof \n5.\tEmployer detail\n6.\tAn affidavit\n7.\tSalary Slip for last two months\n8.\tAttendance sheet of the applicant\n9.\tAny other relevant documents, if required\n"
+  },
+  "schemeId": "65924ff7a733b1d73271d365"
+}

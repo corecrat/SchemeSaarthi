@@ -1,0 +1,48 @@
+{
+  "scheme_id": "SSP-013",
+  "scheme_name": "UP Family ID Scheme",
+  "level": "State",
+  "state": "Uttar Pradesh",
+  "category": "Social Security & Pension",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Uttar Pradesh"
+    }
+  ],
+  "eligibility_notes": "One Family One Identity project providing 12-digit unique ID to all resident families in Uttar Pradesh.\n\nEligibility Criteria:\n- state = Uttar Pradesh",
+  "benefits": {
+    "type": "financial_access",
+    "amount": null,
+    "details": [
+      "Unified access to state scholarship, ration, and pension schemes."
+    ]
+  },
+  "documents_required": [
+    "Ration Card or Aadhaar Cards of all family members"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://familyid.up.gov.in/",
+    "steps": [
+      "Apply via official portal: https://familyid.up.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://familyid.up.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://familyid.up.gov.in/"
+    ]
+  }
+}

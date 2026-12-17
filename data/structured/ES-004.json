@@ -1,0 +1,35 @@
+{
+  "scheme_id": "ES-004",
+  "scheme_name": "Post-Matric Scholarship for OBC Students",
+  "level": "Central",
+  "state": null,
+  "category": "Education & Scholarships",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [],
+  "eligibility_notes": "",
+  "benefits": {
+    "type": "unknown",
+    "amount": null,
+    "disbursal": null,
+    "details": []
+  },
+  "documents_required": [],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [],
+  "last_verified": "2026-10-03",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "unresolved",
+    "scraper_notes": [
+      "No slug resolved from API or DDG search"
+    ]
+  }
+}

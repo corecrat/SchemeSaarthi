@@ -1,0 +1,101 @@
+{
+  "scheme_id": "HW-004",
+  "scheme_name": "Pradhan Mantri Surakshit Matritva Abhiyan",
+  "level": "Central",
+  "state": null,
+  "category": "Health & Wellness",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "citizenship",
+      "operator": "equals",
+      "value": true
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you residing in India?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you a pregnant woman?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you completed the first trimester of pregnancy (beyond 12 weeks of gestation)?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you in the 2nd trimester (13-28 weeks) or 3rd trimester (29-40 weeks) of pregnancy?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you willing to visit designated Government health facilities on the 9th of every month?"
+    }
+  ],
+  "eligibility_notes": "- The applicant must be a pregnant woman in her 2nd or 3rd trimester of pregnancy.\n- The applicant must be an Indian citizen residing in India.\n- The applicant must be willing to visit designated government health facilities on the 9th of every month.\n\nTrimester Specific Criteria\n\n- The applicant must have completed the first trimester of pregnancy (beyond 12 weeks of gestation).\n- The applicant must be in 2nd trimester (13-28 weeks) or 3rd trimester (29-40 weeks) of pregnancy.\n\nSpecial Categories\n\n- The applicant identified as high-risk pregnancy cases receive priority attention and follow-up care.\n- The applicant who are dropouts from regular antenatal care services are encouraged to participate.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you an Indian citizen?\n- Are you residing in India?\n- Are you a pregnant woman?\n- Have you completed the first trimester of pregnancy (beyond 12 weeks of gestation)?\n- Are you in the 2nd trimester (13-28 weeks) or 3rd trimester (29-40 weeks) of pregnancy?\n- Are you willing to visit designated Government health facilities on the 9th of every month?",
+  "benefits": {
+    "type": "insurance_coverage",
+    "amount": null,
+    "disbursal": null,
+    "details": [
+      "Medical Services Provided\n\n- Comprehensive Antenatal Care: Special Antenatal Care services provided by Obstetrics and Gynaecology specialists, Radiologists, and Physicians at government health facilities.- Minimum Package of Services: A minimum package of investigations and medicines such as Iron Folic Acid and calcium supplements provided to all pregnant women attending Pradhan Mantri Surakshit Matritva Abhiyan clinics.- High Risk Pregnancy Identification: Identification and follow-up of high r"
+    ],
+    "amount_tiers": [
+      {
+        "label": "Comprehensive Antenatal Care",
+        "amount": "Special Antenatal Care services provided by Obstetrics and Gynaecology specialists, Radiologists, and Physicians at government health facilities.- Minimum Package of Services: A minimum package of investigations and medicines such as Iron Folic Acid and calcium supplements provided to all pregnant women attending Pradhan Mantri Surakshit Matritva Abhiyan clinics.- High Risk Pregnancy Identification: Identification and follow-up of high risk pregnancies with red stickers added to Mother and Child Protection cards.- Fixed Day Service: Services provided on the 9th of every month at designated facilities."
+      },
+      {
+        "label": "Single Window System",
+        "amount": "Using principles of single window system for providing investigations and medicines.- Mobile Application Support: Mobile and web-based application to help pregnant women find their nearest Pradhan Mantri Surakshit Matritva Abhiyan facility.- Cost: Completely free of cost to all beneficiaries."
+      }
+    ]
+  },
+  "documents_required": [
+    "At Health Facility Visit",
+    "Mother And Child Protection Card (If Available).",
+    "Aadhaar Card Or Any Government Issued Identity Proof.",
+    "Previous Medical Records (If Any).",
+    "Antenatal Care Records From Previous Visits.",
+    "Prescription Slips From Previous Consultations (If Applicable).",
+    "For Registration at Facility",
+    "Address Proof (Ration Card/Voter Identity Card/Utility Bills).",
+    "Mobile Number For Communication.",
+    "Emergency Contact Details.",
+    "Optional Documents",
+    "Bank Account Details (For Direct Benefit Transfer if applicable in future).",
+    "Husband's Identity Proof (If Required by Local Guidelines)."
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/pmsma",
+    "https://pmsma.mohfw.gov.in/wp-content/uploads/2016/09/Pradhan_Mantri_Surakshit_Matritva_Abhiyan-2.pdf",
+    "https://pmsma.mohfw.gov.in/wp-content/uploads/2016/09/PMSMA_Operational_Framework.pdf",
+    "https://pmsma.mohfw.gov.in/wp-content/uploads/2016/10/PMSMA_Operational_Framework.34.pdf",
+    "https://pmsma.mohfw.gov.in/wp-content/uploads/2016/10/High-Risk-Conditions-in-preg-modified-Final.pdf"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "pmsma",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

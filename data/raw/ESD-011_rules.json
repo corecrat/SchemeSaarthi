@@ -1,0 +1,160 @@
+{
+  "slug": "day-nrlm",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "isThe"
+    ],
+    "properties": {
+      "isThe": {
+        "type": "string",
+        "title": "Is the Self-Help Group (SHG) in active existence since the last six months as per its books of account?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "hasThe": {
+        "oneOf": []
+      },
+      "isTheShgDefunct": {
+        "oneOf": [
+          {
+            "properties": {
+              "isTheShgDefunct": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "hasThe": {
+                "type": "string",
+                "title": "Has the SHG been revived and continue to be active for at least 3 months?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "hasThe"
+            ]
+          }
+        ]
+      },
+      "isTheShgQualified": {
+        "oneOf": [
+          {
+            "properties": {
+              "isTheShgQualified": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isTheShgDefunct": {
+                "type": "string",
+                "title": "Is the SHG defunct?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isTheShgDefunct"
+            ]
+          }
+        ]
+      },
+      "isTheShg": {
+        "oneOf": [
+          {
+            "properties": {
+              "isTheShg": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isTheShgQualified": {
+                "type": "string",
+                "title": "Is the SHG qualified as per grading norms fixed by the National Bank for Agriculture and Rural Development (NABARD)?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isTheShgQualified"
+            ]
+          }
+        ]
+      },
+      "isThe": {
+        "oneOf": [
+          {
+            "properties": {
+              "isThe": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isTheShg": {
+                "type": "string",
+                "title": "Is the SHG practising the $%Panchasutras%$?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "hoverData": "Regular Meetings, Regular Savings, Regular Inter-Loaning, Timely Repayment, Up-to-Date Books of Accounts",
+                "points": []
+              }
+            },
+            "required": [
+              "isTheShg"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "isThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isTheShg": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isTheShgQualified": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isTheShgDefunct": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "hasThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

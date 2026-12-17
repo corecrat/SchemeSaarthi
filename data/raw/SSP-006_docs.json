@@ -1,0 +1,70 @@
+{
+  "_id": "6808b1965b9f421ef9a6fade",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ul_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Identity Proof (Aadhaar/Passport/Voter ID)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Bank Account Details (Cancelled cheque/passbook copy)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Proof of Date of Birth (Birth certificate/School leaving certificate)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Death Certificate (for family pension)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "relationship proof (for family pension)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Disability Certificate, from EPFO-approved doctors (for disablement pension)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Service Proof (EPF passbook/employment records)"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "\n- Identity Proof (Aadhaar/Passport/Voter ID)\n- Bank Account Details (Cancelled cheque/passbook copy)\n- Proof of Date of Birth (Birth certificate/School leaving certificate)\n- Death Certificate (for family pension)\n- relationship proof (for family pension)\n- Disability Certificate, from EPFO-approved doctors (for disablement pension)\n- Service Proof (EPF passbook/employment records)\n\n"
+  },
+  "schemeId": "6808b1805b9f421ef9a6fabe"
+}

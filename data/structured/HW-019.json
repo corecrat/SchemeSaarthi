@@ -1,0 +1,55 @@
+{
+  "scheme_id": "HW-019",
+  "scheme_name": "Deendayal Antyodaya Upchar Yojana",
+  "level": "State",
+  "state": "Madhya Pradesh",
+  "category": "Health & Wellness",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Madhya Pradesh"
+    },
+    {
+      "field": "poverty_line_status",
+      "operator": "equals",
+      "value": "BPL"
+    }
+  ],
+  "eligibility_notes": "Free medical diagnostic and treatment assistance for BPL and Antyodaya families in government hospitals across Madhya Pradesh.\n\nEligibility Criteria:\n- state = Madhya Pradesh\n- poverty_line_status = BPL",
+  "benefits": {
+    "type": "insurance_coverage",
+    "amount": "₹30,000",
+    "details": [
+      "Cashless treatment up to ₹30,000 per family per year in state medical facilities."
+    ]
+  },
+  "documents_required": [
+    "Antyodaya/BPL Card",
+    "Samagra ID",
+    "Aadhaar Card"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": [
+      "Apply through designated local department office / counter."
+    ]
+  },
+  "source_urls": [
+    "https://health.mp.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://health.mp.gov.in/"
+    ]
+  }
+}

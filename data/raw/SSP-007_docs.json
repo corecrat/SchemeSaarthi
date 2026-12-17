@@ -1,0 +1,17 @@
+{
+  "_id": "62a1a4423fe4bdb0ae4590ad",
+  "en": {
+    "documents_required": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": ""
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "<br>\n\n"
+  },
+  "schemeId": "62a1a38e07ac3b4e623091b1"
+}

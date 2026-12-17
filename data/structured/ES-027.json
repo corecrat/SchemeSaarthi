@@ -1,0 +1,61 @@
+{
+  "scheme_id": "ES-027",
+  "scheme_name": "Devnarayan Scholarship Scheme",
+  "level": "State",
+  "state": "Rajasthan",
+  "category": "Education & Scholarships",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Rajasthan"
+    },
+    {
+      "field": "gender",
+      "operator": "equals",
+      "value": "female"
+    },
+    {
+      "field": "annual_income",
+      "operator": "<=",
+      "value": 250000
+    }
+  ],
+  "eligibility_notes": "Scholarship and free scooty incentive for girl students from Most Backward Classes (MBC) in higher secondary and degree colleges.\n\nEligibility Criteria:\n- state = Rajasthan\n- gender = female\n- annual_income <= 250000",
+  "benefits": {
+    "type": "scholarship",
+    "amount": "₹10,000 - ₹20,000",
+    "details": [
+      "Annual scholarship or free motor scooty to eligible meritorious MBC girls."
+    ]
+  },
+  "documents_required": [
+    "MBC Caste Certificate",
+    "12th Marksheet",
+    "Income Certificate",
+    "Jan Aadhaar Card"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://hte.rajasthan.gov.in/",
+    "steps": [
+      "Apply via official portal: https://hte.rajasthan.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://hte.rajasthan.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://hte.rajasthan.gov.in/"
+    ]
+  }
+}

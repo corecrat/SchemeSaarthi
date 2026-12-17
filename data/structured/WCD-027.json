@@ -1,0 +1,87 @@
+{
+  "scheme_id": "WCD-027",
+  "scheme_name": "Ladli Laxmi Yojana",
+  "level": "State",
+  "state": "Madhya Pradesh",
+  "category": "Women & Child Development",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are the parents of the girl child natives of Madhya Pradesh?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Was the girl child born on or after 1st January 2006?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you registered the girl child at the local Anganwadi center?"
+    },
+    {
+      "field": "is_income_tax_payer",
+      "operator": "equals",
+      "value": false
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do the parents of the girl child have two or less than two children?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "If Yes, was family planning adopted after the birth of the second child?"
+    }
+  ],
+  "eligibility_notes": "For Normal Cases\n\n1. The girl child should be born on or after January 1, 2006.\n1. The girl child should be registered in the local Anganwadi center.\n1. Parents should be natives of Madhya Pradesh.\n1. Parents should not be income taxpayers.\n1. Family planning has been adopted after the birth of the second child.\n1. Parents who have two or less than two children, family planning has been adopted after the birth of the second child.\n1. The girl child born from the first delivery will be given benefits without family planning but It is necessary for the mother/father to adopt family planning in order to get the benefit for the second girl child. \n\nFor Special Cases\n\n1. In a family where there are maximum 02 children and the mother or father has died, registration can be done till the girl child is 05 years old. But in this type of case, if the woman/man gets married for the second time and already has 02 children, then the daughter born from the second marriage will not get the benefit of the scheme.\n1. If there are 03 girls together born at the time of first delivery, all three girls will get the benefit.\n1. Girls born to women prisoners in jail will also be benefited under the scheme.\n1. The benefit of the scheme will be given to a girl child born to a rape victim or a girl child.\n1. The collector has been given the authority to approve the cases till 02 instead of 01 year in the cases where family planning has not been adopted due to health related reasons.\n1. District collector will provide approval/rejection under special cases, after minutely examining the applications received late.\n1. The application has to be made by the Superintendent of the Orphanage/Protection Home within 1 year of admission in the Orphanage and before the girl child attains the age of 5 years or within 1 year of adoption by the adoptive parents.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are the parents of the girl child natives of Madhya Pradesh?\n- Was the girl child born on or after 1st January 2006?\n- Have you registered the girl child at the local Anganwadi center?\n- Are the parents of the girl child income taxpayers?\n- Do the parents of the girl child have two or less than two children?\n- If Yes, was family planning adopted after the birth of the second child?",
+  "benefits": {
+    "type": "ration",
+    "amount": "₹1,43,000",
+    "disbursal": null,
+    "details": [
+      "1. An assurance certificate of ₹1,43,000/- is issued by the government in the name of the girl child.\n1. From the time of registration, ₹6,000/- will be deposited in the Madhya Pradesh Ladli Laxmi Yojana Fund for five consecutive years, the total amount of ₹30,000/- will be deposited in the name of the girl child. 1. To girl child taking admission in class 6th: ₹2,000/-\n1. To girl child taking admission in class 9th: ₹4,000/- \n1. To girl child taking admission in class 11th: ₹6,000/-\n1. To girl "
+    ]
+  },
+  "documents_required": [
+    "1. Girl Child's Samagra ID.",
+    "1. The family ID of the girl child.",
+    "1. Photo of the girl child with mother/father.",
+    "1. Family planning certificate (in case of second girl child).",
+    "Note:",
+    "1. All the required documents can be in jpg, jpeg, png, gif, JPG, JPEG, PNG, GIF etc. formats, other than these no other format is valid.",
+    "1. The size of all documents can be between 40 KB to 200 KB, less or more size is not acceptable.",
+    "2. The family ID of the girl child.",
+    "3. Photo of the girl child with mother/father.",
+    "4. Family planning certificate (in case of second girl child).",
+    "2. The size of all documents can be between 40 KB to 200 KB, less or more size is not acceptable."
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/lly",
+    "https://ladlilaxmi.mp.gov.in/llyhome.aspx#",
+    "https://ladlilaxmi.mp.gov.in/Application/Public/Rules.aspx"
+  ],
+  "last_verified": "2026-10-03",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "lly",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

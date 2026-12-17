@@ -1,0 +1,61 @@
+{
+  "scheme_id": "ESD-018",
+  "scheme_name": "Maharashtra Berojgari Bhatta Scheme",
+  "level": "State",
+  "state": "Maharashtra",
+  "category": "Employment & Skill Development",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Maharashtra"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 21
+    },
+    {
+      "field": "annual_income",
+      "operator": "<=",
+      "value": 300000
+    }
+  ],
+  "eligibility_notes": "Financial unemployment allowance provided to educated unemployed youth in Maharashtra seeking employment.\n\nEligibility Criteria:\n- state = Maharashtra\n- age >= 21\n- annual_income <= 300000",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹1,500",
+    "details": [
+      "₹1,500 monthly unemployment assistance."
+    ]
+  },
+  "documents_required": [
+    "Educational Certificates",
+    "Employment Exchange Card",
+    "Aadhaar Card",
+    "Income Certificate"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://ese.maharashtra.gov.in/",
+    "steps": [
+      "Apply via official portal: https://ese.maharashtra.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://ese.maharashtra.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://ese.maharashtra.gov.in/"
+    ]
+  }
+}

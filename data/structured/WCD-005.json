@@ -1,0 +1,38 @@
+{
+  "scheme_id": "WCD-005",
+  "scheme_name": "Mahila Shakti Kendra",
+  "level": "Central",
+  "state": null,
+  "category": "Women & Child Development",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [],
+  "eligibility_notes": "",
+  "benefits": {
+    "type": "unknown",
+    "amount": null,
+    "disbursal": null,
+    "details": []
+  },
+  "documents_required": [],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/msk",
+    "https://wcd.nic.in/"
+  ],
+  "last_verified": "2026-10-12",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "msk",
+    "fetch_outcome": "resolved_mismatch",
+    "scraper_notes": [
+      "Resolved slug 'msk' title 'Margadeepam Scholarship' has low similarity (37.2%) to 'Mahila Shakti Kendra'"
+    ]
+  }
+}

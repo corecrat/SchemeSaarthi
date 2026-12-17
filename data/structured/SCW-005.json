@@ -1,0 +1,61 @@
+{
+  "scheme_id": "SCW-005",
+  "scheme_name": "Mukhyamantri Vridhajan Pension Yojana",
+  "level": "State",
+  "state": "Bihar",
+  "category": "Senior Citizen Welfare",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Bihar"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 60
+    },
+    {
+      "field": "is_govt_employee_or_pensioner",
+      "operator": "equals",
+      "value": false
+    }
+  ],
+  "eligibility_notes": "Monthly pension for all elderly citizens aged 60 and above in Bihar not receiving any other government pension.\n\nEligibility Criteria:\n- state = Bihar\n- age >= 60\n- is_govt_employee_or_pensioner = False",
+  "benefits": {
+    "type": "pension",
+    "amount": "₹400 - ₹500",
+    "details": [
+      "₹400/month for 60-79 years; ₹500/month for 80+ years."
+    ]
+  },
+  "documents_required": [
+    "Aadhaar Card",
+    "Age Proof",
+    "Bank Account Details",
+    "Voter ID Card"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://sspmis.bihar.gov.in/",
+    "steps": [
+      "Apply via official portal: https://sspmis.bihar.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://sspmis.bihar.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://sspmis.bihar.gov.in/"
+    ]
+  }
+}

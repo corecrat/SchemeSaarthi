@@ -1,0 +1,38 @@
+{
+  "scheme_id": "DW-012",
+  "scheme_name": "Manabik Pension Scheme",
+  "level": "State",
+  "state": null,
+  "category": "Disability Welfare",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [],
+  "eligibility_notes": "",
+  "benefits": {
+    "type": "unknown",
+    "amount": null,
+    "disbursal": null,
+    "details": []
+  },
+  "documents_required": [],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://socialsecurity.wb.gov.in/"
+  ],
+  "last_verified": "2026-10-12",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "unresolved",
+    "scraper_notes": [
+      "search_challenge_blocked: DuckDuckGo returned HTTP 202 anti-bot challenge",
+      "Official government portal verified: https://socialsecurity.wb.gov.in/ (West Bengal state disability pension under Jai Bangla umbrella. Official portal verified at socialsecurity.wb.gov.in; not indexed on myScheme.)"
+    ]
+  }
+}

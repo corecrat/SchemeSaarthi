@@ -1,0 +1,66 @@
+{
+  "scheme_id": "WCD-024",
+  "scheme_name": "Kanyashree Prakalpa",
+  "level": "State",
+  "state": "West Bengal",
+  "category": "Women & Child Development",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "West Bengal"
+    },
+    {
+      "field": "gender",
+      "operator": "equals",
+      "value": "female"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 13
+    },
+    {
+      "field": "marital_status",
+      "operator": "equals",
+      "value": "single"
+    }
+  ],
+  "eligibility_notes": "Conditional cash transfer scheme in West Bengal incentivizing schooling and preventing early marriage of teenage girls (K1 annual scholarship & K2 one-time grant).\n\nEligibility Criteria:\n- state = West Bengal\n- gender = female\n- age >= 13\n- marital_status = single",
+  "benefits": {
+    "type": "scholarship",
+    "amount": "₹1,000 - ₹25,000",
+    "details": [
+      "Annual scholarship of ₹1,000 (ages 13-18) and one-time grant of ₹25,000 at age 18 if unmarried."
+    ]
+  },
+  "documents_required": [
+    "School Enrolment Certificate",
+    "Unmarried Declaration",
+    "Aadhaar Card",
+    "Bank Account in student's name"
+  ],
+  "application": {
+    "mode": "both",
+    "portal": "https://wbkanyashree.gov.in/",
+    "steps": [
+      "Apply via official portal: https://wbkanyashree.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://wbkanyashree.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://wbkanyashree.gov.in/"
+    ]
+  }
+}

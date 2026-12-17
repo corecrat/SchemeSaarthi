@@ -1,0 +1,145 @@
+{
+  "_id": "68b675ac86724e508a38d846",
+  "en": {
+    "documents_required": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "At Health Facility Visit",
+            "bold": true,
+            "underline": true,
+            "italic": true
+          }
+        ]
+      },
+      {
+        "type": "ul_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Mother And Child Protection Card (If Available)."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Aadhaar Card Or Any Government Issued Identity Proof."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Previous Medical Records (If Any)."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Antenatal Care Records From Previous Visits."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Prescription Slips From Previous Consultations (If Applicable)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "For Registration at Facility",
+            "bold": true,
+            "underline": true,
+            "italic": true
+          }
+        ]
+      },
+      {
+        "type": "ul_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Address Proof (Ration Card/Voter Identity Card/Utility Bills)."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Mobile Number For Communication."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Emergency Contact Details."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Optional Documents",
+            "bold": true,
+            "underline": true,
+            "italic": true
+          }
+        ]
+      },
+      {
+        "type": "ul_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Bank Account Details (For Direct Benefit Transfer if applicable in future)."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Husband's Identity Proof (If Required by Local Guidelines)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": ""
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "***At Health Facility Visit***\n\n- Mother And Child Protection Card (If Available).\n- Aadhaar Card Or Any Government Issued Identity Proof.\n- Previous Medical Records (If Any).\n- Antenatal Care Records From Previous Visits.\n- Prescription Slips From Previous Consultations (If Applicable).\n\n***For Registration at Facility***\n\n- Address Proof (Ration Card/Voter Identity Card/Utility Bills).\n- Mobile Number For Communication.\n- Emergency Contact Details.\n\n***Optional Documents***\n\n- Bank Account Details (For Direct Benefit Transfer if applicable in future).\n- Husband&#39;s Identity Proof (If Required by Local Guidelines).\n\n<br>\n\n"
+  },
+  "schemeId": "68b6757986724e508a38d755"
+}

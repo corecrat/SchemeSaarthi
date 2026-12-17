@@ -1,0 +1,84 @@
+{
+  "scheme_id": "AFW-002",
+  "scheme_name": "Pradhan Mantri Fasal Bima Yojna (PMFBY)",
+  "level": "Central",
+  "state": null,
+  "category": "Agriculture & Farmer Welfare",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you a cultivator or sharecropper on the insured land?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do you have a valid and authenticated land ownership certificate or a valid land tenancy agreement?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you applied for insurance coverage within the prescribed time frame, which is generally within 2 weeks of the start of the sowing season?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you received any compensation for the same crop loss from any other source?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do you have a valid bank account and can you provide the details of your bank account along with a valid identity proof at the time of enrollment?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you growing notified crops in a notified area during the season and have an insurable interest in the crop?"
+    }
+  ],
+  "eligibility_notes": "1. All farmers, including tenant farmers and sharecroppers growing notified crops in notified areas.\n1. Farmers must have an insurable interest in the insured crops.\n1. Farmers must possess a valid and authenticated land ownership certificate or a valid land tenure agreement.\n1. The farmer must be a cultivator or sharecropper on the insured land.\n1. The farmer must apply for insurance coverage within the prescribed time frame, usually within 2 weeks of the start of the sowing season.\n1. Farmers must not have received compensation for the same crop loss from any other medium or source.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you a cultivator or sharecropper on the insured land?\n- Do you have a valid and authenticated land ownership certificate or a valid land tenancy agreement?\n- Have you applied for insurance coverage within the prescribed time frame, which is generally within 2 weeks of the start of the sowing season?\n- Have you received any compensation for the same crop loss from any other source?\n- Do you have a valid bank account and can you provide the details of your bank account along with a valid identity proof at the time of enrollment?\n- Are you growing notified crops in a notified area during the season and have an insurable interest in the crop?",
+  "benefits": {
+    "type": "insurance_coverage",
+    "amount": null,
+    "disbursal": null,
+    "details": [
+      "- Affordable Premiums: The maximum premium payable by the farmer will be 2% for the Kharif food and oilseed crops. For rabi food and oilseeds crop, it is 1.5% and for yearly commercial or horticultural crops it will be 5%. The remaining premium is subsidized by the government.\n\n- * For the farmers in North-Eastern States, Jammu, Kashmir, and Himachal Pradesh, the government also pays the entire premium.\n- Comprehensive Coverage: The scheme covers natural disasters (droughts, floods), pests, and "
+    ]
+  },
+  "documents_required": [
+    "Passport–sized Photograph",
+    "Passbook",
+    "Identity Proof (Aadhaar Card/PAN Card/Voter ID/Bank Passbook with Photo, Kisan Photo Book/NREGA Job Card)",
+    "Address Proof (Aadhaar Card/PAN Card/Voter ID/Electricity Bill/Bank Passbook with Photo).",
+    "Evidence of Land records, as per the State Records of Right (RoR), Land Possession Certificate (LPC), and other applicable agreements, contracts notified or permitted by the state.",
+    "Declaration about the crop sown/intended to be sown."
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/pmfby",
+    "https://pmfby.gov.in/",
+    "https://pmfby.gov.in/pdf/Revamped%20Operational%20Guidelines_17th%20August%202020.pdf",
+    "https://pmfby.gov.in/pdf/FAQ%E2%80%93For%20Portal.pdf"
+  ],
+  "last_verified": "2026-10-03",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "pmfby",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

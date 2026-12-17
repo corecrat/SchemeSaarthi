@@ -1,0 +1,83 @@
+{
+  "scheme_id": "SCW-009",
+  "scheme_name": "Mukhyamantri Teerth Darshan Yojana",
+  "level": "State",
+  "state": "Madhya Pradesh",
+  "category": "Senior Citizen Welfare",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you a native of Madhya Pradesh?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you a taxpayer?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Have you taken the benefit of this scheme earlier?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you physically and mentally fit for the journey and not suffering from any infectious disease like TB, congestive cardiac, obstructive respiratory disease, coronary insufficiency, coronary thrombosis, mental illness, infectious leprosy, etc.?"
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Do you qualify for one of the following conditions?"
+    }
+  ],
+  "eligibility_notes": "1. The applicant should be a native of Madhya Pradesh.\n   1. The age of the male applicant should be 60 years or above.\n   1. The age of the female applicant should be 58 years or above.\n   1. There is no age limit for disabled citizens whose disability is more than 60%.\n   1. If the husband and wife want to travel together, then if one of the spouses is eligible, the life partner can also go on the journey, even if his age is less than 60 years.\n   1. The applicant should not be a taxpayer.\n   1. The applicant should not have taken the benefit of Teerth Darshan Yojna earlier.\n   1. The applicant should be physically and mentally fit for the journey and should not be suffering from any infectious disease like TB, congestive cardiac, obstructive respiratory disease, coronary insufficiency, coronary thrombosis, mental illness, infectious leprosy, etc. \n\nNote 01: Application can be made for pilgrimage by forming a group, the head of the group will be the main applicant, but such group will not exceed 25 persons.\nNote 02: The applicant providing false information and hiding facts can be deprived of benefits under the scheme anytime.\nNote 03: In order to travel, it is mandatory for the applicant to provide a medical certificate that he is physically and mentally fit and not suffering from any infectious disease.\nNote 04: Single pilgrims above 65 years of age and 60% of disabled citizens are eligible to take a helper (Caretaker).\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you a native of Madhya Pradesh?\n- Are you a taxpayer?\n- Have you taken the benefit of this scheme earlier?\n- Are you physically and mentally fit for the journey and not suffering from any infectious disease like TB, congestive cardiac, obstructive respiratory disease, coronary insufficiency, coronary thrombosis, mental illness, infectious leprosy, etc.?\n- Do you qualify for one of the following conditions?",
+  "benefits": {
+    "type": "ration",
+    "amount": null,
+    "disbursal": null,
+    "details": [
+      "1. The State Government provides one-time assistance in a lifetime to senior citizens above 60 years of age (2 years relaxation in case of women) to visit a prescribed pilgrimage outside the state.\n   1. In this scheme, senior citizens of the state are made to travel to the identified pilgrimage sites of the country free of cost.\n   1. The pilgrims travel by special train, breakfast, food, and pure drinking water, arrangements for stay at pilgrimage places, travel by bus where necessary, and oth"
+    ]
+  },
+  "documents_required": [
+    "1. Identity proof i.e. Aadhaar card, Voter ID Card",
+    "1. For residence proof (Ration card, Driving license, electricity bill, or any other evidence recognized by the State Government)",
+    "1. Colored passport size photograph",
+    "1. Disability certificate (If applicable)",
+    "1. Proof of age",
+    "1. A medical certificate i.e. physically and mentally fit and not suffering from any infectious disease",
+    "2. For residence proof (Ration card, Driving license, electricity bill, or any other evidence recognized by the State Government)",
+    "3. Colored passport size photograph",
+    "4. Disability certificate (If applicable)",
+    "5. Proof of age",
+    "6. A medical certificate i.e. physically and mentally fit and not suffering from any infectious disease"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/mtdy",
+    "https://panna.nic.in/en/scheme/cm-tirth-darshan-scheme/",
+    "https://dharmasva.mp.gov.in/schemes/view/Z1cwQVVEeE5ZSEg1T3ZrTnV6S0FsZz09",
+    "https://dharmasva.mp.gov.in/uploads/files/Tirth_darshan___Form.pdf"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "mtdy",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

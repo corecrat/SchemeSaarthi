@@ -1,0 +1,242 @@
+{
+  "slug": "nsigse",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "isThe"
+    ],
+    "properties": {
+      "isThe": {
+        "type": "string",
+        "title": "Is the applicant a girl child?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "isTheApplicantEnrolled": {
+        "oneOf": []
+      },
+      "isTheApplicantBelow": {
+        "oneOf": [
+          {
+            "properties": {
+              "isTheApplicantBelow": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isTheApplicantEnrolled": {
+                "type": "string",
+                "title": "Is the applicant enrolled for class 9th in a State/UT Government, Government-aided, or local body school?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isTheApplicantEnrolled"
+            ]
+          }
+        ]
+      },
+      "isTheApplicant": {
+        "oneOf": [
+          {
+            "properties": {
+              "isTheApplicant": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isTheApplicantBelow": {
+                "type": "string",
+                "title": "Is the applicant below 16 years of age as on 31st March of the year in which she have taken admission in Class 9?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isTheApplicantBelow"
+            ]
+          }
+        ]
+      },
+      "hasThe": {
+        "oneOf": [
+          {
+            "properties": {
+              "hasThe": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isTheApplicant": {
+                "type": "string",
+                "title": "Is the applicant unmarried?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isTheApplicant"
+            ]
+          }
+        ]
+      },
+      "hasTheApplicant": {
+        "oneOf": [
+          {
+            "properties": {
+              "hasTheApplicant": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isTheApplicant": {
+                "type": "string",
+                "title": "Is the applicant unmarried?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isTheApplicant"
+            ]
+          }
+        ]
+      },
+      "doesThe": {
+        "oneOf": [
+          {
+            "properties": {
+              "doesThe": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "hasThe": {
+                "type": "string",
+                "title": "Has the applicant passed Class 8th?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "hasThe"
+            ]
+          },
+          {
+            "properties": {
+              "doesThe": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "hasTheApplicant": {
+                "type": "string",
+                "title": "Has the applicant passed class 8th from Kasturba Gandhi Balika Vidyalayas?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "hasTheApplicant"
+            ]
+          }
+        ]
+      },
+      "isThe": {
+        "oneOf": [
+          {
+            "properties": {
+              "isThe": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "doesThe": {
+                "type": "string",
+                "title": "Does the applicant belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "doesThe"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "isThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "doesThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "hasThe": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isTheApplicant": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isTheApplicantBelow": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isTheApplicantEnrolled": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "hasTheApplicant": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

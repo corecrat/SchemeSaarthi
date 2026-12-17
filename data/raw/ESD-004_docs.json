@@ -1,0 +1,61 @@
+{
+  "_id": "62a2da750e295cf504dd859a",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Photograph of Applicant"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Name, Age, and Gender of all NREGA Job Card Applicants from the applicant’s household"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Name of Village, Gram Panchayat, Block"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Proof of Identity (Ration card, Voter ID Card, Aadhaar, PAN)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Details of whether the applicant is a beneficiary of SC / ST / Indira Awaas Yojana (IAY) / Land Reform (LR)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Specimen Signature / Thumb impression"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "schemeId": "62a2d9c8af0a039a396f7137"
+}

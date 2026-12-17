@@ -1,0 +1,130 @@
+{
+  "_id": "65b2630066a1d73a21851cf8",
+  "en": {
+    "documents_required": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "List of valid photo ID proofs to be accepted along with document of eligible criteria:",
+            "bold": true
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "1. Aadhaar Card or Aadhaar Registration Slip with a photo of the beneficiary. An Aadhaar Card would be insisted upon as an identification document and in the absence of an Aadhaar card/number; any document that is accepted for issuance of an Aadhaar card will also be accepted."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "2. Pan Card"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "3. Voter ID"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "4. Driving License"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "5. School/College Id"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "6. Passport"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "7. Freedom Fighter ID card"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "8. Health Card of RGJAY / MJPJAY"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "9. Handicap Certificate"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "10. Nationalized Bank Passbook with Photo"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "11. Senior citizen card issued by the Central Government or State Government"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "12. Defense ex-servicemen card issued by Sainik Board"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "13. Marine Fishery Identity card (Issued by Ministry of Agriculture / Fisheries Department Government of Maharashtra)."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "14. Any photo ID proof issued by the Government of Maharashtra/ Government of India"
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "**List of valid photo ID proofs to be accepted along with document of eligible criteria:**\n1. Aadhaar Card or Aadhaar Registration Slip with a photo of the beneficiary. An Aadhaar Card would be insisted upon as an identification document and in the absence of an Aadhaar card/number; any document that is accepted for issuance of an Aadhaar card will also be accepted.\n2. Pan Card\n3. Voter ID\n4. Driving License\n5. School/College Id\n6. Passport\n7. Freedom Fighter ID card\n8. Health Card of RGJAY / MJPJAY\n9. Handicap Certificate\n10. Nationalized Bank Passbook with Photo\n11. Senior citizen card issued by the Central Government or State Government\n12. Defense ex-servicemen card issued by Sainik Board\n13. Marine Fishery Identity card (Issued by Ministry of Agriculture / Fisheries Department Government of Maharashtra).\n14. Any photo ID proof issued by the Government of Maharashtra/ Government of India\n"
+  },
+  "schemeId": "65b25ce566a1d73a2185184c"
+}

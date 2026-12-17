@@ -1,0 +1,658 @@
+{
+  "AFW-001": {
+    "scheme_name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-09-26T18:39:27.146431+00:00",
+    "slug": "pm-kisan"
+  },
+  "AFW-002": {
+    "scheme_name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-10-03T14:18:36.633895+00:00",
+    "slug": "pmfby",
+    "schema_questions_count": 6,
+    "eligibility_rules_count": 6
+  },
+  "ES-002": {
+    "scheme_name": "Post-Matric Scholarship for SC Students",
+    "tier": "priority",
+    "outcome": "unresolved",
+    "timestamp": "2026-10-03T14:19:04.669531+00:00",
+    "slug": null,
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "ES-003": {
+    "scheme_name": "Post-Matric Scholarship for ST Students",
+    "tier": "priority",
+    "outcome": "unresolved",
+    "timestamp": "2026-10-03T14:19:19.933656+00:00",
+    "slug": null,
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "ES-004": {
+    "scheme_name": "Post-Matric Scholarship for OBC Students",
+    "tier": "priority",
+    "outcome": "unresolved",
+    "timestamp": "2026-10-03T14:19:39.417820+00:00",
+    "slug": null,
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "HW-001": {
+    "scheme_name": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (PM-JAY)",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-09-30T04:40:01.573972+00:00",
+    "slug": "ab-pmjay",
+    "schema_questions_count": 5,
+    "eligibility_rules_count": 2
+  },
+  "ESD-001": {
+    "scheme_name": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+    "tier": "priority",
+    "outcome": "unresolved",
+    "timestamp": "2026-10-03T14:19:49.416831+00:00",
+    "slug": null,
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "ESD-008": {
+    "scheme_name": "Prime Minister's Employment Generation Programme (PMEGP)",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-09-30T05:13:30.236722+00:00",
+    "slug": "pmegp",
+    "schema_questions_count": 12,
+    "eligibility_rules_count": 1
+  },
+  "BE-001": {
+    "scheme_name": "Pradhan Mantri MUDRA Yojana (PMMY)",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-09-30T04:40:01.581304+00:00",
+    "slug": "pmmy",
+    "schema_questions_count": 5,
+    "eligibility_rules_count": 4
+  },
+  "BE-015": {
+    "scheme_name": "Stand-Up India Scheme",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-10-03T13:49:36.429816+00:00",
+    "slug": "sui",
+    "schema_questions_count": 6,
+    "eligibility_rules_count": 6
+  },
+  "HS-001": {
+    "scheme_name": "Pradhan Mantri Awas Yojana - Gramin (PMAY-G)",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-10-03T14:08:24.385794+00:00",
+    "slug": "pmay-g",
+    "schema_questions_count": 15,
+    "eligibility_rules_count": 16
+  },
+  "HS-002": {
+    "scheme_name": "Pradhan Mantri Awas Yojana - Urban 2.0 (PMAY-U)",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-10-03T14:19:49.452745+00:00",
+    "slug": "pmay-u",
+    "schema_questions_count": 4,
+    "eligibility_rules_count": 4
+  },
+  "WCD-010": {
+    "scheme_name": "PM POSHAN (Pradhan Mantri Poshan Shakti Nirman)",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-10-03T14:19:49.468338+00:00",
+    "slug": "pm-poshan",
+    "schema_questions_count": 3,
+    "eligibility_rules_count": 3
+  },
+  "WCD-011": {
+    "scheme_name": "Beti Bachao Beti Padhao",
+    "tier": "priority",
+    "outcome": "partial",
+    "timestamp": "2026-09-26T18:39:30.575928+00:00",
+    "slug": "bbbp"
+  },
+  "WCD-012": {
+    "scheme_name": "Sukanya Samriddhi Yojana",
+    "tier": "priority",
+    "outcome": "partial",
+    "timestamp": "2026-09-26T18:39:33.252886+00:00",
+    "slug": "ssy"
+  },
+  "SSP-001": {
+    "scheme_name": "Atal Pension Yojana (APY)",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-10-03T14:19:49.484361+00:00",
+    "slug": "apy",
+    "schema_questions_count": 8,
+    "eligibility_rules_count": 8
+  },
+  "SSP-003": {
+    "scheme_name": "National Family Benefit Scheme (NFBS)",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-09-26T18:39:33.260907+00:00",
+    "slug": "nfbs"
+  },
+  "SSP-004": {
+    "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-09-26T18:39:33.266682+00:00",
+    "slug": "ignwps"
+  },
+  "SSP-005": {
+    "scheme_name": "Indira Gandhi National Disability Pension Scheme",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-09-30T05:13:30.244430+00:00",
+    "slug": "igndps",
+    "schema_questions_count": 4,
+    "eligibility_rules_count": 4
+  },
+  "SSP-007": {
+    "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-10-03T14:19:49.505734+00:00",
+    "slug": "pmjjby",
+    "schema_questions_count": 4,
+    "eligibility_rules_count": 4
+  },
+  "MW-002": {
+    "scheme_name": "Post-Matric Scholarship for Minorities",
+    "tier": "priority",
+    "outcome": "unresolved",
+    "timestamp": "2026-10-03T14:20:02.593047+00:00",
+    "slug": null,
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "DW-006": {
+    "scheme_name": "Unique Disability ID (UDID) Scheme",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-10-03T13:49:36.467426+00:00",
+    "slug": "udid",
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "FII-001": {
+    "scheme_name": "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-09-30T04:40:35.351926+00:00",
+    "slug": "pmjdy",
+    "schema_questions_count": 1,
+    "eligibility_rules_count": 1
+  },
+  "SCW-004": {
+    "scheme_name": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+    "tier": "priority",
+    "outcome": "partial",
+    "timestamp": "2026-10-03T14:08:27.519303+00:00",
+    "slug": "ignoaps",
+    "schema_questions_count": 3,
+    "eligibility_rules_count": 3
+  },
+  "WCD-014": {
+    "scheme_name": "Mukhyamantri Kanya Utthan Yojana",
+    "tier": "priority",
+    "outcome": "unresolved",
+    "timestamp": "2026-10-03T14:20:12.996341+00:00",
+    "slug": null,
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "WCD-015": {
+    "scheme_name": "UP Kanya Sumangala Yojana",
+    "tier": "priority",
+    "outcome": "unresolved",
+    "timestamp": "2026-10-03T14:20:22.888130+00:00",
+    "slug": null,
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "HW-015": {
+    "scheme_name": "Mahatma Jyotirao Phule Jan Arogya Yojana",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-10-03T14:20:22.913604+00:00",
+    "slug": "mjpjay",
+    "schema_questions_count": 1,
+    "eligibility_rules_count": 1
+  },
+  "WCD-018": {
+    "scheme_name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-10-03T14:29:53.247152+00:00",
+    "slug": "mmlby",
+    "schema_questions_count": 7,
+    "eligibility_rules_count": 7
+  },
+  "HW-016": {
+    "scheme_name": "Mukhyamantri Chiranjeevi Swasthya Bima Yojana",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-09-30T04:06:12.805843+00:00",
+    "slug": "mcsby",
+    "schema_questions_count": 3,
+    "eligibility_rules_count": 5
+  },
+  "HW-017": {
+    "scheme_name": "Tamil Nadu Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-09-30T05:13:30.252662+00:00",
+    "slug": "cmchis",
+    "schema_questions_count": 6,
+    "eligibility_rules_count": 6
+  },
+  "WCD-026": {
+    "scheme_name": "Lakshmir Bhandar",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-09-30T04:51:12.836722+00:00",
+    "slug": "lbs-wb",
+    "schema_questions_count": 5,
+    "eligibility_rules_count": 5
+  },
+  "WCD-027": {
+    "scheme_name": "Ladli Laxmi Yojana",
+    "tier": "priority",
+    "outcome": "success",
+    "timestamp": "2026-10-03T13:42:28.239573+00:00",
+    "slug": "lly",
+    "schema_questions_count": 6,
+    "eligibility_rules_count": 6
+  },
+  "AFW-006": {
+    "scheme_name": "National Food Security Mission (NFSM)",
+    "tier": "extended",
+    "outcome": "unresolved",
+    "timestamp": "2026-10-12T17:53:03.753470+00:00",
+    "slug": null,
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "ES-001": {
+    "scheme_name": "National Means-cum-Merit Scholarship Scheme (NMMSS)",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-12T17:53:03.771655+00:00",
+    "slug": "nmmss",
+    "schema_questions_count": 7,
+    "eligibility_rules_count": 7
+  },
+  "HW-013": {
+    "scheme_name": "National Programme for Health Care of the Elderly (NPHCE)",
+    "tier": "extended",
+    "outcome": "unresolved",
+    "timestamp": "2026-10-12T17:53:11.197641+00:00",
+    "slug": null,
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "ESD-011": {
+    "scheme_name": "Deendayal Antyodaya Yojana - NRLM (Rural)",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-12T17:53:19.481818+00:00",
+    "slug": "day-nrlm",
+    "schema_questions_count": 5,
+    "eligibility_rules_count": 5
+  },
+  "BE-005": {
+    "scheme_name": "Interest Subvention Scheme for MSMEs",
+    "tier": "extended",
+    "outcome": "unresolved",
+    "timestamp": "2026-10-12T17:53:26.976854+00:00",
+    "slug": null,
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "HS-004": {
+    "scheme_name": "Affordable Rental Housing Complexes (ARHC)",
+    "tier": "extended",
+    "outcome": "unresolved",
+    "timestamp": "2026-10-12T17:53:32.267524+00:00",
+    "slug": null,
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "WCD-005": {
+    "scheme_name": "Mahila Shakti Kendra",
+    "tier": "extended",
+    "outcome": "resolved_mismatch",
+    "timestamp": "2026-10-12T17:53:37.385715+00:00",
+    "slug": "msk",
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "SSP-003-ANNAPURNA": {
+    "scheme_name": "Annapurna Scheme",
+    "tier": "extended",
+    "outcome": "unresolved",
+    "timestamp": "2026-10-12T17:53:42.949572+00:00",
+    "slug": null,
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "SCW-002": {
+    "scheme_name": "Atal Vayo Abhyuday Yojana (AVYAY)",
+    "tier": "extended",
+    "outcome": "unresolved",
+    "timestamp": "2026-10-12T17:53:53.573438+00:00",
+    "slug": null,
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "ES-029": {
+    "scheme_name": "Pudhumai Penn Scheme",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-12T17:53:53.592225+00:00",
+    "slug": "pudhumai-penn-scheme",
+    "schema_questions_count": 5,
+    "eligibility_rules_count": 5
+  },
+  "ES-031": {
+    "scheme_name": "Sabuj Sathi",
+    "tier": "extended",
+    "outcome": "unresolved",
+    "timestamp": "2026-10-12T17:53:56.459726+00:00",
+    "slug": null,
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "DW-012": {
+    "scheme_name": "Manabik Pension Scheme",
+    "tier": "extended",
+    "outcome": "unresolved",
+    "timestamp": "2026-10-12T17:54:04.069437+00:00",
+    "slug": null,
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "AFW-004": {
+    "scheme_name": "Kisan Credit Card (KCC) Scheme",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:05:44.379305+00:00",
+    "slug": "kcc",
+    "schema_questions_count": 1,
+    "eligibility_rules_count": 1
+  },
+  "AFW-010": {
+    "scheme_name": "Paramparagat Krishi Vikas Yojana (PKVY)",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:05:52.161388+00:00",
+    "slug": "pkvy",
+    "schema_questions_count": 3,
+    "eligibility_rules_count": 3
+  },
+  "AFW-011": {
+    "scheme_name": "Sub-Mission on Agricultural Mechanization (SMAM)",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:06:02.080234+00:00",
+    "slug": "smam",
+    "schema_questions_count": 3,
+    "eligibility_rules_count": 3
+  },
+  "AFW-019": {
+    "scheme_name": "Pradhan Mantri Matsya Sampada Yojana (PMMSY)",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:06:11.802269+00:00",
+    "slug": "pmmsy",
+    "schema_questions_count": 1,
+    "eligibility_rules_count": 1
+  },
+  "ES-005": {
+    "scheme_name": "National Fellowship for OBC Students",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:06:21.719895+00:00",
+    "slug": "nfos",
+    "schema_questions_count": 4,
+    "eligibility_rules_count": 4
+  },
+  "ES-006": {
+    "scheme_name": "National Scheme of Incentive to Girls for Secondary Education (NSIGSE)",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:06:29.933308+00:00",
+    "slug": "nsigse",
+    "schema_questions_count": 7,
+    "eligibility_rules_count": 7
+  },
+  "HW-004": {
+    "scheme_name": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA)",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:06:38.875971+00:00",
+    "slug": "pmsma",
+    "schema_questions_count": 6,
+    "eligibility_rules_count": 6
+  },
+  "HW-007": {
+    "scheme_name": "Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP)",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:06:47.323109+00:00",
+    "slug": "pmbjp",
+    "schema_questions_count": 6,
+    "eligibility_rules_count": 6
+  },
+  "ESD-004": {
+    "scheme_name": "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA)",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:06:56.159229+00:00",
+    "slug": "mgnrega",
+    "schema_questions_count": 2,
+    "eligibility_rules_count": 2
+  },
+  "ESD-007": {
+    "scheme_name": "National Apprenticeship Promotion Scheme (NAPS)",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:07:03.885934+00:00",
+    "slug": "naps",
+    "schema_questions_count": 2,
+    "eligibility_rules_count": 2
+  },
+  "WCD-001": {
+    "scheme_name": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:07:11.776715+00:00",
+    "slug": "pmmvy",
+    "schema_questions_count": 7,
+    "eligibility_rules_count": 7
+  },
+  "WCD-013": {
+    "scheme_name": "Pradhan Mantri Ujjwala Yojana",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:07:19.678699+00:00",
+    "slug": "pmuy",
+    "schema_questions_count": 5,
+    "eligibility_rules_count": 6
+  },
+  "SSP-002": {
+    "scheme_name": "Pradhan Mantri Shram Yogi Maandhan (PM-SYM)",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:07:27.966128+00:00",
+    "slug": "pm-sym",
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 1
+  },
+  "SSP-006": {
+    "scheme_name": "Employees' Pension Scheme (EPS-95)",
+    "tier": "extended",
+    "outcome": "coverage_gap",
+    "timestamp": "2026-10-27T16:07:36.594562+00:00",
+    "slug": "eps",
+    "schema_questions_count": 13,
+    "eligibility_rules_count": 12
+  },
+  "SSP-008": {
+    "scheme_name": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:07:52.409603+00:00",
+    "slug": "pmsby",
+    "schema_questions_count": 2,
+    "eligibility_rules_count": 2
+  },
+  "MW-004": {
+    "scheme_name": "Maulana Azad National Fellowship",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:08:06.336621+00:00",
+    "slug": "manf",
+    "schema_questions_count": 5,
+    "eligibility_rules_count": 5
+  },
+  "FII-003": {
+    "scheme_name": "Atal Bimit Vyakti Kalyan Yojana (ABVKY)",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:08:16.630785+00:00",
+    "slug": "abvky",
+    "schema_questions_count": 5,
+    "eligibility_rules_count": 5
+  },
+  "FII-004": {
+    "scheme_name": "Aam Aadmi Bima Yojana (Legacy)",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:08:26.919658+00:00",
+    "slug": "aaby",
+    "schema_questions_count": 4,
+    "eligibility_rules_count": 4
+  },
+  "FII-008": {
+    "scheme_name": "Senior Citizens Savings Scheme (SCSS)",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:08:36.399568+00:00",
+    "slug": "scss",
+    "schema_questions_count": 9,
+    "eligibility_rules_count": 9
+  },
+  "FII-009": {
+    "scheme_name": "Mahila Samman Savings Certificate",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:08:45.200514+00:00",
+    "slug": "mssc",
+    "schema_questions_count": 2,
+    "eligibility_rules_count": 2
+  },
+  "ES-023": {
+    "scheme_name": "Bihar Student Credit Card Scheme",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:08:55.507176+00:00",
+    "slug": "bsccs",
+    "schema_questions_count": 5,
+    "eligibility_rules_count": 5
+  },
+  "ESD-016": {
+    "scheme_name": "Mukhyamantri Yuva Swarozgar Yojana",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:09:06.668399+00:00",
+    "slug": "mysy",
+    "schema_questions_count": 7,
+    "eligibility_rules_count": 7
+  },
+  "WCD-016": {
+    "scheme_name": "Mukhyamantri Kanya Vivah Yojana (UP)",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:09:16.542550+00:00",
+    "slug": "mkvy",
+    "schema_questions_count": 4,
+    "eligibility_rules_count": 4
+  },
+  "SCW-009": {
+    "scheme_name": "Mukhyamantri Tirth Darshan Yojana",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:09:29.471418+00:00",
+    "slug": "mtdy",
+    "schema_questions_count": 5,
+    "eligibility_rules_count": 5
+  },
+  "ES-032": {
+    "scheme_name": "Mukhyamantri Medhavi Vidyarthi Yojana",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T16:09:40.318279+00:00",
+    "slug": "mmvy",
+    "schema_questions_count": 10,
+    "eligibility_rules_count": 10
+  },
+  "ES-014": {
+    "scheme_name": "National Overseas Scholarship Scheme",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T19:07:55.398251+00:00",
+    "slug": "nos-sc",
+    "schema_questions_count": 6,
+    "eligibility_rules_count": 6
+  },
+  "BE-010": {
+    "scheme_name": "Raising and Accelerating MSME Performance (RAMP)",
+    "tier": "extended",
+    "outcome": "unresolved",
+    "timestamp": "2026-10-27T19:08:02.101894+00:00",
+    "slug": null,
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "WCD-003": {
+    "scheme_name": "One Stop Centre Scheme (Sakhi)",
+    "tier": "extended",
+    "outcome": "unresolved",
+    "timestamp": "2026-10-27T19:08:14.232635+00:00",
+    "slug": null,
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "ESD-015": {
+    "scheme_name": "Kushal Yuva Program",
+    "tier": "extended",
+    "outcome": "unresolved",
+    "timestamp": "2026-10-27T19:08:22.402102+00:00",
+    "slug": null,
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  },
+  "ESD-023": {
+    "scheme_name": "Mukhyamantri Seekho Kamao Yojana",
+    "tier": "extended",
+    "outcome": "success",
+    "timestamp": "2026-10-27T19:08:30.421531+00:00",
+    "slug": "mmsky",
+    "schema_questions_count": 0,
+    "eligibility_rules_count": 0
+  }
+}

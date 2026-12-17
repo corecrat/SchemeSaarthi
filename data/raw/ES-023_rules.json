@@ -1,0 +1,159 @@
+{
+  "slug": "bsccs",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areYou"
+    ],
+    "properties": {
+      "areYou": {
+        "type": "string",
+        "title": "Are you a resident of Bihar State? ",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "wouldYou": {
+        "oneOf": []
+      },
+      "areYouEnrolled": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouEnrolled": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "wouldYou": {
+                "type": "string",
+                "title": "Would you like to avail loan for higher education courses and various professional/technical courses like BA/BSc/Engineering/MBBS/Management/Law etc.? ",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "wouldYou"
+            ]
+          }
+        ]
+      },
+      "areYouOlder": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouOlder": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "areYouEnrolled": {
+                "type": "string",
+                "title": "Are you enrolled in any educational institution recognized by the concerned regulatory agency of Bihar and other state or central government? ",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouEnrolled"
+            ]
+          }
+        ]
+      },
+      "haveYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "haveYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYouOlder": {
+                "type": "string",
+                "title": "Are you older than 25?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouOlder"
+            ]
+          }
+        ]
+      },
+      "areYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "haveYou": {
+                "type": "string",
+                "title": "Have you passed 12th class from Bihar State?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "haveYou"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "haveYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouOlder": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouEnrolled": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "wouldYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

@@ -1,0 +1,56 @@
+{
+  "scheme_id": "ESD-022",
+  "scheme_name": "Yuvashree Prakalpa",
+  "level": "State",
+  "state": "West Bengal",
+  "category": "Employment & Skill Development",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "West Bengal"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 18
+    }
+  ],
+  "eligibility_notes": "Financial assistance for jobseekers enrolled with Employment Bank in West Bengal to enable skill development.\n\nEligibility Criteria:\n- state = West Bengal\n- age >= 18",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹1,500",
+    "details": [
+      "₹1,500 monthly unemployment and skill stipend."
+    ]
+  },
+  "documents_required": [
+    "Employment Bank Enrolment Slip",
+    "Educational Certificates",
+    "Aadhaar Card",
+    "Bank Details"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://employmentbankwb.gov.in/",
+    "steps": [
+      "Apply via official portal: https://employmentbankwb.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://employmentbankwb.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://employmentbankwb.gov.in/"
+    ]
+  }
+}

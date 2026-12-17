@@ -1,0 +1,60 @@
+{
+  "scheme_id": "ESD-004",
+  "scheme_name": "Mahatma Gandhi National Rural Employment Guarantee Act",
+  "level": "Central",
+  "state": null,
+  "category": "Employment & Skill Development",
+  "tier": "extended",
+  "status": "unverified",
+  "eligibility_rules": [
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 18
+    },
+    {
+      "field": "unmapped",
+      "operator": null,
+      "value": null,
+      "raw_question": "Are you residing in a Rural Area?"
+    }
+  ],
+  "eligibility_notes": "1. The applicant must be at least 18 years of age.\n1. The applicant must be residing in a Rural Area.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Is your age 18 years or more?\n- Are you residing in a Rural Area?",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": null,
+    "disbursal": null,
+    "details": [
+      "1. The applicant receives guaranteed employment within 15 days from the date of application.\n1. Work is to be provided within a radius of 5 kilometers of the applicant’s residence if possible, and in any case within the Block. If the applicant lives more than 5 km away from the worksite, he/she will be entitled to a travel and subsistence allowance (10% of the minimum wage).\n1. Wages are paid within a week, or fifteen days at most. Men and Women are paid equally.\n1. Shade, drinking water, and fi"
+    ]
+  },
+  "documents_required": [
+    "1. Photograph of Applicant",
+    "2. Name, Age, and Gender of all NREGA Job Card Applicants from the applicant’s household",
+    "3. Name of Village, Gram Panchayat, Block",
+    "4. Proof of Identity (Ration card, Voter ID Card, Aadhaar, PAN)",
+    "5. Details of whether the applicant is a beneficiary of SC / ST / Indira Awaas Yojana (IAY) / Land Reform (LR)",
+    "6. Specimen Signature / Thumb impression"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://web.umang.gov.in/web_new/department?url=dept%2F20023&dept_id=20023&dept_name=MGNREGA",
+    "steps": [
+      "UMANG: https://web.umang.gov.in/web_new/department?url=dept%2F20023&dept_id=20023&dept_name=MGNREGA"
+    ]
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/mgnrega",
+    "https://nrega.nic.in/Circular_Archive/archive/Operational_guidelines_4thEdition_eng_2013.pdf",
+    "https://nrega.nic.in/Circular_Archive/archive/nrega_doc_FAQs.pdf"
+  ],
+  "last_verified": "2026-10-27",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "mgnrega",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

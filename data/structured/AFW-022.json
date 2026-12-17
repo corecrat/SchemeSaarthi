@@ -1,0 +1,61 @@
+{
+  "scheme_id": "AFW-022",
+  "scheme_name": "Krishak Bandhu",
+  "level": "State",
+  "state": "West Bengal",
+  "category": "Agriculture & Farmer Welfare",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "West Bengal"
+    },
+    {
+      "field": "occupation",
+      "operator": "equals",
+      "value": "farmer"
+    },
+    {
+      "field": "land_ownership",
+      "operator": "equals",
+      "value": true
+    }
+  ],
+  "eligibility_notes": "Dual-component farmer support in West Bengal offering assured crop financial assistance and ₹2 lakh life death benefit.\n\nEligibility Criteria:\n- state = West Bengal\n- occupation = farmer\n- land_ownership = True",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹4,000 - ₹10,000",
+    "details": [
+      "₹10,000/year (1 acre or more) in two installments, plus ₹2,00,000 death benefit for farmer families."
+    ]
+  },
+  "documents_required": [
+    "Land RoR (Parcha)",
+    "Aadhaar Card",
+    "Voter ID",
+    "Bank Passbook"
+  ],
+  "application": {
+    "mode": "both",
+    "portal": "https://krishakbandhu.wb.gov.in/",
+    "steps": [
+      "Apply via official portal: https://krishakbandhu.wb.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://krishakbandhu.wb.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://krishakbandhu.wb.gov.in/"
+    ]
+  }
+}

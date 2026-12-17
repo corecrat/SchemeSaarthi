@@ -1,0 +1,110 @@
+{
+  "_id": "62a19bd909776a5769e8f328",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Aadhaar Number (or Aadhaar/ Aadhaar Enrolment ID)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Self-Certificate / Affidavit as Proof of Income."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Identity and Residential Proof (PAN card, Voter ID, Driving License)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Proof of Minority Community (if the applicant belongs to a Minority Community)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Proof of Nationality"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "EWS Certificate / LIG Certificate / MIG Certificate (as applicable)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Salary Slips"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "IT Return Statements"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Property Valuation Certificate"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Bank Details and Account Statement"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Affidavit / Proof that the applicant does not own a ‘pucca’ house"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Affidavit / Proof that the applicant is constructing a home under the scheme"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "\n1. Aadhaar Number (or Aadhaar/ Aadhaar Enrolment ID)\n1. Self-Certificate / Affidavit as Proof of Income.\n1. Identity and Residential Proof (PAN card, Voter ID, Driving License)\n1. Proof of Minority Community (if the applicant belongs to a Minority Community)\n1. Proof of Nationality\n1. EWS Certificate / LIG Certificate / MIG Certificate (as applicable)\n1. Salary Slips\n1. IT Return Statements\n1. Property Valuation Certificate\n1. Bank Details and Account Statement\n1. Affidavit / Proof that the applicant does not own a ‘pucca’ house\n1. Affidavit / Proof that the applicant is constructing a home under the scheme\n\n"
+  },
+  "schemeId": "62a198e0b53f102de0e5a396"
+}

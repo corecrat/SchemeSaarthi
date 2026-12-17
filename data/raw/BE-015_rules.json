@@ -1,0 +1,102 @@
+{
+  "slug": "sui",
+  "extraErrors": {
+    "age": {
+      "__errors": [
+        "should be less than 110"
+      ]
+    }
+  },
+  "schema": {
+    "type": "object",
+    "required": [
+      "IndianCitizen",
+      "age",
+      "AreYou",
+      "Project",
+      "Stakes",
+      "BankDefault"
+    ],
+    "properties": {
+      "IndianCitizen": {
+        "type": "boolean",
+        "title": "Are you an Indian Citizen?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "age": {
+        "type": "boolean",
+        "title": "Are you above 18 years in age?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "AreYou": {
+        "type": "boolean",
+        "title": "Are you an SC/ST and/or Woman Entrepreneur?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "Project": {
+        "type": "boolean",
+        "title": "Is your project a $%greenfield project%$?",
+        "positive": "Yes",
+        "negative": "No",
+        "hoverData": "A “greenfield project” is the first time venture of the beneficiary in the manufacturing or services or trading sector"
+      },
+      "Stakes": {
+        "type": "string",
+        "title": "(In case of non-individual enterprises) Do you hold at least 51% of the shareholding and controlling stake?",
+        "enum": [
+          "Yes",
+          "No",
+          "Not Applicable"
+        ]
+      },
+      "BankDefault": {
+        "type": "boolean",
+        "title": "Are you in default to any bank/financial institution?",
+        "positive": "Yes",
+        "negative": "No"
+      }
+    }
+  },
+  "uiSchema": {
+    "IndianCitizen": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "age": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "AreYou": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Project": {
+      "ui:widget": "infoButton",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "Stakes": {
+      "ui:widget": "radio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "BankDefault": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

@@ -1,0 +1,159 @@
+{
+  "slug": "pudhumai-penn-scheme",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "doYou"
+    ],
+    "properties": {
+      "doYou": {
+        "type": "string",
+        "title": "Do you live in Tamil Nadu?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "isThis": {
+        "oneOf": []
+      },
+      "areYouPursuing": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouPursuing": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isThis": {
+                "type": "string",
+                "title": "Is this your first higher education course?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isThis"
+            ]
+          }
+        ]
+      },
+      "areYouEnrolled": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouEnrolled": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "areYouPursuing": {
+                "type": "string",
+                "title": "Are you pursuing an undergraduate degree, diploma, ITI, or any other recognized course at a recognized institution/college/university?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouPursuing"
+            ]
+          }
+        ]
+      },
+      "areYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYouEnrolled": {
+                "type": "string",
+                "title": "Are you enrolled in a class from 6th to 12th in a Government school of Tamil Nadu?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouEnrolled"
+            ]
+          }
+        ]
+      },
+      "doYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "doYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYou": {
+                "type": "string",
+                "title": "Are you a girl student?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYou"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "doYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouEnrolled": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouPursuing": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isThis": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

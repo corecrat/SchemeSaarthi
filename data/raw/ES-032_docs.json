@@ -1,0 +1,62 @@
+{
+  "_id": "64705985527a0d6debd31a38",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Resident certificate of Madhya Pradesh."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Marks list of 10th and 12th exam."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Income certificate."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Aadhaar number."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Aadhaar-linked bank account in case of admission in aided/ private universities or colleges."
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Item-wise fee details and receipt."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "\n1. Resident certificate of Madhya Pradesh.\n1. Marks list of 10th and 12th exam.\n1. Income certificate.\n1. Aadhaar number.\n1. Aadhaar-linked bank account in case of admission in aided/ private universities or colleges.\n1. Item-wise fee details and receipt.\n\n"
+  },
+  "schemeId": "647049099062e55967603a1f"
+}

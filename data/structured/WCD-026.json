@@ -1,0 +1,97 @@
+{
+  "scheme_id": "WCD-026",
+  "scheme_name": "Lakshmir Bhandar Scheme",
+  "level": "State",
+  "state": "West Bengal",
+  "category": "Women & Child Development",
+  "tier": "priority",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "West Bengal"
+    },
+    {
+      "field": "gender",
+      "operator": "equals",
+      "value": "female"
+    },
+    {
+      "field": "age",
+      "operator": "between",
+      "value": [
+        25,
+        60
+      ]
+    },
+    {
+      "field": "enrolled_schemes",
+      "operator": "contains",
+      "value": "Swasthyasathi"
+    },
+    {
+      "field": "is_govt_employee_or_pensioner",
+      "operator": "equals",
+      "value": false
+    }
+  ],
+  "eligibility_notes": "1. The applicant should be a resident of West Bengal.\n1. The applicant should be a woman.\n1. The age of the applicant should be between 25 - 60 years.\n1. The household of the applicant should be enrolled under the \"Swasthyasathi\" scheme.\n1. The applicant should not be a government employee in permanent employment/ retired government employee of Central/ State Government, Statutory Bodies, Government Undertakings, Panchayats, Municipal Corporations/ Municipalities, Local Bodies, teaching and non-teaching employees of Government aided Educational Institutions, etc. receiving regular salary/ pension.\n\n[Structured Eligibility Questions from rules.myscheme.gov.in]\n- Are you a resident of West Bengal?\n- Are you a woman?\n- Is your age between 25 and 60 years?\n- Is your household enrolled under the \"Swasthyasathi\" scheme?\n- Are you a working/retired government employee?",
+  "benefits": {
+    "type": "cash_transfer",
+    "amount": "₹ 1,200",
+    "disbursal": null,
+    "details": [
+      "- For women from Scheduled Caste / Scheduled Tribes households: ₹ 1,200/- per month\n- For women from other category: ₹ 1,000/- per month."
+    ],
+    "amount_tiers": [
+      {
+        "label": "For women from Scheduled Caste / Scheduled Tribes households",
+        "amount": "₹ 1,200/- per month",
+        "max": 1200
+      },
+      {
+        "label": "For women from other category",
+        "amount": "₹ 1,000/- per month.",
+        "max": 1000
+      }
+    ]
+  },
+  "documents_required": [
+    "1. Swasthyasathi Card",
+    "1. Aadhaar Card",
+    "1. SC/ST Certificate, if applicable",
+    "1. Bank Account Details: Self-attested photocopy of the page of the bank book which provides details of the account holder's name, account no., bank address, IFS Code and MICR No. The bank account should be a single bank account in name of the eligible adult female member only.",
+    "1. Colored passport-size photograph of the applicant.",
+    "1. Self-declaration duly signed by the applicant to the effect:",
+    "a)  That she is a resident of West Bengal",
+    "b)  That she does not earn any monthly remuneration/pension from any regular job of State Government, Statutory Bodies, Government Undertakings, Panchayats, Municipal Corporations/ Municipalities, Local Bodies, Government aided Educational Institutions, etc.",
+    "c)  Information furnished by her in the application form is true",
+    "2. Aadhaar Card",
+    "3. SC/ST Certificate, if applicable",
+    "4. Bank Account Details: Self-attested photocopy of the page of the bank book which provides details of the account holder's name, account no., bank address, IFS Code and MICR No. The bank account should be a single bank account in name of the eligible adult female member only.",
+    "5. Colored passport-size photograph of the applicant.",
+    "6. Self-declaration duly signed by the applicant to the effect:"
+  ],
+  "application": {
+    "mode": "offline",
+    "portal": null,
+    "steps": []
+  },
+  "source_urls": [
+    "https://www.myscheme.gov.in/schemes/lbs-wb",
+    "https://wcdsw.wb.gov.in/notice_pdf/view/TlRFPQ==",
+    "https://www.wburbanservices.gov.in/upload_file/file_doc/lakshmir_bhandar_form.pdf",
+    "http://wbpar.gov.in/writereaddata/WBCSdirectory/calendar.pdf",
+    "https://wcdsw.wb.gov.in/notice_pdf/view/TlRBPQ=="
+  ],
+  "last_verified": "2026-09-30",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": "lbs-wb",
+    "fetch_outcome": "success",
+    "scraper_notes": []
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "_id": "64d37cbdcc26959b8364ad33",
+  "en": {
+    "documents_required": [
+      {
+        "type": "ol_list",
+        "children": [
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Identity proof"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Passport size photos"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Residence Certificate"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Educational Certificates"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Family Income Certificate (If applicable)"
+              }
+            ]
+          },
+          {
+            "type": "list_item",
+            "children": [
+              {
+                "text": "Bank account details"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "documentsRequired_md": "\n1. Identity proof\n1. Passport size photos\n1. Residence Certificate\n1. Educational Certificates\n1. Family Income Certificate (If applicable)\n1. Bank account details\n\n"
+  },
+  "schemeId": "64d21d3ccc26959b836452fa"
+}

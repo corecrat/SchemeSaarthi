@@ -1,0 +1,127 @@
+{
+  "slug": "pmuy",
+  "extraErrors": {
+    "age": {
+      "__errors": [
+        "should be less than 110"
+      ]
+    }
+  },
+  "schema": {
+    "type": "object",
+    "required": [
+      "LpgConnection",
+      "GenderFemale",
+      "age",
+      "DoYouBelongToBplFamily",
+      "AreYouBelongingToAnyOfTheFollowingCategories"
+    ],
+    "properties": {
+      "LpgConnection": {
+        "title": "Is there an  LPG connection in the $%Households%$?",
+        "type": "boolean",
+        "positive": "Yes",
+        "negative": "No",
+        "hoverData": "A 'household' is usually a group of persons who normally live together and take their meals from a common kitchen unless the exigencies of work prevent any of them from doing so. Persons in a household may be related or unrelated or a mix of both."
+      },
+      "GenderFemale": {
+        "title": "Are you Female?",
+        "type": "boolean",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "age": {
+        "title": "Are you more than 18 years in age?",
+        "type": "boolean",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "DoYouBelongToBplFamily": {
+        "title": "Do you belong to $%BPL%$ family ?",
+        "type": "boolean",
+        "hoverData": "Below Poverty Line (BPL): a person who is spending Rs. 33 a day in urban areas and only Rs. 27 a day in rural areas live below the poverty line. But some  parameters may differ from state to state and may be different for rural and urban areas.",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "AreYouBelongingToAnyOfTheFollowingCategories": {
+        "title": "Are you a belonging to any of the following categories?",
+        "type": "boolean",
+        "points": [
+          "SC households",
+          "ST households",
+          "Most Backward classes",
+          "Tea and Ex-Tea Garden tribes",
+          "$%Forest Dwellers%$",
+          "People residing in Island and River Islands",
+          "$%SECC Households (AHL TIN)%$",
+          "$%Poor Households as per 14-point declaration%$",
+          "Beneficiary of Pradhan mantri Awas Yojana (Gramin)",
+          "$%Beneficiary of Antyodaya Anna Yojana (AAY)%$"
+        ],
+        "pointHoverData": [
+          "",
+          "",
+          "",
+          "",
+          "Forest Dwellers: Community who has for at least three generations prior to the 13th day of December, 2005 primarily resided in and who depend on the forest or forests land for bona fide livelihood needs",
+          "",
+          "SECC Households (AHL TIN) socio economic status of rural and urban households and allows ranking of households based on predefined parameters. SECC refers to the Socio-Economic Caste census exercise initiated in the year 2011. This exercise was undertaken in a transparent manner by the state Governments and the Ministry of Rural Development, before the SECC database was finalized",
+          [
+            "Poor Household as per the SECC 2011 are those who do not possess or meet any of the following exclusion criteria  – ",
+            "Motorized 2/3/4 wheeler/fishing boat",
+            "Paying professional tax",
+            "Own Mechanized 3/4 - wheeler Agricultural equipment",
+            "Dwelling in 3 or more rooms with pucca walls and roof.",
+            "Possess Kisan credit card with credit limit of over ` 50,000/-",
+            "Owns a refrigerator",
+            "Household member is a government employee",
+            "Owns landline phone",
+            "Households with non-agricultural enterprises registered with government",
+            "Owns more than 2.5 acres of irrigated land with 1 irrigation equipment",
+            "Do not have any member of household earning more than ` 10,000 per month",
+            "5 acres or more of irrigated land for two or more crop season",
+            "Paying income tax",
+            "Owning at least 7.5 acres of land or more with at least one irrigation equipment"
+          ],
+          "",
+          "Beneficiary of Antyodaya Anna Yojana (AAY) - The applicant having a valid  Antyodaya Anna Yojana Ration Card"
+        ],
+        "positive": "Yes",
+        "negative": "No"
+      }
+    }
+  },
+  "uiSchema": {
+    "LpgConnection": {
+      "ui:widget": "infoButton",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "GenderFemale": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "age": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "DoYouBelongToBplFamily": {
+      "ui:widget": "infoButton",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "AreYouBelongingToAnyOfTheFollowingCategories": {
+      "ui:widget": "infoButton",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

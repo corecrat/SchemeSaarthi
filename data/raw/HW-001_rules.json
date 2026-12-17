@@ -1,0 +1,256 @@
+{
+  "slug": "ab-pmjay",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "pleaseSelect"
+    ],
+    "properties": {
+      "pleaseSelect": {
+        "type": "string",
+        "title": "Please Select Your Area of Residence",
+        "enum": [
+          "RURAL",
+          "URBAN"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "doYou": {
+        "oneOf": []
+      },
+      "doesYourHousehold": {
+        "oneOf": [
+          {
+            "properties": {
+              "doesYourHousehold": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "doYou": {
+                "type": "string",
+                "title": "Do you meet any one of the following criteria?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": [
+                  "You Own a Two, Three, or Four-wheeler or a Motorized Fishing Boat",
+                  "You Own Mechanized Farming Equipment",
+                  "You Have Kisan Cards With a Credit Limit of ₹50,000/-",
+                  "You Are Employed by the Government",
+                  "You Work in Government-managed Non-agricultural Enterprises",
+                  "You Earn a Monthly Income Above ₹10,000/-",
+                  "You Own Refrigerators and Landlines",
+                  "You Have Decent, Solidly Built Houses",
+                  "You Own 5 Acres or More of Agricultural Land"
+                ]
+              }
+            },
+            "required": [
+              "doYou"
+            ]
+          }
+        ]
+      },
+      "doesYour": {
+        "oneOf": [
+          {
+            "properties": {
+              "doesYour": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "doYou": {
+                "type": "string",
+                "title": "Do you meet any one of the following criteria?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": [
+                  "You Own a Two, Three, or Four-wheeler or a Motorized Fishing Boat",
+                  "You Own Mechanized Farming Equipment",
+                  "You Have Kisan Cards With a Credit Limit of ₹50,000/-",
+                  "You Are Employed by the Government",
+                  "You Work in Government-managed Non-agricultural Enterprises",
+                  "You Earn a Monthly Income Above ₹10,000/-",
+                  "You Own Refrigerators and Landlines",
+                  "You Have Decent, Solidly Built Houses",
+                  "You Own 5 Acres or More of Agricultural Land"
+                ]
+              }
+            },
+            "required": [
+              "doYou"
+            ]
+          },
+          {
+            "properties": {
+              "doesYour": {
+                "enum": [
+                  "No"
+                ]
+              },
+              "doesYourHousehold": {
+                "type": "string",
+                "title": "Does Your Household Qualify for at Least One of the Following Parameters?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": [
+                  "Households With Only One Room With Kucha Walls and Kucha Roof",
+                  "Households With No Adult Member Between Ages 16 to 59",
+                  "Households With No Adult Male Member Between Ages 16 to 59",
+                  "Disabled Member and No Able-bodied Adult Member",
+                  "Scheduled Caste / Scheduled Tribe Households",
+                  "Landless Households Deriving a Major Part of Their Income From Manual Casual Labour"
+                ]
+              }
+            },
+            "required": [
+              "doesYourHousehold"
+            ]
+          }
+        ]
+      },
+      "isYour": {
+        "oneOf": [
+          {
+            "properties": {
+              "isYour": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "doYou": {
+                "type": "string",
+                "title": "Do you meet any one of the following criteria?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": [
+                  "You Own a Two, Three, or Four-wheeler or a Motorized Fishing Boat",
+                  "You Own Mechanized Farming Equipment",
+                  "You Have Kisan Cards With a Credit Limit of ₹50,000/-",
+                  "You Are Employed by the Government",
+                  "You Work in Government-managed Non-agricultural Enterprises",
+                  "You Earn a Monthly Income Above ₹10,000/-",
+                  "You Own Refrigerators and Landlines",
+                  "You Have Decent, Solidly Built Houses",
+                  "You Own 5 Acres or More of Agricultural Land"
+                ]
+              }
+            },
+            "required": [
+              "doYou"
+            ]
+          }
+        ]
+      },
+      "pleaseSelect": {
+        "oneOf": [
+          {
+            "properties": {
+              "pleaseSelect": {
+                "enum": [
+                  "RURAL"
+                ]
+              },
+              "doesYour": {
+                "type": "string",
+                "title": "Does Your Household Qualify for at Least One of the Following Five Parameters?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": [
+                  "Households Without Shelter",
+                  "Destitute/ Living on Alms",
+                  "Manual Scavenger Families",
+                  "Primitive Tribal Groups",
+                  "Legally Released Bonded Labour"
+                ]
+              }
+            },
+            "required": [
+              "doesYour"
+            ]
+          },
+          {
+            "properties": {
+              "pleaseSelect": {
+                "enum": [
+                  "URBAN"
+                ]
+              },
+              "isYour": {
+                "type": "string",
+                "title": "Is Your Occupation One of the Following?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": [
+                  "Ragpicker",
+                  "Beggar",
+                  "Domestic Worker",
+                  "Street Vendor/ Cobbler/ hawker / Other Service Provider Working on Streets",
+                  "Construction Worker/ Plumber/ Mason/ Labour/ Painter/ Welder/ Security Guard/ Coolie and Other Head-load Worker",
+                  "Sweeper/ Sanitation Worker/ Mali",
+                  "Home-based Worker/ Artisan/ Handicrafts Worker/ Tailor",
+                  "Transport Worker/ Driver/ Conductor/ Helper to Drivers and Conductors/ Cart Puller/ Rickshaw Puller",
+                  "Shop Worker/ Assistant/ Peon in Small Establishment/ Helper/delivery Assistant / Attendant/ Waiter",
+                  "Electrician/ Mechanic/ Assembler/ Repair Worker",
+                  "Washerman/ Chowkidar"
+                ]
+              }
+            },
+            "required": [
+              "isYour"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "pleaseSelect": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "doesYour": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "doYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "doesYourHousehold": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isYour": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

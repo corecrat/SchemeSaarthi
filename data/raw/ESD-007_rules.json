@@ -1,0 +1,40 @@
+{
+  "slug": "naps",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "Age",
+      "AadharEnrolled"
+    ],
+    "properties": {
+      "Age": {
+        "type": "boolean",
+        "title": "Is your Age above 14?",
+        "positive": "Yes",
+        "negative": "No"
+      },
+      "AadharEnrolled": {
+        "type": "boolean",
+        "title": "Are you enrolled in Aadhaar?",
+        "positive": "Yes",
+        "negative": "No"
+      }
+    }
+  },
+  "uiSchema": {
+    "Age": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "AadharEnrolled": {
+      "ui:widget": "customRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "kcc",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areYou"
+    ],
+    "properties": {
+      "areYou": {
+        "type": "string",
+        "title": "Are you among the following categories?",
+        "enum": [
+          "Farmers - individual/joint borrowers who are owner cultivators.",
+          "Tenant farmers, oral lessees & sharecroppers.",
+          "Self Help Groups (SHGs) or Joint Liability Groups (JLGs) of farmers including tenant farmers, sharecroppers etc."
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "areYou": {
+        "oneOf": []
+      }
+    }
+  },
+  "uiSchema": {
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

@@ -1,0 +1,199 @@
+{
+  "slug": "cmchis",
+  "extraErrors": {},
+  "schema": {
+    "type": "object",
+    "required": [
+      "areYou"
+    ],
+    "properties": {
+      "areYou": {
+        "type": "string",
+        "title": "Are you a resident of Tamil Nadu?",
+        "enum": [
+          "Yes",
+          "No"
+        ],
+        "points": []
+      }
+    },
+    "dependencies": {
+      "areYouOne": {
+        "oneOf": []
+      },
+      "areYouAnd": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYouAnd": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYouOne": {
+                "type": "string",
+                "title": "Are you one of the following?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": [
+                  "A non-Sri Lankan refugee without proof of citizenship",
+                  "A migrant from another Indian state without a migration certificate from the appropriate authority",
+                  "An orphan or rescued girl child not associated with any registered/unregistered organisation"
+                ]
+              }
+            },
+            "required": [
+              "areYouOne"
+            ]
+          }
+        ]
+      },
+      "doYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "doYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "areYouAnd": {
+                "type": "string",
+                "title": "Are you and your family members listed in the ration card?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "areYouAnd"
+            ]
+          }
+        ]
+      },
+      "isYourIndividual": {
+        "oneOf": [
+          {
+            "properties": {
+              "isYourIndividual": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "doYou": {
+                "type": "string",
+                "title": "Do you possess the following documents?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": [
+                  "Family Card",
+                  "Aadhar Card",
+                  "Income Certificate issued by the Village Administrative Officer (VAO)/Revenue Authorities",
+                  "Self-declaration From the Head of the Family"
+                ]
+              }
+            },
+            "required": [
+              "doYou"
+            ]
+          }
+        ]
+      },
+      "isYour": {
+        "oneOf": [
+          {
+            "properties": {
+              "isYour": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isYourIndividual": {
+                "type": "string",
+                "title": "Is your individual income less than or equal to ₹72,000 per annum?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isYourIndividual"
+            ]
+          }
+        ]
+      },
+      "areYou": {
+        "oneOf": [
+          {
+            "properties": {
+              "areYou": {
+                "enum": [
+                  "Yes"
+                ]
+              },
+              "isYour": {
+                "type": "string",
+                "title": "Is your family's annual income less than ₹1,20,000 per annum?",
+                "enum": [
+                  "Yes",
+                  "No"
+                ],
+                "points": []
+              }
+            },
+            "required": [
+              "isYour"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "uiSchema": {
+    "areYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isYour": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "isYourIndividual": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "doYou": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouAnd": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    },
+    "areYouOne": {
+      "ui:widget": "customMultipleRadio",
+      "ui:options": {
+        "inline": true
+      }
+    }
+  },
+  "langDataPresent": true
+}

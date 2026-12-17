@@ -1,0 +1,61 @@
+{
+  "scheme_id": "BE-016",
+  "scheme_name": "Bihar Laghu Udyami Yojana",
+  "level": "State",
+  "state": "Bihar",
+  "category": "Business & Entrepreneurship",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Bihar"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 18
+    },
+    {
+      "field": "annual_income",
+      "operator": "<=",
+      "value": 72000
+    }
+  ],
+  "eligibility_notes": "Financial grant for poor families earning less than ₹6,000/month (₹72,000/year) to establish micro business units.\n\nEligibility Criteria:\n- state = Bihar\n- age >= 18\n- annual_income <= 72000",
+  "benefits": {
+    "type": "subsidy",
+    "amount": "₹2,00,000",
+    "details": [
+      "Grant of up to ₹2,00,000 in three installments without repayment."
+    ]
+  },
+  "documents_required": [
+    "Aadhaar Card",
+    "Income Certificate",
+    "Caste Certificate",
+    "Residence Certificate"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://udyami.bihar.gov.in/",
+    "steps": [
+      "Apply via official portal: https://udyami.bihar.gov.in/"
+    ]
+  },
+  "source_urls": [
+    "https://udyami.bihar.gov.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://udyami.bihar.gov.in/"
+    ]
+  }
+}

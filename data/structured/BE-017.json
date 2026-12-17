@@ -1,0 +1,56 @@
+{
+  "scheme_id": "BE-017",
+  "scheme_name": "One District One Product (ODOP) UP",
+  "level": "State",
+  "state": "Uttar Pradesh",
+  "category": "Business & Entrepreneurship",
+  "tier": "extended",
+  "status": "pending_review",
+  "eligibility_rules": [
+    {
+      "field": "state",
+      "operator": "equals",
+      "value": "Uttar Pradesh"
+    },
+    {
+      "field": "age",
+      "operator": ">=",
+      "value": 18
+    }
+  ],
+  "eligibility_notes": "Margin money subsidy and credit support to traditional artisans and entrepreneurs in notified district products.\n\nEligibility Criteria:\n- state = Uttar Pradesh\n- age >= 18",
+  "benefits": {
+    "type": "subsidy",
+    "amount": null,
+    "details": [
+      "Margin money subsidy of up to 25% (max ₹20 lakh) on enterprise project cost."
+    ]
+  },
+  "documents_required": [
+    "Aadhaar Card",
+    "Project Report",
+    "Skill/Training Certificate",
+    "Bank Details"
+  ],
+  "application": {
+    "mode": "online",
+    "portal": "https://odopup.in/",
+    "steps": [
+      "Apply via official portal: https://odopup.in/"
+    ]
+  },
+  "source_urls": [
+    "https://odopup.in/"
+  ],
+  "last_verified": "2026-10-28",
+  "_pipeline_meta": {
+    "llm_used": false,
+    "llm_model": "",
+    "parse_error": null,
+    "slug": null,
+    "fetch_outcome": "success",
+    "scraper_notes": [
+      "Verified official portal: https://odopup.in/"
+    ]
+  }
+}
